@@ -38,8 +38,8 @@ sudo -u postgres psql -d i2b2 -c "CREATE EXTENSION cstore_fdw;"
 sudo -u postgres psql -d i2b2 -c "CREATE SERVER cstore_server FOREIGN DATA WRAPPER cstore_fdw;"
 ~~~
 
-Now we move the observation_fact table to CStore
-Log into the i2b2 database
+Now we move the observation_fact table to CStore  
+Log in to the i2b2 database
 
     sudo -u postgres psql -d i2b2
 

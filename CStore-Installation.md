@@ -6,7 +6,7 @@ To use the CitusDB cstore PostgreSQL extension, follow this guide. For further i
 Make sure you have postgres installed (this guide uses 9.3)
 ### Setup
 
-Install dependencies and clone the GitHub repository of CStore
+Install dependencies and clone the GitHub repository of cstore
 ~~~
 sudo apt-get install libpq-dev
 sudo apt-get install postgresql-server-dev-9.3
@@ -24,7 +24,7 @@ make
 sudo make install
 ~~~
 
-Add CStore library to PostgreSQL and restart
+Add cstore library to PostgreSQL and restart
 ~~~
 sudo su
 sed "s/#shared_preload_libraries = ''/shared_preload_libraries = 'cstore_fdw'/g" /etc/postgresql/9.3/main/postgresql.conf -i
@@ -38,7 +38,7 @@ sudo -u postgres psql -d i2b2 -c "CREATE EXTENSION cstore_fdw;"
 sudo -u postgres psql -d i2b2 -c "CREATE SERVER cstore_server FOREIGN DATA WRAPPER cstore_fdw;"
 ~~~
 
-Now we move the observation_fact table to CStore  
+Now we move the observation_fact table to cstore  
 Log in to the i2b2 database
 
     sudo -u postgres psql -d i2b2

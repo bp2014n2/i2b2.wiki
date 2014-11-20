@@ -16,6 +16,8 @@
 This guide follows the [i2b2 Installation Guide](https://www.i2b2.org/software/projects/hivecore/i2b2core-doc-1704.zip) and differs only slightly  
 This guide aims on **64-bit** machines
 
+# Common install
+
 ## 1. Prerequisites
 
 ##### JDK  

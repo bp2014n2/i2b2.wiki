@@ -2,6 +2,7 @@
 - [Sprint Planung](https://github.com/bp2014n2/i2b2/wiki/Sprint-Planung)
 - [Daily Standup](https://github.com/bp2014n2/i2b2/wiki/Daily-Standup)
 - [Protokolle](https://github.com/bp2014n2/i2b2/wiki/Protokolle)
+- [Links](https://github.com/bp2014n2/i2b2/wiki/Links)
 
 ###Setup
 - [i2b2 setup](https://github.com/bp2014n2/i2b2/wiki/i2b2-setup)

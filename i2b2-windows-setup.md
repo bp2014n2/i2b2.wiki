@@ -1,6 +1,6 @@
 # Table of contents
 
-[1. Prerequisites](#1-prerequisites)
+1. [Prerequisites](#1-prerequisites)
 2. Database setup
 3. JBoss setup
 4. i2b2 Server-Common Install

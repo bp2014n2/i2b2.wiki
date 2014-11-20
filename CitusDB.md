@@ -6,6 +6,6 @@ cstore_fdw does not support:
 - constraints & primary keys
 
 ### Installation
-A detailed guide can be found [here] (https://github.com/BP2014N2/i2b2/wiki/CStore-Installation)
+A detailed guide can be found [here] (https://github.com/BP2014N2/i2b2/wiki/cstore-installation)
 
 ## CitusDB Cluster

@@ -1,4 +1,4 @@
-## CStore
+## cstore
 
 ### Limitations
 cstore_fdw does not support:

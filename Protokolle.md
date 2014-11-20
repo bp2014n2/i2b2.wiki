@@ -1,7 +1,7 @@
 | Datum      | Anlass       |
 |:-----------|:-------------|
 | 14.10.14 |[Kickoff](https://github.com/BP2014N2/i2b2/wiki/14.10.14-Kickoff) |
-| 16.10.14 |[1. Sprint Meeting](https://github.com/BP2014N2/i2b2/wiki/14-1. Sprint Meeting) |
+| 16.10.14 |[1. Sprint Meeting](https://github.com/BP2014N2/i2b2/wiki/16.10.14-Sprint) |
 | 23.10.14 |[Telko](https://github.com/BP2014N2/i2b2/wiki/23.10.14-Telko) |
 | 27.10.14 |[Telko](https://github.com/BP2014N2/i2b2/wiki/27.10.14-Telko) |
 | 27.10.14 |[Teammeeting](https://github.com/BP2014N2/i2b2/wiki/27.10.14-Teammeeting) |

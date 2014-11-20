@@ -1,5 +1,3 @@
-# CitusDB
-
 ## CStore
 
 ### Limitations

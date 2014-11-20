@@ -1,6 +1,6 @@
 ### Installation
 
-To use the CitusDB cstore PostgreSQL extension, follow this guide. For further information on cstore_fdw look at their GitHub repository.
+To use the CitusDB cstore PostgreSQL extension, follow this guide. For further information on cstore_fdw look at their [GitHub repository](https://github.com/citusdata/cstore_fdw).
 
 ### Prerequisites
 Make sure you have postgres installed (this guide uses 9.3)

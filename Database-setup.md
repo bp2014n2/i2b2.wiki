@@ -4,6 +4,7 @@ We will use postgres from the command line via _psql_
 On Windows and Mac you need to add _psql_ to your path  
 On Mac you need to create a role postgres before using the databases  
 `createuser -s -r postgres`  
+and append `-U postgres` to every command
 On Linux prepend every psql command with `sudo -u postgres`
 
 ## 1. Prerequisites

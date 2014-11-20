@@ -1,17 +1,17 @@
 # Table of contents
 
 1. [Prerequisites](#1-prerequisites)
-2. Database setup
-3. JBoss setup
-4. i2b2 Server-Common Install
-5. Project Management (PM) Cell Install
-6. i2b2 Administration Module Install
-7. i2b2 Web Client Install
-8. Ontology Management (ONT) Cell Install
-9. Data Repository (CRC) Cell Install
-10. Workplace (WORK) Cell Install
-11. File Repository (FR) Cell Install
-12. Identity Management (IM) Cell Install
+2. [Database setup](#2-database-setup-chapter-3)
+3. [JBoss setup](#3-jboss-setup-chapter-24)
+4. [i2b2 Server-Common Install](#4-i2b2-server-common-install-chapter-4)
+5. [Project Management (PM) Cell Install](#5-project-management-pm-cell-install-chapter-5)
+6. [i2b2 Administration Module Install](#6-i2b2-administration-module-install-chapter-6)
+7. [i2b2 Web Client Install](#7-i2b2-web-client-install-chapter-7)
+8. [Ontology Management (ONT) Cell Install](#8-ontology-management-ont-cell-install-chapter-9)
+9. [Data Repository (CRC) Cell Install](#9-data-repository-crc-cell-install-chapter-10)
+10. [Workplace (WORK) Cell Install](#10-workplace-work-cell-install-chapter-11)
+11. [File Repository (FR) Cell Install](#11-file-repository-fr-cell-install-chapter-12)
+12. [Identity Management (IM) Cell Install](#12-identity-management-im-cell-install-chapter-13)
 
 This guide follows the [i2b2 Installation Guide](https://www.i2b2.org/software/projects/hivecore/i2b2core-doc-1704.zip) and differs only slightly  
 This guide aims on **64-bit** machines

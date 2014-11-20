@@ -46,7 +46,7 @@ Activation:
 5. System may restart after activation
 
 ## 2. Database setup (Chapter 3)
-You can use our PostgreSQL-Server located at 54.93.194.65
+You can use our PostgreSQL-Server located at 54.93.194.65.  
 For detailed information on how to set up a database locally, see [here](https://github.com/BP2014N2/i2b2/wiki/Database-setup)
 
 ## 3. JBoss setup (Chapter 2.4)

@@ -10,6 +10,7 @@
 
 ###Dokumentation
 - [AWS Server](https://github.com/BP2014N2/i2b2/wiki/AWS-Server)
+- [CitusDB](https://github.com/BP2014N2/i2b2/wiki/CitusDB)
 
 ###Laufende Analysen
 

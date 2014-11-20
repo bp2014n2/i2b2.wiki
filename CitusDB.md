@@ -1,4 +1,4 @@
-[Installation Guide of CStore] (https://www.github.com/BP2014N2/i2b2/wiki/CStore_Installation)
+[Installation Guide of CStore] (https://github.com/BP2014N2/i2b2/wiki/CStore-Installation)
 
 # CitusDB
 

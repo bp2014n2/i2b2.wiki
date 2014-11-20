@@ -50,23 +50,112 @@ You can use our PostgreSQL-Server located at 54.93.194.65.
 For detailed information on how to set up a database locally, see [here](https://github.com/BP2014N2/i2b2/wiki/Database-setup)
 
 ## 3. JBoss setup (Chapter 2.4)
+Download, save and unzip this [file](http://54.93.194.56/jboss.zip).  
+Set the environment variable _JBOSS_HOME_ to _path\to\your\jboss_  
+Open an administrator command prompt and locate the _JBOSS_HOME\bin_ folder  
+Execute the following commands
+
+~~~
+service install
+sc config JBAS72SVC start=auto
+net start JBAS72SVC
+~~~
+
+Close the command prompt  
+Check [http://localhost:9090/](http://localhost:9090/) for the JBoss start page  
+Check wether [http://localhost:9090/i2b2/services/listServices](http://localhost:9090/i2b2/services/listServices) responds with a list of services  
 
 ## 4. i2b2 Server-Common Install (Chapter 4)
+Clone our git Repository (https://github.com/bp2014n2/i2b2.git)  
+Stop the JBoss service by executing the following command from an administrator command prompt  
+`net stop JBAS72SVC`  
+In the your local copy of the repository, navigate to the edu.harvard.i2b2.server-common, open a command prompt and execute this command  
+`ant clean dist deploy jboss_pre_deployment_setup`
 
 ## 5. Project Management (PM) Cell Install (Chapter 5)
+Make sure the JBoss service is stopped (see above)  
+In the your local copy of the repository, navigate to the _edu.harvard.i2b2.pm_  
+If you use another database than 54.93.194.65, you need to adjust the _etc/jboss/pm-ds.xml_ file  
+Now open a command prompt and execute this command  
+`ant -f master_build.xml clean build-all deploy`  
+Start the JBoss service by executing the following command from an administrator command prompt  
+`net start JBAS72SVC`  
+When opening [http://localhost:9090/i2b2/services/listServices](http://localhost:9090/i2b2/services/listServices), PMService should be listed  
 
 ## 6. i2b2 Administration Module Install (Chapter 6)
+In your local copy of the repository, find the admin folder  
+Copy it to your WebServers root (_C:\inetpub\wwwrot_)  
+Open [http://localhost/admin](http://localhost/admin)  
+Try logging in with the following credentials  
+**username:** i2b2  
+**password:** demouser
 
 ## 7. i2b2 Web Client Install (Chapter 7)
+In your local copy of the repository, find the webclient folder  
+Copy it to your WebServers root (_C:\inetpub\wwwrot_)  
+Open [http://localhost/webclient](http://localhost/webclient)  
+Try logging in with the following credentials  
+**username:** demo  
+**password:** demouser  
+**i2b2 Host:** Elsevier
 
 ## 8. Ontology Management (ONT) Cell Install (Chapter 9)
+Make sure the JBoss service is stopped (see above)  
+In your local copy of the repository, navigate to the _edu.harvard.i2b2.ontology/etc/spring_ folder and open the _ontology_application_directory.properties_ file  
+Set _edu.harvard.i2b2.ontology.applicationdir_ to your _JBOSS_HOME/standalone/configuration/ontologyapp_  
+**Important:** Use _/_ in the _edu.harvard.i2b2.ontology.applicationdir_ **NOT** _\_  
+If you use another database than 54.93.194.65, you need to adjust the _etc/jboss/ont-ds.xml_ file  
+Now open a command prompt in the _edu.harvard.i2b2.ontology_ folder and execute this command  
+`ant -f master_build.xml clean build-all deploy`  
+Start the JBoss service by executing the following command from an administrator command prompt  
+`net start JBAS72SVC`  
+When opening [http://localhost:9090/i2b2/services/listServices](http://localhost:9090/i2b2/services/listServices), OntologyService should be listed
 
 ## 9. Data Repository (CRC) Cell Install (Chapter 10)
+Make sure the JBoss service is stopped (see above)  
+In your local copy of the repository, navigate to the _edu.harvard.i2b2.crc/etc/spring_ folder and open the _crc_application_directory.properties_ file  
+Set _edu.harvard.i2b2.crc.applicationdir_ to your _JBOSS_HOME/standalone/configuration/crcapp_  
+**Important:** Use _/_ in the _edu.harvard.i2b2.crc.applicationdir_ **NOT** _\_  
+If you use another database than 54.93.194.65, you need to adjust the _etc/jboss/crc-ds.xml_ and _etc/spring/CRCLoaderApplicationContext.xml_ file  
+Now open a command prompt in the _edu.harvard.i2b2.crc_ folder and execute this command  
+`ant -f master_build.xml clean build-all deploy`  
+Start the JBoss service by executing the following command from an administrator command prompt  
+`net start JBAS72SVC`  
+When opening [http://localhost:9090/i2b2/services/listServices](http://localhost:9090/i2b2/services/listServices), QueryToolService should be listed
 
 # Optional Cells
 
 ## 10. Workplace (WORK) Cell Install (Chapter 11)
+Make sure the JBoss service is stopped (see above)  
+In your local copy of the repository, navigate to the _edu.harvard.i2b2.workplace/etc/spring_ folder and open the _workplace_application_directory.properties_ file  
+Set _edu.harvard.i2b2.workplace.applicationdir_ to your _JBOSS_HOME/standalone/configuration/workplaceapp_  
+**Important:** Use _/_ in the _edu.harvard.i2b2.workplace.applicationdir_ **NOT** _\_  
+If you use another database than 54.93.194.65, you need to adjust the _etc/jboss/work-ds.xml_ file  
+Now open a command prompt in the _edu.harvard.i2b2.workplace_ folder and execute this command  
+`ant -f master_build.xml clean build-all deploy`  
+Start the JBoss service by executing the following command from an administrator command prompt  
+`net start JBAS72SVC`  
+When opening [http://localhost:9090/i2b2/services/listServices](http://localhost:9090/i2b2/services/listServices), WorkplaceService should be listed
 
 ## 11. File Repository (FR) Cell Install (Chapter 12)
+Make sure the JBoss service is stopped (see above)  
+In your local copy of the repository, navigate to the _edu.harvard.i2b2.fr/etc/spring_ folder and open the _fr_application_directory.properties_ file  
+Set _edu.harvard.i2b2.fr.applicationdir_ to your _JBOSS_HOME/standalone/configuration/frapp_  
+**Important:** Use _/_ in the _edu.harvard.i2b2.fr.applicationdir_ **NOT** _\_  
+Now open a command prompt in the _edu.harvard.i2b2.fr_ folder and execute this command  
+`ant -f master_build.xml clean build-all deploy`  
+Start the JBoss service by executing the following command from an administrator command prompt  
+`net start JBAS72SVC`  
+When opening [http://localhost:9090/i2b2/services/listServices](http://localhost:9090/i2b2/services/listServices), FRService should be listed
 
 ## 12. Identity Management (IM) Cell Install (Chapter 13)
+Make sure the JBoss service is stopped (see above)  
+In your local copy of the repository, navigate to the _edu.harvard.i2b2.im/etc/spring_ folder and open the _im_application_directory.properties_ file  
+Set _edu.harvard.i2b2.im.applicationdir_ to your _JBOSS_HOME/standalone/configuration/imapp_  
+**Important:** Use _/_ in the _edu.harvard.i2b2.im.applicationdir_ **NOT** _\_  
+If you use another database than 54.93.194.65, you need to adjust the _etc/jboss/im-ds.xml_ file  
+Now open a command prompt in the _edu.harvard.i2b2.im_ folder and execute this command  
+`ant -f master_build.xml clean build-all deploy`  
+Start the JBoss service by executing the following command from an administrator command prompt  
+`net start JBAS72SVC`  
+When opening [http://localhost:9090/i2b2/services/listServices](http://localhost:9090/i2b2/services/listServices), IMService should be listed

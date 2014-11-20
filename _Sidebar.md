@@ -4,9 +4,8 @@
 - [Protokolle](https://github.com/BP2014N2/i2b2/wiki/Protokolle)
 
 ###Setup
-- [I2B2 Setup](https://github.com/BP2014N2/i2b2/wiki/I2B2-Setup)
-- [JBOSS Setup](https://github.com/BP2014N2/i2b2/wiki/JBOSS-Setup)
-- [Daten laden](https://github.com/BP2014N2/i2b2/wiki/Load-Data)
+- [i2b2 Setup](https://github.com/BP2014N2/i2b2/wiki/i2b2-setup)
+- [Daten laden](https://github.com/BP2014N2/i2b2/wiki/load-data)
 
 ###Dokumentation
 - [AWS Server](https://github.com/BP2014N2/i2b2/wiki/AWS-Server)

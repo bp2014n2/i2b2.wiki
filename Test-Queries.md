@@ -1,28 +1,28 @@
 ### Filter – Level 1 (Einfach)
 Finde Patienten, die
-* bei einer Fachgruppe in Behandlung waren (z.B. „**01**“), ohne zeitliche Einschränkung
+* bei einer Fachgruppe in Behandlung waren (z.B. „01“), ohne zeitliche Einschränkung
 
 
 ### Filter – Level 2 (Medium):
 Finde Patienten, die
-* eine Rückenschmerz-Diagnose **M54**, als **Gesicherte Diagnose** (=ambulant) in **2011 **haben 
-* UND bei Fachgruppe **10 **(=Orthopäde)  in Behandlung waren, in **2011**
-* UND eine Diagnose **F3x**, als **Gesicherte Diagnose** (=ambulant) in **2012 **haben 
-* ABER KEINE Diagnose **F3x**, als **Gesicherte Diagnose** (=ambulant) in **2011 **haben 
+* eine Rückenschmerz-Diagnose M54, als Gesicherte Diagnose (=ambulant) in 2011 haben 
+* UND bei Fachgruppe 10 (=Orthopäde)  in Behandlung waren, in 2011
+* UND eine Diagnose F3x, als Gesicherte Diagnose (=ambulant) in 2012 haben 
+* ABER KEINE Diagnose F3x, als Gesicherte Diagnose (=ambulant) in 2011 haben 
 
 
 ### Filter – Level 3 (Komplex)
 Finde Patienten, bei denen sich eine Rücken-OP evtl. vermeiden ließe:
 Patienten müssen haben:
-* Rückenprobleme stationär codiert: ICDs **M50, M51, M54** als **Haupt-oder Nebendiagnose** in **2013**
-* ODER Rückenprobleme ambulant codiert: ICDs **M50, M51, M54** als **Gesicherte Diagnose** in **2013**
-* UND müssen zwischen **18 **und **70 **Jahre alt sein
+* Rückenprobleme stationär codiert: ICDs M50, M51, M54 als Haupt-oder Nebendiagnose in 2013
+* ODER Rückenprobleme ambulant codiert: ICDs M50, M51, M54 als Gesicherte Diagnose in 2013
+* UND müssen zwischen 18 und 70 Jahre alt sein
 
 _[ICD1,ICD2,ICD3 = ODER]_
 
-Patienten dürfen **nicht **haben:
-* Eine Schwangerschafts-Diagnose aus dem Bereich **O00 bis O48**, als **Gesicherte Diagnose** (=ambulant) oder H**aupt-oder Nebendiagnose** (=stationär), in **2013**
-* ODER Eine Krebs-Diagnose **C16,C18,C19,C20,C25,C34,C40,C41,C50,C53,C61,C64,C73,C79,C80**, als **Gesicherte Diagnose** (=ambulant) oder **Haupt-oder Nebendiagnose** (=stationär), in **2013**
-* ODER eine Nervenkrankheits-Diagnose **G54, G55, M05, M06, M07, M08, M45, M46, M47, M48, M49, M80, M90**, als **Gesicherte Diagnose** (=ambulant) oder **Haupt-oder Nebendiagnose** (=stationär), in **2013**
-* ODER eine Knochen/Gelenk-Bruch-Diagnose S22, S23, S33, T02, T08, T09, T91, als **Gesicherte Diagnose** (=ambulant) oder **Haupt-oder Nebendiagnose** (=stationär), in **2013**
+Patienten dürfen nicht haben:
+* Eine Schwangerschafts-Diagnose aus dem Bereich O00 bis O48, als Gesicherte Diagnose (=ambulant) oder Haupt-oder Nebendiagnose (=stationär), in 2013
+* ODER Eine Krebs-Diagnose C16,C18,C19,C20,C25,C34,C40,C41,C50,C53,C61,C64,C73,C79,C80, als Gesicherte Diagnose (=ambulant) oder Haupt-oder Nebendiagnose (=stationär), in 2013
+* ODER eine Nervenkrankheits-Diagnose G54, G55, M05, M06, M07, M08, M45, M46, M47, M48, M49, M80, M90, als Gesicherte Diagnose (=ambulant) oder Haupt-oder Nebendiagnose (=stationär), in 2013
+* ODER eine Knochen/Gelenk-Bruch-Diagnose S22, S23, S33, T02, T08, T09, T91, als Gesicherte Diagnose (=ambulant) oder Haupt-oder Nebendiagnose (=stationär), in 2013
 _…und dürfen noch nicht operiert worden sein (aktuell in unseren Daten noch nicht abbildbar)_

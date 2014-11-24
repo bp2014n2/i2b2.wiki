@@ -13,3 +13,4 @@
 | 13.11.14 |[Telko](https://github.com/BP2014N2/i2b2/wiki/13.11.14-Telko) |
 | 17.11.14 |[Telko](https://github.com/BP2014N2/i2b2/wiki/17.11.14-Telko) |
 | 20.11.14 |[3. Sprint Meeting](https://github.com/BP2014N2/i2b2/wiki/20.11.14-Sprint) |
+| 24.11.14 |[Telko](https://github.com/BP2014N2/i2b2/wiki/24.11.14-Telko) |

@@ -2,7 +2,7 @@
 ###Download from S3
 
 From the S3 bucket download **eha-hpcc/i2b2daten/17-11-2014/datensatz.zip** and extract it local.
-Also download **eha-hpcc/i2b2daten/19-11-2014/patient_dimension.csv.zip extract it and replace the stammdaten/patient_dimension.csv file with it.
+Also download **eha-hpcc/i2b2daten/19-11-2014/patient_dimension.csv.zip** extract it and replace the stammdaten/patient_dimension.csv file with it.
 
 ###Drop Indizes
 

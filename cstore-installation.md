@@ -6,11 +6,11 @@ Make sure you have postgres installed (this guide uses 9.3)
 
 Install dependencies and clone the GitHub repository of cstore
 ~~~
-sudo apt-get install libpq-dev
-sudo apt-get install postgresql-server-dev-9.3
-sudo apt-get install git
-sudo apt-get install protobuf-c-compiler
-sudo apt-get install libprotobuf-c0-dev
+sudo apt-get -y install libpq-dev
+sudo apt-get -y install postgresql-server-dev-9.3
+sudo apt-get -y install git
+sudo apt-get -y install protobuf-c-compiler
+sudo apt-get -y install libprotobuf-c0-dev
 
 git clone https://github.com/citusdata/cstore_fdw.git
 ~~~

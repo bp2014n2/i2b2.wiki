@@ -1,6 +1,5 @@
 ##import test data using i2b2 schema
-Version 26, last updated by HeuzerothP at 2014-11-20
-Download from S3
+###Download from S3
 
 From the S3 bucket download **eha-hpcc/i2b2daten/17-11-2014/datensatz.zip** and extract it local.
 Also download **eha-hpcc/i2b2daten/19-11-2014/patient_dimension.csv.zip extract it and replace the stammdaten/patient_dimension.csv file with it.

@@ -1,6 +1,6 @@
 ### Filter – Level 1 (Einfach)
 Finde Patienten, die
-* bei einer Fachgruppe in Behandlung waren (z.B. „01“), ohne zeitliche Einschränkung
+* bei einer Fachgruppe in Behandlung waren (z.B. „**01**“), ohne zeitliche Einschränkung
 
 
 ### Filter – Level 2 (Medium):

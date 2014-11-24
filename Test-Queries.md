@@ -26,3 +26,5 @@ Patienten dürfen nicht haben:
 * ODER eine Nervenkrankheits-Diagnose G54, G55, M05, M06, M07, M08, M45, M46, M47, M48, M49, M80, M90, als Gesicherte Diagnose (=ambulant) oder Haupt-oder Nebendiagnose (=stationär), in 2013
 * ODER eine Knochen/Gelenk-Bruch-Diagnose S22, S23, S33, T02, T08, T09, T91, als Gesicherte Diagnose (=ambulant) oder Haupt-oder Nebendiagnose (=stationär), in 2013
 _…und dürfen noch nicht operiert worden sein (aktuell in unseren Daten noch nicht abbildbar)_
+
+Benchmark: Ca. 25 min mit der EVA/SAS (Ergebnis: ~110T)

@@ -1,4 +1,3 @@
-##import test data using i2b2 schema
 ###Download from S3
 
 From the S3 bucket download **eha-hpcc/i2b2daten/17-11-2014/datensatz.zip** and extract it local.

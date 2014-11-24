@@ -1,9 +1,9 @@
-## Filter – Level 1 (Einfach)
+### Filter – Level 1 (Einfach)
 Finde Patienten, die
 * bei einer Fachgruppe in Behandlung waren (z.B. „01“), ohne zeitliche Einschränkung
 
 
-## Filter – Level 2 (Medium):
+### Filter – Level 2 (Medium):
 Finde Patienten, die
 * eine Rückenschmerz-Diagnose M54, als Gesicherte Diagnose (=ambulant) in 2011 haben 
 * UND bei Fachgruppe 10 (=Orthopäde)  in Behandlung waren, in 2011
@@ -11,7 +11,7 @@ Finde Patienten, die
 * ABER KEINE Diagnose F3x, als Gesicherte Diagnose (=ambulant) in 2011 haben 
 
 
-## Filter – Level 3 (Komplex)
+### Filter – Level 3 (Komplex)
 Finde Patienten, bei denen sich eine Rücken-OP evtl. vermeiden ließe:
 Patienten müssen haben:
 * Rückenprobleme stationär codiert: ICDs M50 oder  M51 oder M54 als Haupt-oder Nebendiagnose in 2013

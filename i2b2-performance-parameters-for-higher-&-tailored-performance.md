@@ -1,4 +1,4 @@
- ###c_total_num (i2b2metadata.table_access)
+###c_total_num (i2b2metadata.table_access)
 
 used to estimate the size of the temporary table created by the panels and optimize order of creation
 value for every ontology (e.g. for gender male ~500 000 provided we have 1 million patients)

@@ -1,11 +1,11 @@
-#import test data using i2b2 schema
+##import test data using i2b2 schema
 Version 26, last updated by HeuzerothP at 2014-11-20
 Download from S3
 
 From the S3 bucket download **eha-hpcc/i2b2daten/17-11-2014/datensatz.zip** and extract it local.
 Also download **eha-hpcc/i2b2daten/19-11-2014/patient_dimension.csv.zip extract it and replace the stammdaten/patient_dimension.csv file with it.
-.
-Drop Indizes
+
+###Drop Indizes
 
 DROP INDEX i2b2demodata.OF_IDX_ClusteredConcept;
 DROP INDEX i2b2demodata.OF_IDX_ALLObservation_Fact;
@@ -16,9 +16,10 @@ DROP INDEX i2b2demodata.OF_IDX_UPLOADID;
 DROP INDEX i2b2demodata.OF_IDX_SOURCESYSTEM_CD;
 DROP INDEX i2b2demodata.OF_TEXT_SEARCH_UNIQUE;
 
-Renaming i2b2 demo project
+###Renaming i2b2 demo project
 Change label in /inetpub/wwwroot/html/webclient/i2b2_config_data.js and restart IIS.
-Prepare i2b2tables
+
+###Prepare i2b2tables
 OBSERVATION_FACT - fact table of the i2b2 star schema
 
     TRUNCATE i2b2demodata.observation_fact; 
@@ -51,8 +52,8 @@ MODIFIER_DIMENSION - dimension table for modifiers (Diagnosesicherheit & Diagnos
 
     "\i Your/Path/testdata/datamart/modifier_dimension.sql"
 
-Creating Ontologies
- Windows
+###Creating Ontologies
+####Windows
 
 Open psql shell
 Preparation
@@ -80,7 +81,7 @@ Loading ontologies
      "\i Your/Path/testdata/stammdaten/geschlecht-meta.sql"  
 
  
- Mac
+####Mac
 Preparation
 
     psql -q i2b2 -f ontology.sql
@@ -104,7 +105,7 @@ Loading ontologies
      psql -q i2b2 -f region-meta.sql
      psql -q i2b2 -f  geschlecht-meta.sql 
 
-Create Indices:
+###Create Indices:
 
 /* add index on concept_cd */
 CREATE  INDEX OF_IDX_ClusteredConcept ON i2b2demodata.OBSERVATION_FACT

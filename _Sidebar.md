@@ -16,5 +16,6 @@
 
 ###Laufende Analysen
 - [Test Queries](https://github.com/bp2014n2/i2b2/wiki/Test-Queries)
+- [i2b2 performance parameters](https://github.com/bp2014n2/i2b2/wiki/i2b2-performance-parameters)
 
 ###Ergebnisse

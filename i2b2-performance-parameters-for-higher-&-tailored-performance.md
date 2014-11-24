@@ -11,7 +11,7 @@ edu.harvard.i2b2.crc.pdo.paging.observation.size=7500
 edu.harvard.i2b2.crc.pdo.paging.iteration=100
 edu.harvard.i2b2.crc.pdo.paging.inputlist.minpercent=20
 edu.harvard.i2b2.crc.pdo.paging.inputlist.minsize=1
-# Paging method can be SUBDIVIDE_INPUT_METHOD / AVERAGE_OBSERVATION_METHOD
+Paging method can be SUBDIVIDE_INPUT_METHOD / AVERAGE_OBSERVATION_METHOD
 edu.harvard.i2b2.crc.pdo.paging.method=SUBDIVIDE_INPUT_METHOD
 analysis plug-in & queue properties
 

@@ -1,7 +1,7 @@
 ###Download from S3
 
-From the S3 bucket download **eha-hpcc/i2b2daten/17-11-2014/datensatz.zip** and extract it local.
-Also download **eha-hpcc/i2b2daten/19-11-2014/patient_dimension.csv.zip** extract it and replace the stammdaten/patient_dimension.csv file with it.
+From the S3 bucket download `eha-hpcc/i2b2daten/17-11-2014/datensatz.zip` and extract it local.<br>
+Also download `eha-hpcc/i2b2daten/19-11-2014/patient_dimension.csv.zip` extract it and replace the `stammdaten/patient_dimension.csv` file with it.
 
 ###Drop Indizes
 ~~~
@@ -16,7 +16,7 @@ DROP INDEX i2b2demodata.OF_TEXT_SEARCH_UNIQUE;
 ~~~
 
 ###Renaming i2b2 demo project
-Change label in /inetpub/wwwroot/html/webclient/i2b2_config_data.js and restart IIS.
+Change label in `/inetpub/wwwroot/html/webclient/i2b2_config_data.js` and restart IIS.
 
 ###Prepare i2b2tables
 OBSERVATION_FACT - fact table of the i2b2 star schema
@@ -106,6 +106,7 @@ Loading ontologies
 
 ###Create Indices:
 
+Run in psql shell:
 ~~~
 /* add index on concept_cd */
 CREATE  INDEX OF_IDX_ClusteredConcept ON i2b2demodata.OBSERVATION_FACT

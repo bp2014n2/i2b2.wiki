@@ -44,3 +44,6 @@
 |:-------------------|:-------:|:--------:|
 |shared_buffers      | 128MB   | 8GB      |
 |work_mem            | unset   | 8GB      |
+
+#####Query 2
+- 65.7 sec

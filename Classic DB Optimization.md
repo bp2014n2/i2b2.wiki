@@ -15,3 +15,17 @@
 #####Query 2
 - 71.8 sec
 - 76.9 sec
+
+###Updating postgresql.conf
+
+| Value              | Default | Adjusted |
+|:-------------------|:-------:|:--------:|
+|shared_buffers      | 128MB   | 2GB      |
+|temp_buffers        | unset   | 32MB     |
+|work_mem            | unset   | 2GB      |
+|maintenance_work_mem| unset   | 16MB     |
+|max_stack_depth     | unset   | 64MB     |
+|effective_io_concurrency| unset|1000     |
+|fsync               | on      | off      |
+|synchronous_commit  | on      | off      |
+|full_page_writes    | on      | off      |

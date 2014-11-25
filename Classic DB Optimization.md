@@ -46,4 +46,5 @@
 |work_mem            | unset   | 8GB      |
 
 #####Query 2
-- 65.7 sec
+- 55.0 sec
+- 63.9 sec

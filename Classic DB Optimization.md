@@ -37,3 +37,10 @@
 - 68.2 sec
 - 68.0 sec
 
+
+###Updating postgresql.conf
+
+| Value              | Default | Adjusted |
+|:-------------------|:-------:|:--------:|
+|shared_buffers      | 128MB   | 8GB      |
+|work_mem            | unset   | 8GB      |

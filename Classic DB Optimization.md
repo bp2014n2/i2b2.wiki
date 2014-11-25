@@ -24,8 +24,7 @@
 |temp_buffers        | unset   | 32MB     |
 |work_mem            | unset   | 2GB      |
 |maintenance_work_mem| unset   | 16MB     |
-|max_stack_depth     | unset   | 64MB     |
-|effective_io_concurrency| unset|1000     |
+|max_stack_depth     | unset   | 7680kB   |
 |fsync               | on      | off      |
 |synchronous_commit  | on      | off      |
 |full_page_writes    | on      | off      |

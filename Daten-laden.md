@@ -4,7 +4,7 @@ From the S3 bucket download **eha-hpcc/i2b2daten/17-11-2014/datensatz.zip** and 
 Also download **eha-hpcc/i2b2daten/19-11-2014/patient_dimension.csv.zip** extract it and replace the stammdaten/patient_dimension.csv file with it.
 
 ###Drop Indizes
-
+~~~
 DROP INDEX i2b2demodata.OF_IDX_ClusteredConcept;
 DROP INDEX i2b2demodata.OF_IDX_ALLObservation_Fact;
 DROP INDEX i2b2demodata.OF_IDX_Start_Date;
@@ -13,6 +13,7 @@ DROP INDEX i2b2demodata.OF_IDX_Encounter_Patient;
 DROP INDEX i2b2demodata.OF_IDX_UPLOADID;
 DROP INDEX i2b2demodata.OF_IDX_SOURCESYSTEM_CD;
 DROP INDEX i2b2demodata.OF_TEXT_SEARCH_UNIQUE;
+~~~
 
 ###Renaming i2b2 demo project
 Change label in /inetpub/wwwroot/html/webclient/i2b2_config_data.js and restart IIS.

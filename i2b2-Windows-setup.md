@@ -30,8 +30,12 @@ Ant needs to be installed ([Download here](http://ant.apache.org/bindownload.cgi
 Environment variable _ANT_HOME_ is set to _path/to/your/ant_ (usually contains a bin folder with _ant_)  
 Your _PATH_ contains _%ANT_HOME%\bin_
 
+    sudo apt-get install ant
+
 ##### Git  
 Git needs to be installed ([Download here](http://git-scm.com/download/win))
+    
+    sudo apt-get install git;
 
 ##### IIS
 _Actually you can use any web server with PHP configured, this guide uses IIS_

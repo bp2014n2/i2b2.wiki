@@ -49,7 +49,7 @@ unzip i2b2createdb-1702.zip
 ~~~
 
 Open a command prompt and cd to _path/to/edu.harvard.i2b2.data/Release_1-7/NewInstall_  
-`cd edu.harvard.i2b2.data/Release_1-7/NewInstall/Crcdata`  
+`cd edu.harvard.i2b2.data/Release_1-7/NewInstall`  
 Execute the following commands and pay attention that each succeeds
 
 ~~~

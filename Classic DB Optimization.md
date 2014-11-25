@@ -1,4 +1,4 @@
-## Testmaschine:
+## Test machine:
 |||
 |:-:|:--|
 | OS |  Max OS 10.10 |
@@ -6,7 +6,7 @@
 | RAM | 16 GB 1600 MHz DDR3 |
 | DISK | SSD |
 
-### Ergebnisse
+### Results
 
 #####Query 1
 

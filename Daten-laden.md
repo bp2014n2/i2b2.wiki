@@ -105,6 +105,7 @@ Loading ontologies
 
 ###Create Indices:
 
+~~~
 /* add index on concept_cd */
 CREATE  INDEX OF_IDX_ClusteredConcept ON i2b2demodata.OBSERVATION_FACT
 (
@@ -146,5 +147,5 @@ CREATE INDEX OF_IDX_SOURCESYSTEM_CD ON i2b2demodata.OBSERVATION_FACT(SOURCESYSTE
 ;
 CREATE UNIQUE INDEX OF_TEXT_SEARCH_UNIQUE ON i2b2demodata.OBSERVATION_FACT(TEXT_SEARCH_INDEX)
 ;
-
+~~~
  

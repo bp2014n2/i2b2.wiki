@@ -9,6 +9,7 @@
 ### Results
 
 #####Query 1
+- 72.1 sec
 
 
 #####Query 2

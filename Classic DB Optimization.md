@@ -28,3 +28,12 @@
 |fsync               | on      | off      |
 |synchronous_commit  | on      | off      |
 |full_page_writes    | on      | off      |
+
+#####Query 1
+- 55.0 sec
+- 50.3 secs
+
+#####Query 2
+- 68.2 sec
+- 68.0 sec
+

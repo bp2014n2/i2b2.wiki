@@ -53,7 +53,7 @@ Open a command prompt and cd to _path/to/edu.harvard.i2b2.data/Release_1-7/NewIn
 Execute the following commands and pay attention that each succeeds
 
 ~~~
-cd CrcData
+cd Crcdata
 ant -f data_build.xml create_crcdata_tables_release_1-7
 ant -f data_build.xml create_procedures_release_1-7
 ant -f data_build.xml db_demodata_load_data

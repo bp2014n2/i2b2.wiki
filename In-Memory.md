@@ -7,7 +7,7 @@ Level 1 (Anästhesiologie):  2.1 secs
 Level 2:  16 secs  
 Level 3:  
 
-## In-Memory (with 2GB RAM drive)
+## In-Memory (with 3GB RAM drive)
 Level 1:   
 Level 2:  
 Level 3:  

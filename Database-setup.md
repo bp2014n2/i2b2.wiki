@@ -93,7 +93,7 @@ exit
 ## 4.Load dataset
 
 Load dataset from S3 Bucket
-From eha-hpcc download 17-11-2014/datensatz.zip and extract it local
+From eha-hpcc download **26-11-2014/datensatz.zip** and extract it local
 
 ### Drop indizes and key constraints
 

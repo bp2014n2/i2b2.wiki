@@ -129,7 +129,59 @@ TRUNCATE i2b2demodata.patient_dimension;
 COPY i2b2demodata.patient_dimension(PATIENT_NUM, VITAL_STATUS_CD, BIRTH_DATE, DEATH_DATE, SEX_CD, AGE_IN_YEARS_NUM, LANGUAGE_CD, RACE_CD, MARITAL_STATUS_CD, RELIGION_CD, ZIP_CD, STATECITYZIP_PATH, INCOME_CD, PATIENT_BLOB, UPDATE_DATE, DOWNLOAD_DATE, IMPORT_DATE, SOURCESYSTEM_CD, UPLOAD_ID) FROM '/path/to/stammdaten/patient_dimension.csv' DELIMITER '|' CSV;
 ~~~
 
-### Load ontologies
+###Creating Ontologies
+####Windows
+
+Open psql shell
+Preparation
+
+    "\i Your/Path/testdata/ontology/ontology.sql"
+
+Loading ontologies 
+
+    "\i Your/Path/testdata/ontology/atc-meta.sql"
+
+    "\i Your/Path/testdata/ontology/fg-meta.sql"
+
+    "\i Your/Path/testdata/ontology/icd-meta.sql"
+    "\i Your/Path/testdata/ontology/modifier-meta.sql"
+
+ 
+Preparation
+
+    "\i Your/Path/testdata/stammdaten/stammdaten.sql"
+
+Loading ontologies
+
+     "\i Your/Path/testdata/stammdaten/alter-meta.sql"
+     "\i Your/Path/testdata/stammdaten/region-meta.sql"
+     "\i Your/Path/testdata/stammdaten/geschlecht-meta.sql"  
+
+ 
+####Mac
+Preparation
+
+    psql -q i2b2 -f ontology.sql
+
+Loading ontologies 
+
+    psql -q i2b2 -f atc-meta.sql 
+    psql -q i2b2 -f icd-meta.sql
+    psql -q i2b2 -f modifier-meta.sql
+    psql -q i2b2 -f fg-meta.sql
+
+ 
+
+ Preparation
+
+    psql -q i2b2 -f stammdaten.sql
+
+Loading ontologies
+
+     psql -q i2b2 -f  alter-meta.sql
+     psql -q i2b2 -f region-meta.sql
+     psql -q i2b2 -f  geschlecht-meta.sql 
+
 
 
 

@@ -4,7 +4,7 @@ This guide aims on Single Node setup
 
 ## Installation
 Download CitusDB [here] (http://packages.citusdata.com/readline-6.0/citusdb-3.0.1-1.amd64.deb)  
-`wget http://packages.citusdata.com/readline-6.0/citusdb-3.0.1-1.amd64.debhttp://packages.citusdata.com/readline-6.0/citusdb-3.0.1-1.amd64.deb`
+`wget http://packages.citusdata.com/readline-6.0/citusdb-3.0.1-1.amd64.deb`
 
 Install via  
 `sudo dpkg --install citusdb-3.0.1-1.amd64.deb`

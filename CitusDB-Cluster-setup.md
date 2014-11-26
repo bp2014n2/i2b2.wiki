@@ -39,3 +39,8 @@ We can use a standard psql shell with CitusDB
 We need to create every schema and database we use on master **and** worker nodes  
 You can access psql via  
 `/opt/citusdb/3.0/bin/psql -h localhost -d postgres`
+
+To create distibuted tables, we can use the standard PostgreSQL syntax for `CREATE TABLE` but need to append  
+`DISTRIBUTE BY APPEND (review_date);`
+
+Afterwards we can only load data with the `\STAGE` command. Its syntax is equal to PostgreSQL's `COPY`

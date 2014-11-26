@@ -35,3 +35,7 @@ We can now start the CitusDB Cluster
 ~~~
 
 ##Usage
+We can use a standard psql shell with CitusDB  
+We need to create every schema and database we use on master **and** worker nodes  
+You can access psql via  
+`/opt/citusdb/3.0/bin/psql -h localhost -d postgres`

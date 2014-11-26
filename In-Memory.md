@@ -3,7 +3,7 @@
 Test Environment: VM: Ubuntu 14.04.1, 5GB RAM, 2x3.2GHz Intel i5 running [test queries](https://github.com/bp2014n2/i2b2/wiki/Test-Queries)
 
 ## No In-Memory 
-Level 1 (Anästhesiologie):  2.1 secs
+Level 1 (Anästhesiologie):  2.1 secs  
 Level 2:  
 Level 3:  
 

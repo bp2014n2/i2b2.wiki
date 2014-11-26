@@ -133,42 +133,41 @@ COPY i2b2demodata.patient_dimension(PATIENT_NUM, VITAL_STATUS_CD, BIRTH_DATE, DE
 ####Windows
 
 Open psql shell
-Preparation  
+
+#####Preparation  
     \i Your/Path/testdata/ontology/ontology.sql"
 
-Loading ontologies
+#####Loading ontologies
 
     \i Your/Path/testdata/ontology/atc-meta.sql"
     \i Your/Path/testdata/ontology/fg-meta.sql"
     \i Your/Path/testdata/ontology/icd-meta.sql"
     \i Your/Path/testdata/ontology/modifier-meta.sql"
 
-Preparation
+#####Preparation
 
     \i Your/Path/testdata/stammdaten/stammdaten.sql"
 
-Loading ontologies
+#####Loading ontologies
 
      \i Your/Path/testdata/stammdaten/alter-meta.sql"
      \i Your/Path/testdata/stammdaten/region-meta.sql"
      \i Your/Path/testdata/stammdaten/geschlecht-meta.sql"  
  
 ####Mac
-Preparation
+#####Preparation
     psql -q i2b2 -f ontology.sql
 
-Loading ontologies 
+#####Loading ontologies 
     psql -q i2b2 -f atc-meta.sql 
     psql -q i2b2 -f icd-meta.sql
     psql -q i2b2 -f modifier-meta.sql
     psql -q i2b2 -f fg-meta.sql
 
- 
-
-Preparation
+#####Preparation
     psql -q i2b2 -f stammdaten.sql
 
-Loading ontologies
+#####Loading ontologies
      psql -q i2b2 -f  alter-meta.sql
      psql -q i2b2 -f region-meta.sql
      psql -q i2b2 -f  geschlecht-meta.sql 

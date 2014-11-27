@@ -40,7 +40,7 @@ where
 f.provider_id IN (select provider_id from  i2b2demodata.provider_dimension   where provider_path LIKE '\\PROVIDER\\04\\%')   
 group by  f.patient_num 
  ) 
-select  t.patient_num, 0 as panel_count  from t 
+select  t.patient_num, 0 as panel_count  from t  
 <*>  
  insert into DX (  patient_num   ) select * from ( select distinct  patient_num  from QUERY_GLOBAL_TEMP where panel_count = 0 ) q
 

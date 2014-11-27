@@ -41,6 +41,8 @@ select count(*) from (
 ) AS count;
 ```
 
+Original
+```sql
 insert into QUERY_GLOBAL_TEMP (patient_num, panel_count)
 with t as (  
  select  f.patient_num  
@@ -52,6 +54,7 @@ group by  f.patient_num
 select  t.patient_num, 0 as panel_count  from t  
 <*>  
  insert into DX (  patient_num   ) select * from ( select distinct  patient_num  from QUERY_GLOBAL_TEMP where panel_count = 0 ) q
+```
 
 ###Level 2
 insert into QUERY_GLOBAL_TEMP (patient_num, panel_count)

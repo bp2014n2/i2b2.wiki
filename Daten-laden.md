@@ -3,7 +3,7 @@ From eha-hpcc download **26-11-2014/datensatz.zip** and extract it local
 
 ### Drop indizes and key constraints
 
-~~~ 
+~~~sql
 ALTER TABLE i2b2demodata.observation_fact DROP CONSTRAINT observation_fact_pk;
 ALTER TABLE i2b2demodata.patient_mapping DROP CONSTRAINT patient_mapping_pk;
 ALTER TABLE i2b2demodata.provider_dimension DROP CONSTRAINT provider_dimension_pk;
@@ -21,7 +21,7 @@ DROP INDEX i2b2demodata.OF_TEXT_SEARCH_UNIQUE;
 ~~~
 
 ### Import i2b2 data
-~~~ 
+~~~sql
 TRUNCATE i2b2demodata.observation_fact; 
 COPY i2b2demodata.observation_fact(ENCOUNTER_NUM, PATIENT_NUM, CONCEPT_CD, PROVIDER_ID, START_DATE, MODIFIER_CD, INSTANCE_NUM, VALTYPE_CD, TVAL_CHAR, NVAL_NUM, VALUEFLAG_CD, QUANTITY_NUM, UNITS_CD, END_DATE, LOCATION_CD, OBSERVATION_BLOB, CONFIDENCE_NUM, UPDATE_DATE, DOWNLOAD_DATE, IMPORT_DATE, SOURCESYSTEM_CD, UPLOAD_ID) FROM '/path/to/datamart/observation_fact.csv' DELIMITER '|' CSV;
 
@@ -79,7 +79,7 @@ Open psql shell
      psql -q i2b2 -f  geschlecht-meta.sql 
 
 ### Add indizes and key constraints
-~~~
+~~~sql
 ALTER TABLE i2b2demodata.observation_fact ADD CONSTRAINT observation_fact_pk PRIMARY KEY (PATIENT_NUM, CONCEPT_CD, MODIFIER_CD, START_DATE, ENCOUNTER_NUM, INSTANCE_NUM, PROVIDER_ID);
 
 ALTER TABLE i2b2demodata.patient_mapping ADD CONSTRAINT patient_mapping_pk PRIMARY KEY(PATIENT_IDE, PATIENT_IDE_SOURCE, PROJECT_ID);

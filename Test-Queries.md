@@ -14,7 +14,6 @@ select count(*) from (
 ```
 
 Original
-
 ```sql
 insert into QUERY_GLOBAL_TEMP (patient_num, panel_count)
 with t as (  
@@ -38,6 +37,7 @@ Finde Patienten, die
 
 #### SQL
 
+Original
 ```sql
 insert into QUERY_GLOBAL_TEMP (patient_num, panel_count)
 with t as ( 

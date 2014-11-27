@@ -1,24 +1,24 @@
-###Organisation
+### Organisation
 - [Sprint Planung](https://github.com/bp2014n2/i2b2/wiki/Sprint-Planung)
 - [Daily Standup](https://github.com/bp2014n2/i2b2/wiki/Daily-Standup)
-- [Protokolle](https://github.com/bp2014n2/i2b2/wiki/Protokolle)
+- [Protocols](https://github.com/bp2014n2/i2b2/wiki/Protokolle)
 - [Links](https://github.com/bp2014n2/i2b2/wiki/Links)
 
-###Setup
+### Setup
 - [i2b2 setup](https://github.com/bp2014n2/i2b2/wiki/i2b2-setup)
 - [Database setup](https://github.com/bp2014n2/i2b2/wiki/Database-setup)
-- [Daten laden](https://github.com/bp2014n2/i2b2/wiki/Daten-laden)
+- [Data loading](https://github.com/bp2014n2/i2b2/wiki/Daten-laden)
 
-###Dokumentation
+### Dokumentation
 - [AWS Server](https://github.com/bp2014n2/i2b2/wiki/AWS-Server)
 - [CitusDB](https://github.com/bp2014n2/i2b2/wiki/CitusDB)
 - [Jenkins](https://github.com/bp2014n2/i2b2/wiki/Jenkins)
 
-###Laufende Analysen
+### Laufende Analysen
 - [Test Queries](https://github.com/bp2014n2/i2b2/wiki/Test-Queries)
 - [i2b2 performance parameters](https://github.com/bp2014n2/i2b2/wiki/i2b2-performance-parameters)
-- [CitusDB Measurements](https://github.com/bp2014n2/i2b2/wiki/CitusDB-Measurements)
 
-###Ergebnisse
+### Optimization
 - [Classic DB Optimization](https://github.com/bp2014n2/i2b2/wiki/Classic-DB-Optimization)
 - [In-Memory](https://github.com/bp2014n2/i2b2/wiki/In-Memory)
+- [CitusDB Measurements](https://github.com/bp2014n2/i2b2/wiki/CitusDB-Measurements)

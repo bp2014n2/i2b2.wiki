@@ -89,7 +89,7 @@ ALTER TABLE i2b2demodata.provider_dimension ADD CONSTRAINT provider_dimension_pk
 ALTER TABLE i2b2demodata.patient_dimension ADD CONSTRAINT patient_dimension_pk PRIMARY KEY(PATIENT_NUM);
 ~~~
 
-~~~
+~~~sql
 /* add index on concept_cd */
 CREATE  INDEX OF_IDX_ClusteredConcept ON i2b2demodata.OBSERVATION_FACT
 (

@@ -59,7 +59,7 @@ Set the environment variable _JBOSS_HOME_ to _path\to\your\jboss_
 Open an administrator command prompt and locate the _JBOSS_HOME\bin_ folder  
 Execute the following commands
 
-~~~
+~~~batch
 service install
 sc config JBAS72SVC start=auto
 net start JBAS72SVC

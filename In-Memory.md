@@ -4,7 +4,7 @@ Test Environment: VM: Ubuntu 14.04.1, 5GB RAM, 2x3.2GHz Intel i5  on reduced obs
 
 ## No In-Memory 
 Level 1 (Anästhesiologie):  2.1 secs  
-Level 2:  17,7
+Level 2:  17,7  
 Level 3:  
 
 ## In-Memory (with 3GB RAM drive)

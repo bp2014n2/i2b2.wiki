@@ -28,3 +28,20 @@ Patienten dürfen nicht haben:
 _…und dürfen noch nicht operiert worden sein (aktuell in unseren Daten noch nicht abbildbar)_
 
 Benchmark: Ca. 25 min mit der EVA/SAS (Ergebnis: ~110T)
+
+##Generated SQL Queries
+
+###Level 1
+insert into QUERY_GLOBAL_TEMP (patient_num, panel_count)
+with t as ( 
+ select  f.patient_num  
+from i2b2demodata.observation_fact f 
+where  
+f.provider_id IN (select provider_id from  i2b2demodata.provider_dimension   where provider_path LIKE '\\PROVIDER\\04\\%')   
+group by  f.patient_num 
+ ) 
+select  t.patient_num, 0 as panel_count  from t 
+<*>
+ insert into DX (  patient_num   ) select * from ( select distinct  patient_num  from QUERY_GLOBAL_TEMP where panel_count = 0 ) q
+
+###Level 2

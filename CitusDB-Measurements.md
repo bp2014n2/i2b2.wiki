@@ -6,7 +6,7 @@ Average of 10 runs per level, default cache settings
 
 | |PostgreSQL (row-oriented) | PostgreSQL with cstore | CitusDB-Cluster without cstore | CitusDB-Cluster with cstore |
 | --- | --- | --- | --- | --- |
-| Level 1 | 116.5s | 78.9s | | | 
+| Level 1 | 111.1s | 59.4s | | | 
 | Level 2 | | | | |
 | Level 3 | | | | |
 
@@ -14,7 +14,7 @@ Average of 10 runs per level, default cache settings
 
 ### Level 1
 
-![image](https://cloud.githubusercontent.com/assets/2177801/5221961/acb39b2e-7688-11e4-8ed2-f44ae6841563.png)
+![image](https://cloud.githubusercontent.com/assets/2177801/5227708/beca4372-76ff-11e4-8305-ff8ffe9d5d81.png)
 
 ### Level 2
 

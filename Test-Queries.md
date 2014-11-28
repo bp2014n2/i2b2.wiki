@@ -82,6 +82,8 @@ Finde Patienten, die
 
 #### SQL
 
+[File download](https://s3.eu-central-1.amazonaws.com/eha-hpcc/level2.sql?X-Amz-Date=20141128T134709Z&X-Amz-Expires=300&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Signature=0fbd1e81f85596785922822710bb1f46f53ae23b3e09739b2c3b3b68f1af0304&X-Amz-Credential=ASIAJQIIGA2MDKMLD7NA/20141128/eu-central-1/s3/aws4_request&X-Amz-SignedHeaders=Host&x-amz-security-token=AQoDYXdzEBca4ALihI9jqYXuXw3e5RrXOJ89zV9rsuOBgIZ%2BT38q5DLn5ZtKxEQgNOMY1MZkIlNOmQBMAqb5EWsSyMv5nLSHs1QMsgnQeYcyzuQBWehopD/wTbDIrV2PgjG7KHp2DAQylX68WqP5zFnVUWHRbM1/VCjJDu4t4d0aiJomMgwT5jw0M51qJSdvnPSWkk7Hev1WDxcHl4ExojZogFxafiwpPXb8DkfDwx3R6yyZXMDt036jXxq2%2Br5c8qZfPfDko%2BmETEEC%2B37KTx/7WO%2BREQHnuK/lftvTIvOYtTYRuDpBeMTaBs8t2bZoCKdOcOzCMqqVveQjexuRDxq0LwB9LYrOheIIak8WBv1d7f6G6iGmejHGRRG61FPREYukzkFsEZxlgyFJla0KjDMrHX7o4hkNcHyew6XVRr88wVJuamjKij5B4qB2uv3cDn116GomDMZjYRpLPnba1jYCdP8Qz3qrjPa%2BIJP44aMF)
+
 ```sql
 insert into QUERY_GLOBAL_TEMP (patient_num, panel_count)
 with t as ( 
@@ -266,4 +268,6 @@ _…und dürfen noch nicht operiert worden sein (aktuell in unseren Daten noch n
 
 Benchmark: Ca. 25 min mit der EVA/SAS (Ergebnis: ~110T)
 
-###Level 2
+#### SQL
+
+[File download](https://s3.eu-central-1.amazonaws.com/eha-hpcc/level2.sql?X-Amz-Date=20141128T134709Z&X-Amz-Expires=300&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Signature=0fbd1e81f85596785922822710bb1f46f53ae23b3e09739b2c3b3b68f1af0304&X-Amz-Credential=ASIAJQIIGA2MDKMLD7NA/20141128/eu-central-1/s3/aws4_request&X-Amz-SignedHeaders=Host&x-amz-security-token=AQoDYXdzEBca4ALihI9jqYXuXw3e5RrXOJ89zV9rsuOBgIZ%2BT38q5DLn5ZtKxEQgNOMY1MZkIlNOmQBMAqb5EWsSyMv5nLSHs1QMsgnQeYcyzuQBWehopD/wTbDIrV2PgjG7KHp2DAQylX68WqP5zFnVUWHRbM1/VCjJDu4t4d0aiJomMgwT5jw0M51qJSdvnPSWkk7Hev1WDxcHl4ExojZogFxafiwpPXb8DkfDwx3R6yyZXMDt036jXxq2%2Br5c8qZfPfDko%2BmETEEC%2B37KTx/7WO%2BREQHnuK/lftvTIvOYtTYRuDpBeMTaBs8t2bZoCKdOcOzCMqqVveQjexuRDxq0LwB9LYrOheIIak8WBv1d7f6G6iGmejHGRRG61FPREYukzkFsEZxlgyFJla0KjDMrHX7o4hkNcHyew6XVRr88wVJuamjKij5B4qB2uv3cDn116GomDMZjYRpLPnba1jYCdP8Qz3qrjPa%2BIJP44aMF)

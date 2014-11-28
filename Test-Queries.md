@@ -166,8 +166,9 @@ group by  f.patient_num ) t where QUERY_GLOBAL_TEMP.patient_num = t.patient_num 
 update QUERY_GLOBAL_TEMP set panel_count =2 where QUERY_GLOBAL_TEMP.panel_count =  1 and exists ( select 1 from ( select  f.patient_num  
 from i2b2demodata.observation_fact f 
 where  
-f.provider_id IN (select provider_id from  i2b2demodata.provider_dimension   where provider_path LIKE '\\PROVIDER\\10\\%')   
-group by  f.patient_num ) t where QUERY_GLOBAL_TEMP.patient_num = t.patient_num    ) 
+f.provider_id IN (select provider_id from  i2b2demodata.provider_dimension   where provider_path LIKE '\\PROVIDER\\10\\%')  
+  AND  ( f.start_date >=  '2011-01-01T00:00:00' AND f.start_date <=  '2011-12-31T00:00:00' ) 
+group by  f.patient_num ) t where QUERY_GLOBAL_TEMP.patient_num = t.patient_num    )  
 ```
 ```sql
  update QUERY_GLOBAL_TEMP set panel_count = -1  where QUERY_GLOBAL_TEMP.panel_count =  2 and exists ( select 1 from ( select  f.patient_num  

@@ -5,18 +5,37 @@ Query execution in `edu.harvard.i2b2.crc.dao.setfinder.QueryExecutorHelperDao`
 Create tables for i2b2
 
 ~~~sql
-CREATE GLOBAL TEMPORARY TABLE DX (
-  ENCOUNTER_NUM NUMBER(22,0),
-  PATIENT_NUM NUMBER(22,0)
-) on COMMIT PRESERVE ROWS 
- 
-CREATE GLOBAL TEMPORARY TABLE QUERY_GLOBAL_TEMP ( 
-  ENCOUNTER_NUM NUMBER(22,0),
-  PATIENT_NUM NUMBER(22,0),
-  PANEL_COUNT number(5,0),
-  fact_count number(22,0),
-  fact_panels number(5,0)
-) on COMMIT PRESERVE ROWS
+drop table QUERY_GLOBAL_TEMP;
+drop table DX;
+--drop table MASTER_QUERY_GLOBAL_TEMP;
+
+CREATE TEMP TABLE QUERY_GLOBAL_TEMP (
+    ENCOUNTER_NUM int,
+    PATIENT_NUM int,
+    INSTANCE_NUM int,
+    CONCEPT_CD varchar(50),
+    START_DATE TIMESTAMP,
+    PROVIDER_ID varchar(50),
+    PANEL_COUNT int,
+    fact_count int,
+    fact_panels int
+);
+
+CREATE TEMP TABLE DX (
+    ENCOUNTER_NUM int,
+    PATIENT_NUM int, 
+    INSTANCE_NUM int, 
+    CONCEPT_CD varchar(50), 
+    START_DATE TIMESTAMP, 
+    PROVIDER_ID varchar(50), 
+    temporal_start_date TIMESTAMP, 
+    temporal_end_date TIMESTAMP
+);
+
+--Actual query from QT_QUERY_MASTER
+
+select count(distinct patient_num) as patient_num_count
+from DX;
 ~~~
 
 ### Filter – Level 1 (Einfach)
@@ -26,28 +45,28 @@ Finde Patienten, die
 #### SQL
 
 ```sql
-select count(*) from (
-  select  f.patient_num  
-    from i2b2demodata.observation_fact f 
-    where f.provider_id IN (select provider_id from  i2b2demodata.provider_dimension   where provider_path LIKE '\\PROVIDER\\01\\%')   
-    group by  f.patient_num
-) AS count;
-```
-
-Original
-```sql
 insert into QUERY_GLOBAL_TEMP (patient_num, panel_count)
 with t as (  
- select  f.patient_num  
-from i2b2demodata.observation_fact f 
-where  
-f.provider_id IN (select provider_id from  i2b2demodata.provider_dimension   where provider_path LIKE '\\PROVIDER\\01\\%')   
-group by  f.patient_num  
- )  
-select  t.patient_num, 0 as panel_count  from t  
+    select f.patient_num  
+    from i2b2demodata.observation_fact f 
+    where f.provider_id IN (
+        select provider_id
+        from i2b2demodata.provider_dimension
+        where provider_path LIKE '\\PROVIDER\\01\\%'
+    )   
+    group by  f.patient_num  
+)  
+select t.patient_num, 0 as panel_count
+from t;
 ```
 ```sql 
- insert into DX (  patient_num   ) select * from ( select distinct  patient_num  from QUERY_GLOBAL_TEMP where panel_count = 0 ) q
+insert into DX (patient_num)
+select *
+from (
+    select distinct patient_num
+    from QUERY_GLOBAL_TEMP
+    where panel_count = 0
+) q;
 ```
 
 ### Filter – Level 2 (Medium):
@@ -59,7 +78,6 @@ Finde Patienten, die
 
 #### SQL
 
-Original
 ```sql
 insert into QUERY_GLOBAL_TEMP (patient_num, panel_count)
 with t as ( 

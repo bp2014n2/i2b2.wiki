@@ -76,6 +76,8 @@ Finde Patienten, die
 * UND eine Diagnose F3x, als Gesicherte Diagnose (=ambulant) in 2012 haben 
 * ABER KEINE Diagnose F3x, als Gesicherte Diagnose (=ambulant) in 2011 haben 
 
+531 Patienten
+
 #### SQL
 
 ```sql

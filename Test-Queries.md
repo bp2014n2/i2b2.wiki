@@ -20,7 +20,7 @@ with t as (
  select  f.patient_num  
 from i2b2demodata.observation_fact f 
 where  
-f.provider_id IN (select provider_id from  i2b2demodata.provider_dimension   where provider_path LIKE '\\PROVIDER\\04\\%')   
+f.provider_id IN (select provider_id from  i2b2demodata.provider_dimension   where provider_path LIKE '\\PROVIDER\\01\\%')   
 group by  f.patient_num  
  )  
 select  t.patient_num, 0 as panel_count  from t  

@@ -37,7 +37,7 @@ We can now start the CitusDB Cluster
 ##Usage
 We can use a standard psql shell with CitusDB  
 We need to create every schema and database we use on master **and** worker nodes
-We can only stage data in default schema but can alter it later via `ALTER TABLE my_table SET SCHMEA my_schema`  
+We can only stage data in default schema but can alter it later via `ALTER TABLE my_table SET SCHEMA my_schema`  
 You can access psql via  
 `/opt/citusdb/3.0/bin/psql -h localhost -d postgres`
 

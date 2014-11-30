@@ -13,17 +13,13 @@ Average of 10 runs per level, default cache settings
 ## Details
 
 ### Level 1
-
 ![image](https://cloud.githubusercontent.com/assets/2177801/5238320/9f69f11a-78b4-11e4-869d-2f4de0b800c8.png)
 
 ### Level 2
-
 ![image](https://cloud.githubusercontent.com/assets/2177801/5238321/a74d1de4-78b4-11e4-8e27-898f24878419.png)
 
 ### Level 3
 
 
-
 ### Comparison
-
 ![image](https://cloud.githubusercontent.com/assets/2177801/5238325/c446d098-78b4-11e4-8f14-20300393154a.png)

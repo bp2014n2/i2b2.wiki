@@ -7,19 +7,20 @@
 | RAM     | 16 GB 1600 MHz DDR3   | 4 GB DDR3             |
 | DISK    | SSD                   | SATA HDD              |
 
+
 ### Results - in sec
 
-| Query & machine -| PostgreSQL 9.3 (no changes) | machine 2             |
-|------------------|-----------------------------|-----------------------|
-| Level 1 (Mac)    | 72.1 / 64.4                 | | 
-| Level 1 (Ubuntu) | 115.4 / 107.6               | |
-| Level 2 (Mac)    | 71.8 / 76.9                 | |
-| Level 2 (Ubuntu) | | |
-| Level 3 (Mac)    | | |
-| Level 3 (Ubuntu) | | |
-| Diff Level 1     | | |
-| Diff Level 2     | | |
-| Diff Level 3     | | |
+| Query & machine -| PostgreSQL 9.3 (no changes) | general config changes |
+|------------------|-----------------------------|------------------------|
+| Level 1 (Mac)    | 72.1 / 64.4                 | 55.0 / 50.3            | 
+| Level 1 (Ubuntu) | 115.4 / 107.6               |                        |
+| Level 2 (Mac)    | 71.8 / 76.9                 | 68.2 / 68.0            |
+| Level 2 (Ubuntu) |                             |                        |
+| Level 3 (Mac)    |                             |                        |
+| Level 3 (Ubuntu) |                             |                        |
+| Diff Level 1     |                             |                        |
+| Diff Level 2     |                             |                        |
+| Diff Level 3     |                             |                        |
 
 
 ###Updating postgresql.conf
@@ -34,14 +35,6 @@
 |fsync               | on      | off      |
 |synchronous_commit  | on      | off      |
 |full_page_writes    | on      | off      |
-
-#####Query 1
-- 55.0 sec
-- 50.3 secs
-
-#####Query 2
-- 68.2 sec
-- 68.0 sec
 
 
 ###Updating postgresql.conf

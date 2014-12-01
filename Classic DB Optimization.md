@@ -59,3 +59,13 @@
 - 55.0 sec
 - 63.9 sec
 
+
+## 3. 4GB 
+
+| Value              | Default | Adjusted |
+|:-------------------|:-------:|:--------:|
+|shared_buffers      | 128MB   | 4GB      |
+|work_mem            | unset   | 4GB      |
+
+#####Query 3
+- 74.5 sec

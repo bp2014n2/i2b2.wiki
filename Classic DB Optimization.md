@@ -1,4 +1,4 @@
-## Test machines
+### Test machines
 
 | citeria | machine 1             | machine 2             |
 |---------|-----------------------|-----------------------|

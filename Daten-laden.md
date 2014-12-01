@@ -62,21 +62,21 @@ Open psql shell
  
 ####Mac
 #####Preparation
-    psql -q i2b2 -f ontology.sql
+    psql -d i2b2 -f ontology.sql
 
 #####Loading ontologies 
-    psql -q i2b2 -f atc-meta.sql 
-    psql -q i2b2 -f icd-meta.sql
-    psql -q i2b2 -f modifier-meta.sql
-    psql -q i2b2 -f fg-meta.sql
+    psql -d i2b2 -f atc-meta.sql 
+    psql -d i2b2 -f icd-meta.sql
+    psql -d i2b2 -f modifier-meta.sql
+    psql -d i2b2 -f fg-meta.sql
 
 #####Preparation
-    psql -q i2b2 -f stammdaten.sql
+    psql -d i2b2 -f stammdaten.sql
 
 #####Loading ontologies
-     psql -q i2b2 -f  alter-meta.sql
-     psql -q i2b2 -f region-meta.sql
-     psql -q i2b2 -f  geschlecht-meta.sql 
+     psql -d i2b2 -f  alter-meta.sql
+     psql -d i2b2 -f region-meta.sql
+     psql -d i2b2 -f  geschlecht-meta.sql 
 
 ### Add indizes and key constraints
 ~~~sql

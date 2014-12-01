@@ -1,10 +1,10 @@
 ## Test machines
-
-|:---|:---|
-| OS |  Max OS 10.10 |
-| CPU | 2,8 GHz Intel Core i7 |
-| RAM | 16 GB 1600 MHz DDR3 |
-| DISK | SSD |
+| citeria | machine 1             | machine 2             |
+|---------|-----------------------|-----------------------|
+| OS      | Mac OS 10.10          | Ubuntu 14.04 (64 bit) | 
+| CPU     | 2,8 GHz Intel Core i7 | 3,2 GHz Intel Core i5 |
+| RAM     | 16 GB 1600 MHz DDR3   | 4 GB DDR3             |
+| DISK    | SSD                   | SATA HDD              |
 
 ### Results
 

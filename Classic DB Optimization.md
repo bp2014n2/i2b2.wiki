@@ -1,5 +1,6 @@
 ## Test machine:
-|||
+
+Machine 1:
 |:-:|:--|
 | OS |  Max OS 10.10 |
 | CPU | 2,8 GHz Intel Core i7 |

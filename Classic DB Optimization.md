@@ -9,14 +9,19 @@
 
 ### Results
 
-| Query & machine -| machine 1             | machine 2             |
-|------------------|-----------------------|-----------------------|
-| Level 1 (Mac)    | | | 
-| Level 1 (Ubuntu) | | |
+| Query & machine -| PostgreSQL 9.3 (no changes) | machine 2             |
+|------------------|-----------------------------|-----------------------|
+| Level 1 (Mac)    | 72.1 / 64.4                 | | 
+| Level 1 (Ubuntu) | 115.4 / 107,6               | |
 | Level 2 (Mac)    | | |
 | Level 2 (Ubuntu) | | |
 | Level 3 (Mac)    | | |
 | Level 3 (Ubuntu) | | |
+| Diff Level 1     | | |
+| Diff Level 2     | | |
+| Diff Level 3     | | |
+
+** results in sec
 
 #####Query 1
 - 72.1 sec

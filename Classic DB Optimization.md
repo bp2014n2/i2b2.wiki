@@ -9,6 +9,15 @@
 
 ### Results
 
+| Query & machine -| machine 1             | machine 2             |
+|------------------|-----------------------|-----------------------|
+| Level 1 (Mac)    | | | 
+| Level 1 (Ubuntu) | | |
+| Level 2 (Mac)    | | |
+| Level 2 (Ubuntu) | | |
+| Level 3 (Mac)    | | |
+| Level 3 (Ubuntu) | | |
+
 #####Query 1
 - 72.1 sec
 - 64.6 sec

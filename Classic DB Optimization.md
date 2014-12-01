@@ -18,24 +18,7 @@
 | Level 3 (Ubuntu) |                             |                             |
 
 
-Query Execution Plan (Query 1) for 9.3:
-
-Group: time=229812.926 rows=998331
-   ->  Sort: time=229812.921 rows=7869946
-         Sort Key: f.patient_num
-         Sort Method: external merge  Disk: 107712kB
-         ->  Hash Join: time=4380.456 rows=7869946
-               Hash Cond: ((f.provider_id)::text = ((provider_dimension.provider_id)::text))
-               ->  Seq Scan on observation_fact: time=0.006 rows=37175512
-               ->  Hash: time=4380.200 rows=156900
-                     Buckets: 2048  Batches: 16  Memory Usage: 1009kB
-                     ->  Unique: time=2860.583 rows=156900
-                           ->  Sort: time=2860.580 rows=156900
-                                 Sort Key: ((provider_dimension.provider_id)::text)
-                                 Sort Method: external merge  Disk: 12568kB
-                                 ->  Seq Scan on provider_dimension: time=0.112 rows=156900
-                                       Filter: ((provider_path)::text ~~ '\\PROVIDER\\01\\%'::text)
-                                       Rows Removed by Filter: 2730324
+Query Execution Plan 9.3 vs. 9.4 (Query 1): 
 
 
 ## 2. general config changes

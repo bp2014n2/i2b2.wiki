@@ -8,7 +8,19 @@
 | DISK    | SSD                   | SATA HDD              |
 
 
-### Results - in sec
+### general config changes
+
+| Value              | Default | Adjusted |
+|--------------------|---------|----------|
+|shared_buffers      | 128MB   | 2GB      |
+|temp_buffers        | unset   | 32MB     |
+|work_mem            | unset   | 2GB      |
+|maintenance_work_mem| unset   | 16MB     |
+|max_stack_depth     | unset   | 7680kB   |
+|fsync               | on      | off      |
+|synchronous_commit  | on      | off      |
+|full_page_writes    | on      | off      |
+
 
 | Query & machine -| PostgreSQL 9.3 (no changes) | general config changes |
 |------------------|-----------------------------|------------------------|
@@ -22,19 +34,6 @@
 | Diff Level 2     |                             |                        |
 | Diff Level 3     |                             |                        |
 
-
-###Updating postgresql.conf
-
-| Value              | Default | Adjusted |
-|:-------------------|:-------:|:--------:|
-|shared_buffers      | 128MB   | 2GB      |
-|temp_buffers        | unset   | 32MB     |
-|work_mem            | unset   | 2GB      |
-|maintenance_work_mem| unset   | 16MB     |
-|max_stack_depth     | unset   | 7680kB   |
-|fsync               | on      | off      |
-|synchronous_commit  | on      | off      |
-|full_page_writes    | on      | off      |
 
 
 ###Updating postgresql.conf

@@ -8,7 +8,7 @@
 | DISK    | SSD                   | SATA HDD              |
 
 
-## general config changes
+## 1. general config changes
 
 
 | Value              | Default | Adjusted |
@@ -38,7 +38,7 @@
 | Diff Level 3     |                             |                        |
 
 
-## shared buffer
+## 2. shared buffer
 
 | Value              | Default | Adjusted |
 |:-------------------|:-------:|:--------:|

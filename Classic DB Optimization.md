@@ -1,4 +1,4 @@
-### Test machines
+## Test machines
 
 | citeria | machine 1             | machine 2             |
 |---------|-----------------------|-----------------------|
@@ -8,7 +8,8 @@
 | DISK    | SSD                   | SATA HDD              |
 
 
-### general config changes
+## general config changes
+
 
 | Value              | Default | Adjusted |
 |--------------------|---------|----------|
@@ -21,6 +22,8 @@
 |synchronous_commit  | on      | off      |
 |full_page_writes    | on      | off      |
 
+
+### results
 
 | Query & machine -| PostgreSQL 9.3 (no changes) | general config changes |
 |------------------|-----------------------------|------------------------|
@@ -35,8 +38,7 @@
 | Diff Level 3     |                             |                        |
 
 
-
-###Updating postgresql.conf
+## shared buffer
 
 | Value              | Default | Adjusted |
 |:-------------------|:-------:|:--------:|

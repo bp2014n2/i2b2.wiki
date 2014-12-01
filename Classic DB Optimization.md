@@ -9,9 +9,16 @@
 | RAM     | 16 GB 1600 MHz DDR3   | 4 GB DDR3             |
 | DISK    | SSD                   | SATA HDD              |
 
+## 1. PostgreSQL 9.3 vs PostgreSQL 9.4
 
-## 1. general config changes
+| Query & machine -| PostgreSQL 9.3 (no changes) | PostgreSQL 9.4 (no changes) |
+|------------------|-----------------------------|-----------------------------|
+| Level 1 (Ubuntu) | 115.4 / 107.6               | 97.6 / 97.0                 |
+| Level 2 (Ubuntu) | 1453.7 / 1182.5             | 1531.7 / 1275.5             |
+| Level 3 (Ubuntu) |                             |                             |
 
+
+## 2. general config changes
 
 | Value              | Default | Adjusted |
 |--------------------|---------|----------|
@@ -24,8 +31,6 @@
 |synchronous_commit  | on      | off      |
 |full_page_writes    | on      | off      |
 
-
-### results
 
 | Query & machine -| PostgreSQL 9.3 (no changes) | general config changes |
 |------------------|-----------------------------|------------------------|
@@ -40,7 +45,7 @@
 | Diff Level 3     |                             |                        |
 
 
-## 2. shared buffer
+## 3. shared buffer
 
 | Value              | Default | Adjusted |
 |:-------------------|:-------:|:--------:|

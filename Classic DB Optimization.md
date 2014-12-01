@@ -22,14 +22,6 @@
 | Diff Level 3     | | |
 
 
-#####Query 1
-- 72.1 sec
-- 64.6 sec
-
-#####Query 2
-- 71.8 sec
-- 76.9 sec
-
 ###Updating postgresql.conf
 
 | Value              | Default | Adjusted |

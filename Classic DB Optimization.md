@@ -20,20 +20,20 @@
 
 Query Execution Plan (Query 1) for 9.3:
 
-Group  (cost=8689105.99..8874983.55 rows=882225 width=4) (actual time=229812.926..260007.836 rows=998331 loops=1)
-   ->  Sort  (cost=8689105.99..8782044.77 rows=37175512 width=4) (actual time=229812.921..244794.031 rows=7869946 loops=1)
+Group: time=229812.926 rows=998331
+   ->  Sort: time=229812.921 rows=7869946
          Sort Key: f.patient_num
          Sort Method: external merge  Disk: 107712kB
-         ->  Hash Join  (cost=103609.16..1981647.13 rows=37175512 width=4) (actual time=4380.456..207416.840 rows=7869946 loops=1)
+         ->  Hash Join: time=4380.456 rows=7869946
                Hash Cond: ((f.provider_id)::text = ((provider_dimension.provider_id)::text))
-               ->  Seq Scan on observation_fact f  (cost=0.00..998438.12 rows=37175512 width=36) (actual time=0.006..107152.520 rows=37175512 loops=1)
-               ->  Hash  (cost=100646.41..100646.41 rows=145820 width=35) (actual time=4380.200..4380.200 rows=156900 loops=1)
+               ->  Seq Scan on observation_fact: time=0.006 rows=37175512
+               ->  Hash: time=4380.200 rows=156900
                      Buckets: 2048  Batches: 16  Memory Usage: 1009kB
-                     ->  Unique  (cost=99917.31..100646.41 rows=145820 width=35) (actual time=2860.583..4067.866 rows=156900 loops=1)
-                           ->  Sort  (cost=99917.31..100281.86 rows=145820 width=35) (actual time=2860.580..3510.261 rows=156900 loops=1)
+                     ->  Unique: time=2860.583 rows=156900
+                           ->  Sort: time=2860.580 rows=156900
                                  Sort Key: ((provider_dimension.provider_id)::text)
                                  Sort Method: external merge  Disk: 12568kB
-                                 ->  Seq Scan on provider_dimension  (cost=0.00..83420.45 rows=145820 width=35) (actual time=0.112..961.035 rows=156900 loops=1)
+                                 ->  Seq Scan on provider_dimension: time=0.112 rows=156900
                                        Filter: ((provider_path)::text ~~ '\\PROVIDER\\01\\%'::text)
                                        Rows Removed by Filter: 2730324
 

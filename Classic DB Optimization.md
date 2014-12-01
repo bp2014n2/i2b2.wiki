@@ -15,7 +15,7 @@
 |------------------|-----------------------------|-----------------------------|
 | Level 1 (Ubuntu) | 115.4 / 107.6               | 97.6 / 97.0                 |
 | Level 2 (Ubuntu) | 1453.7 / 1182.5             | 1531.7 / 1275.5             |
-| Level 3 (Mac/Direct) | 176.3                       |                             |
+| Level 3 (Ubuntu) |                             |                             |
 
 
 ## 2. general config changes
@@ -38,7 +38,7 @@
 | Level 1 (Ubuntu) | 115.4 / 107.6               |                        |
 | Level 2 (Mac)    | 71.8 / 76.9                 | 68.2 / 68.0            |
 | Level 2 (Ubuntu) | 1453.7 / 1182.5             |                        |
-| Level 3 (Mac)    |                             |                        |
+| Level 3 (Mac)    | 176.3                       |                        |
 | Level 3 (Ubuntu) |                             |                        |
 | Diff Level 1     |                             |                        |
 | Diff Level 2     |                             |                        |

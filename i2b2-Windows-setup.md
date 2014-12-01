@@ -33,13 +33,13 @@ Environment variable _ANT_HOME_ is set to _path/to/your/ant_ (usually contains a
 Your _PATH_ contains _%ANT_HOME%\bin_
 
     sudo apt-get install ant
-(You can use ([Homebrew](http://brew.sh/)) instead of apt-get on a Mac)
+(You can use [Homebrew](http://brew.sh/) instead of apt-get on a Mac)
 
 ##### Git  
 Git needs to be installed ([Download here](http://git-scm.com/download/win))
     
     sudo apt-get install git;
-(You can use ([Homebrew](http://brew.sh/)) instead of apt-get on a Mac)
+(You can use [Homebrew](http://brew.sh/) instead of apt-get on a Mac)
 
 ##### IIS
 _Actually you can use any web server with PHP configured, this guide uses IIS_

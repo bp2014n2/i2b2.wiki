@@ -1,4 +1,4 @@
-## Machine 1:
+## Test machines
 
 |---|---|
 | OS |  Max OS 10.10 |

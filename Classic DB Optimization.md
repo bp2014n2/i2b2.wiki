@@ -15,7 +15,7 @@
 | Level 1 (Mac)    | 72.1 / 64.4                 | 55.0 / 50.3            | 
 | Level 1 (Ubuntu) | 115.4 / 107.6               |                        |
 | Level 2 (Mac)    | 71.8 / 76.9                 | 68.2 / 68.0            |
-| Level 2 (Ubuntu) |                             |                        |
+| Level 2 (Ubuntu) | 1453.7 / 1182.5             |                        |
 | Level 3 (Mac)    |                             |                        |
 | Level 3 (Ubuntu) |                             |                        |
 | Diff Level 1     |                             |                        |

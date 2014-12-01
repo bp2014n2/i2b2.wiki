@@ -25,20 +25,25 @@ JDK 7 64-bit needs to be installed ([Download here](http://www.oracle.com/techne
 Environment variable _JAVA_HOME_ is set to _path/to/your/Java/jdk_ (usually contains a bin folder with _javac_)  
 Your _PATH_ contains _%JAVA_HOME%\bin_
 
+Tutorial how to have multiple JDKs installed on a Mac: ([Here](http://www.jayway.com/2014/01/15/how-to-switch-jdk-version-on-mac-os-x-maverick/))
+
 ##### Ant 
 Ant needs to be installed ([Download here](http://ant.apache.org/bindownload.cgi))  
 Environment variable _ANT_HOME_ is set to _path/to/your/ant_ (usually contains a bin folder with _ant_)  
 Your _PATH_ contains _%ANT_HOME%\bin_
 
     sudo apt-get install ant
+(You can use ([Homebrew](http://brew.sh/)) instead of apt-get on a Mac)
 
 ##### Git  
 Git needs to be installed ([Download here](http://git-scm.com/download/win))
     
     sudo apt-get install git;
+(You can use ([Homebrew](http://brew.sh/)) instead of apt-get on a Mac)
 
 ##### IIS
 _Actually you can use any web server with PHP configured, this guide uses IIS_
+_You can use Mamp Pro on a Mac_
 
 Internet Information Services needs to be activated on your Windows Machine  
 Activation:
@@ -56,8 +61,9 @@ For detailed information on how to set up a database locally, see [here](https:/
 ## 3. JBoss setup (Chapter 2.4)
 Download, save and unzip this [file](http://54.93.194.56/jboss.zip).  
 Set the environment variable _JBOSS_HOME_ to _path\to\your\jboss_  
-Open an administrator command prompt and locate the _JBOSS_HOME\bin_ folder  
-Execute the following commands
+Open an administrator command prompt/terminal and locate the _JBOSS_HOME\bin_ folder  
+
+On Windows execute the following commands
 
 ~~~
 service install
@@ -65,14 +71,19 @@ sc config JBAS72SVC start=auto
 net start JBAS72SVC
 ~~~
 
-Close the command prompt  
+On Mac use the following command:
+    sudo sh standalone.sh
+
+Close the command prompt/terminal  
 Check [http://localhost:9090/](http://localhost:9090/) for the JBoss start page  
 Check wether [http://localhost:9090/i2b2/services/listServices](http://localhost:9090/i2b2/services/listServices) responds with a list of services  
 
 ## 4. i2b2 Server-Common Install (Chapter 4)
 Clone our git Repository (https://github.com/bp2014n2/i2b2.git)  
-Stop the JBoss service by executing the following command from an administrator command prompt  
-`net stop JBAS72SVC`  
+Stop the JBoss service. 
+On Windows by executing the following command from an administrator command prompt  
+`net stop JBAS72SVC`
+On Mac via _crtl + c_
 In the your local copy of the repository, navigate to the edu.harvard.i2b2.server-common, open a command prompt and execute this command  
 `ant clean dist deploy jboss_pre_deployment_setup`
 
@@ -82,13 +93,12 @@ In the your local copy of the repository, navigate to the _edu.harvard.i2b2.pm_
 If you use another database than 54.93.194.65, you need to adjust the _etc/jboss/pm-ds.xml_ file  
 Now open a command prompt and execute this command  
 `ant -f master_build.xml clean build-all deploy`  
-Start the JBoss service by executing the following command from an administrator command prompt  
-`net start JBAS72SVC`  
+Start the JBoss service
 When opening [http://localhost:9090/i2b2/services/listServices](http://localhost:9090/i2b2/services/listServices), PMService should be listed  
 
 ## 6. i2b2 Administration Module Install (Chapter 6)
 In your local copy of the repository, find the admin folder  
-Copy it to your WebServers root (_C:\inetpub\wwwrot_)  
+Copy it to your WebServers root (e.g. _C:\inetpub\wwwrot_) or define a host that has its webroot to the admin folder. 
 Open [http://localhost/admin](http://localhost/admin)  
 Try logging in with the following credentials  
 **username:** i2b2  
@@ -96,7 +106,7 @@ Try logging in with the following credentials
 
 ## 7. i2b2 Web Client Install (Chapter 7)
 In your local copy of the repository, find the webclient folder  
-Copy it to your WebServers root (_C:\inetpub\wwwrot_)  
+Copy it to your WebServers root (e.g. _C:\inetpub\wwwrot_) or define a host that has its webroot to the webclient folder.
 Open [http://localhost/webclient](http://localhost/webclient)  
 Try logging in with the following credentials  
 **username:** demo  
@@ -111,8 +121,7 @@ Set _edu.harvard.i2b2.ontology.applicationdir_ to your _JBOSS_HOME/standalone/co
 If you use another database than 54.93.194.65, you need to adjust the _etc/jboss/ont-ds.xml_ file  
 Now open a command prompt in the _edu.harvard.i2b2.ontology_ folder and execute this command  
 `ant -f master_build.xml clean build-all deploy`  
-Start the JBoss service by executing the following command from an administrator command prompt  
-`net start JBAS72SVC`  
+Start the JBoss service 
 When opening [http://localhost:9090/i2b2/services/listServices](http://localhost:9090/i2b2/services/listServices), OntologyService should be listed
 
 ## 9. Data Repository (CRC) Cell Install (Chapter 10)
@@ -123,8 +132,7 @@ Set _edu.harvard.i2b2.crc.applicationdir_ to your _JBOSS_HOME/standalone/configu
 If you use another database than 54.93.194.65, you need to adjust the _etc/jboss/crc-ds.xml_ and _etc/spring/CRCLoaderApplicationContext.xml_ file  
 Now open a command prompt in the _edu.harvard.i2b2.crc_ folder and execute this command  
 `ant -f master_build.xml clean build-all deploy`  
-Start the JBoss service by executing the following command from an administrator command prompt  
-`net start JBAS72SVC`  
+Start the JBoss service
 When opening [http://localhost:9090/i2b2/services/listServices](http://localhost:9090/i2b2/services/listServices), QueryToolService should be listed
 
 # Optional Cells
@@ -137,8 +145,7 @@ Set _edu.harvard.i2b2.workplace.applicationdir_ to your _JBOSS_HOME/standalone/c
 If you use another database than 54.93.194.65, you need to adjust the _etc/jboss/work-ds.xml_ file  
 Now open a command prompt in the _edu.harvard.i2b2.workplace_ folder and execute this command  
 `ant -f master_build.xml clean build-all deploy`  
-Start the JBoss service by executing the following command from an administrator command prompt  
-`net start JBAS72SVC`  
+Start the JBoss service
 When opening [http://localhost:9090/i2b2/services/listServices](http://localhost:9090/i2b2/services/listServices), WorkplaceService should be listed
 
 ## 11. File Repository (FR) Cell Install (Chapter 12)
@@ -148,8 +155,7 @@ Set _edu.harvard.i2b2.fr.applicationdir_ to your _JBOSS_HOME/standalone/configur
 **Important:** Use _/_ in the _edu.harvard.i2b2.fr.applicationdir_ **NOT** _\_  
 Now open a command prompt in the _edu.harvard.i2b2.fr_ folder and execute this command  
 `ant -f master_build.xml clean build-all deploy`  
-Start the JBoss service by executing the following command from an administrator command prompt  
-`net start JBAS72SVC`  
+Start the JBoss service 
 When opening [http://localhost:9090/i2b2/services/listServices](http://localhost:9090/i2b2/services/listServices), FRService should be listed
 
 ## 12. Identity Management (IM) Cell Install (Chapter 13)
@@ -160,6 +166,8 @@ Set _edu.harvard.i2b2.im.applicationdir_ to your _JBOSS_HOME/standalone/configur
 If you use another database than 54.93.194.65, you need to adjust the _etc/jboss/im-ds.xml_ file  
 Now open a command prompt in the _edu.harvard.i2b2.im_ folder and execute this command  
 `ant -f master_build.xml clean build-all deploy`  
-Start the JBoss service by executing the following command from an administrator command prompt  
-`net start JBAS72SVC`  
+Start the JBoss service
 When opening [http://localhost:9090/i2b2/services/listServices](http://localhost:9090/i2b2/services/listServices), IMService should be listed
+
+## 13. Startup Script (Unix)
+Take a look at the startup script for the i2b2 installation on our server. Adjustments are needed for installing software (e.g. use brew instead of apt-get).

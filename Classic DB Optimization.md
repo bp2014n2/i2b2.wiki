@@ -7,13 +7,13 @@
 | RAM     | 16 GB 1600 MHz DDR3   | 4 GB DDR3             |
 | DISK    | SSD                   | SATA HDD              |
 
-### Results
+### Results - in sec
 
 | Query & machine -| PostgreSQL 9.3 (no changes) | machine 2             |
 |------------------|-----------------------------|-----------------------|
 | Level 1 (Mac)    | 72.1 / 64.4                 | | 
-| Level 1 (Ubuntu) | 115.4 / 107,6               | |
-| Level 2 (Mac)    | | |
+| Level 1 (Ubuntu) | 115.4 / 107.6               | |
+| Level 2 (Mac)    | 71.8 / 76.9                 | |
 | Level 2 (Ubuntu) | | |
 | Level 3 (Mac)    | | |
 | Level 3 (Ubuntu) | | |
@@ -21,7 +21,6 @@
 | Diff Level 2     | | |
 | Diff Level 3     | | |
 
-** results in sec
 
 #####Query 1
 - 72.1 sec

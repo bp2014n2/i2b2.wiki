@@ -60,12 +60,15 @@
 - 63.9 sec
 
 
-## 3. 4GB 
+## 3. 4GB / Direct SQL
 
 | Value              | Default | Adjusted |
 |:-------------------|:-------:|:--------:|
 |shared_buffers      | 128MB   | 4GB      |
 |work_mem            | unset   | 4GB      |
+
+#####Query 2
+- 18.6
 
 #####Query 3
 - 74.5 sec

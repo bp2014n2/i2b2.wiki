@@ -73,7 +73,7 @@ CREATE FOREIGN TABLE i2b2demodata.observation_fact
     upload_id integer
 )
 SERVER cstore_server
-OPTIONS(compression 'pglz');
+OPTIONS(compression 'pglz', block_row_count '40000', stripe_row_count  '600000');
 ALTER FOREIGN TABLE i2b2demodata.observation_fact OWNER TO i2b2demodata;
 ~~~
 

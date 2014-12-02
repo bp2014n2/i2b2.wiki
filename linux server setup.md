@@ -1,4 +1,4 @@
-#Setup database server
+##Setup database server
 ###Required programs
 
 sudo apt-get install postgresql
@@ -72,7 +72,7 @@ Now we load the i2b2 sample data
     ant -f data_build.xml create_workdata_tables_release_1-7
     ant -f data_build.xml db_workdata_load_data
 
-#Setup app server
+##Setup app server
 ###i2b2 installation
 Just copy and paste the following line into a terminal of an ubuntu system. 
 It will install Git, add the necessary keys, clone the repository and run the setup.sh from the repository which contains further setup.

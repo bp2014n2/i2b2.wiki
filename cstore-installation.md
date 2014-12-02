@@ -16,14 +16,14 @@ git clone https://github.com/citusdata/cstore_fdw.git
 ~~~
 
 Build and install cstore_fdw
-~~~
+~~~bash
 cd cstore_fdw
 make
 sudo make install
 ~~~
 
 Add cstore library to PostgreSQL and restart
-~~~
+~~~bash
 sudo su
 sed "s/#shared_preload_libraries = ''/shared_preload_libraries = 'cstore_fdw'/g" /etc/postgresql/9.3/main/postgresql.conf -i
 /etc/init.d/postgresql restart
@@ -31,22 +31,24 @@ exit
 ~~~
 
 Create extension and server
-~~~
+~~~bash
 sudo -u postgres psql -d i2b2 -c "CREATE EXTENSION cstore_fdw;"
 sudo -u postgres psql -d i2b2 -c "CREATE SERVER cstore_server FOREIGN DATA WRAPPER cstore_fdw;"
 ~~~
 
 Now we move the observation_fact table to cstore  
 Log in to the i2b2 database
-
-    sudo -u postgres psql -d i2b2
+~~~bash
+sudo -u postgres psql -d i2b2
+~~~
 
 Drop the observation_fact table
-
-    DROP TABLE i2b2demodata.observation_fact;
+~~~bash
+DROP TABLE i2b2demodata.observation_fact;
+~~~
 
 Create a foreign table
-~~~
+~~~sql
 CREATE FOREIGN TABLE i2b2demodata.observation_fact
 (
     encounter_num integer NOT NULL,
@@ -80,5 +82,8 @@ ALTER FOREIGN TABLE i2b2demodata.observation_fact OWNER TO i2b2demodata;
 (text_search_index is not included in the CSV dataset anymore. If needed in the future, add it with `text_search_index serial NOT NULL`)
 
 Load data
+~~~sql
+COPY i2b2demodata.observation_fact FROM '/path/to/dataset/datamart/observation_fact.csv' DELIMITER '|' CSV;
+~~~
 
-    COPY i2b2demodata.observation_fact FROM '/path/to/dataset/datamart/observation_fact.csv' DELIMITER '|' CSV;
+We suggest to load `patient_dimension` as cstore table, too

@@ -2,7 +2,7 @@
 
 Test Environment: VM: Ubuntu 14.04.1, 5GB RAM, 2x3.2GHz Intel i5  on reduced observation_fact with 1 million entries.
 
-[Spreadsheet](https://docs.google.com/spreadsheets/d/1OlgkG5piwl2gOlOtK5mowzompP9aCX9wldXi28TZce4/edit?usp=sharing)
+[Spreadsheet](https://docs.google.com/spreadsheets/d/1mlsHQOflY6mUNtBJH6cyqcQ1GiTwOog_lpaQomGbj0c/edit?usp=sharing)
 
 Average of 5 runs per level, default cache settings
 

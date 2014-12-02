@@ -2,15 +2,29 @@
 
 Test Environment: VM: Ubuntu 14.04.1, 5GB RAM, 2x3.2GHz Intel i5  on reduced observation_fact with 1 million entries.
 
-## No In-Memory 
-Level 1 (Anästhesiologie):  2.1 secs  
-Level 2:  17,7  
-Level 3:  
+[Spreadsheet](https://docs.google.com/spreadsheets/d/1OlgkG5piwl2gOlOtK5mowzompP9aCX9wldXi28TZce4/edit?usp=sharing)
 
-## In-Memory (with 3GB RAM drive)
-Level 1:   
-Level 2:  
-Level 3:  
+Average of 5 runs per level, default cache settings
+
+| | no in-memory | in-memory using 3GB tempfs ramdisk| 
+| --- | --- |  --- |
+| Level 1 | 2038ms  | 1961ms  |
+| Level 2 | 1401ms | 809ms |
+| Level 3 | 31471ms | 27,000ms|
+
+## Details
+
+### Level 1
+![image]()
+
+### Level 2
+![image]()
+
+### Level 3
+![image]()
+
+### Comparison
+![image]()
 
 #Queries
 

@@ -10,7 +10,7 @@ Average of 5 runs per level, default cache settings
 | --- | --- |  --- |
 | Level 1 | 2038ms  | 1961ms  |
 | Level 2 | 1401ms | 809ms |
-| Level 3 | 31471ms | 27,000ms|
+| Level 3 | 31471ms | 27000ms|
 
 ## Details
 
@@ -24,7 +24,7 @@ Average of 5 runs per level, default cache settings
 ![image]()
 
 ### Comparison
-![image]()
+![image](https://docs.google.com/spreadsheets/d/1mlsHQOflY6mUNtBJH6cyqcQ1GiTwOog_lpaQomGbj0c/pubchart?oid=356434257&format=interactive)
 
 #Queries
 

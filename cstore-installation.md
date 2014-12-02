@@ -5,7 +5,7 @@ Make sure you have postgres installed (this guide uses 9.3)
 ### Setup
 
 Install dependencies and clone the GitHub repository of cstore
-~~~
+~~~bash
 sudo apt-get -y install libpq-dev
 sudo apt-get -y install postgresql-server-dev-9.3
 sudo apt-get -y install git

@@ -31,7 +31,7 @@ Execute the following commands
     echo "host    all             all             141.89.224.0/21         md5" >> /etc/postgresql/9.3/main/pg_hba.conf
 
     sed "s/#listen_addresses = '\*'/listen_addresses = '*'/g" /etc/postgresql/9.3/main/postgresql.conf -i
-/etc/init.d/postgresql restart
+    /etc/init.d/postgresql restart
     exit
 
 ###Load data

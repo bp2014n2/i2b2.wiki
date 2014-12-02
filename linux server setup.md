@@ -1,11 +1,9 @@
 ##Setup database server
 ###Required programs
 
-sudo apt-get install postgresql
-
-sudo apt-get install ant
-
-sudo apt-get install unzip
+    sudo apt-get install postgresql
+    sudo apt-get install ant
+    sudo apt-get install unzip
 
 ###Configuring PostgreSQL
 Setting password

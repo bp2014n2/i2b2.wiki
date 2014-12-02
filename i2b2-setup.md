@@ -6,4 +6,4 @@
 
 # Linux
 Follow this guide when installing on a (linux) server  
-[[Linux setup|i2b2 Linux setup]]
+[[Linux setup|Linux server setup]]

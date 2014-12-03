@@ -6,20 +6,20 @@ Average of 10 runs per level, default cache settings
 
 | |PostgreSQL (row-oriented) | PostgreSQL with cstore | CitusDB-Cluster without cstore | CitusDB-Cluster with cstore |
 | --- | --- | --- | --- | --- |
-| Level 1 | 111.1s  | 59.4s  | | |
-| Level 2 | 1035.9s | 163.6s | | |
-| Level 3 | | | | |
+| Level 1 | 111.1s  | 58.6s   | | |
+| Level 2 | 1035.9s | 148.6s  | | |
+| Level 3 | 2422.1s | 1449.6s | | |
 
 ## Details
 
 ### Level 1
-![image](https://cloud.githubusercontent.com/assets/2177801/5238320/9f69f11a-78b4-11e4-869d-2f4de0b800c8.png)
+![image](https://cloud.githubusercontent.com/assets/2177801/5278935/60fd809a-7adf-11e4-8d87-b5e10c82b8c7.png)
 
 ### Level 2
-![image](https://cloud.githubusercontent.com/assets/2177801/5238321/a74d1de4-78b4-11e4-8e27-898f24878419.png)
+![image](https://cloud.githubusercontent.com/assets/2177801/5278939/667e0030-7adf-11e4-8f0c-dcde5291b663.png)
 
 ### Level 3
-![image](https://cloud.githubusercontent.com/assets/2177801/5242444/7de1e438-7933-11e4-940b-60d538e5aa9d.png)
+![image](https://cloud.githubusercontent.com/assets/2177801/5278940/6d4393d0-7adf-11e4-8093-b7d3970822ca.png)
 
 ### Comparison
-![image](https://cloud.githubusercontent.com/assets/2177801/5242447/87bcf970-7933-11e4-9bf4-c987b8843b7c.png)
+![image](https://cloud.githubusercontent.com/assets/2177801/5278942/722cdbf4-7adf-11e4-8aa3-870b1f68f6f6.png)

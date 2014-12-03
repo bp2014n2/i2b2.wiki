@@ -78,7 +78,7 @@ Query Execution Plan 9.3 vs. 9.4 (Query 1):
 
 ## 3. 4GB / Yearly Partitions
 
-#####Query 2
+#####Query 2 ([modified](https://github.com/bp2014n2/i2b2/wiki/Modified-Level-2))
 - 1.4s
 
 #####Query 3

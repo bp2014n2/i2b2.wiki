@@ -272,7 +272,8 @@ _…und dürfen noch nicht operiert worden sein (aktuell in unseren Daten noch n
 
 ### Benchmark
 ~ 8 Minuten
-Ergebnis: ~61T valide Patienten
+
+Resultset (EVA 3.x): ~61T valid patients, see S3
 
 
 ### SQL

@@ -275,6 +275,7 @@ _…und dürfen noch nicht operiert worden sein (aktuell in unseren Daten noch n
 
 Resultset (EVA 3.x): ~61T valid patients, see S3
 
+63774 Patienten
 
 ### SQL
 

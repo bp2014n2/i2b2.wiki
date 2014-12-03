@@ -75,3 +75,11 @@ Query Execution Plan 9.3 vs. 9.4 (Query 1):
 
 #####Query 3
 - 74.5 sec
+
+## 3. 4GB / Yearly Partitions
+
+#####Query 2
+- 1.4s
+
+#####Query 3
+- 50.4 sec

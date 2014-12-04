@@ -13,6 +13,7 @@
 - [AWS Server](https://github.com/bp2014n2/i2b2/wiki/AWS-Server)
 - [CitusDB](https://github.com/bp2014n2/i2b2/wiki/CitusDB)
 - [Jenkins](https://github.com/bp2014n2/i2b2/wiki/Jenkins)
+- [In-Memory](https://github.com/bp2014n2/i2b2/wiki/In-Memory)
 
 ### Laufende Analysen
 - [Test Queries](https://github.com/bp2014n2/i2b2/wiki/Test-Queries)

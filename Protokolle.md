@@ -15,3 +15,4 @@
 | 20.11.14 |[[3. Sprint Meeting|20.11.14 Sprint]] |
 | 24.11.14 |[[Telko|24.11.14 Telko]] |
 | 01.12.14 |[[Telko|01.12.14 Telko]] |
+| 04.12.14 |[[4. Sprint Meeting|04.12.14 Sprint]] |

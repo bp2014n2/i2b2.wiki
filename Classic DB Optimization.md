@@ -9,6 +9,7 @@
 | RAM     | 16 GB 1600 MHz DDR3   | 4 GB DDR3             |
 | DISK    | SSD                   | SATA HDD              |
 
+
 ## 1. PostgreSQL 9.3 vs PostgreSQL 9.4
 
 | Query & machine -| PostgreSQL 9.3 (no changes) | PostgreSQL 9.4 (no changes) |
@@ -19,6 +20,8 @@
 
 
 Query Execution Plan 9.3 vs. 9.4 (Query 1): 
+
+![image](https://cloud.githubusercontent.com/assets/3071446/5294516/ed503fae-7b86-11e4-8dda-1d227a449b36.JPG)
 
 
 ## 2. general config changes
@@ -42,10 +45,7 @@ Query Execution Plan 9.3 vs. 9.4 (Query 1):
 | Level 2 (Mac)    | 71.8 / 76.9                 | 68.2 / 68.0            |
 | Level 2 (Ubuntu) | 1453.7 / 1182.5             |                        |
 | Level 3 (Mac)    | 176.3                       |                        |
-| Level 3 (Ubuntu) |                             |                        |
-| Diff Level 1     |                             |                        |
-| Diff Level 2     |                             |                        |
-| Diff Level 3     |                             |                        |
+| Level 3 (Ubuntu) | 1394.9 / 1098.2             |                        |
 
 
 ## 3. shared buffer

@@ -16,6 +16,7 @@
 - [In-Memory](https://github.com/bp2014n2/i2b2/wiki/In-Memory)
 
 ### Laufende Analysen
+- [Measurement Setup](https://github.com/bp2014n2/i2b2/wiki/Measurement-Setup)
 - [Test Queries](https://github.com/bp2014n2/i2b2/wiki/Test-Queries)
 - [i2b2 performance parameters](https://github.com/bp2014n2/i2b2/wiki/i2b2-performance-parameters)
 

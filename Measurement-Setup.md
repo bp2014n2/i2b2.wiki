@@ -1,0 +1,14 @@
+### Measurement environment
+
+Each measurement is performed in a virtual Ubuntu machine running on the BP workstations.
+Ideally there a no applications running in background (e.g. Chrome or other disk writing software).
+
+A running image is distributed in the team.
+
+### Measurement process
+
+The following code line performs a single measurement, sums all seperate execution times and prints the overall execution time for a specific level.
+
+[t.b.a]
+
+Perform this measurement 10 times for each level and use the average value for comparisons.

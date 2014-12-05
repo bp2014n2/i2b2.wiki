@@ -1,7 +1,7 @@
 ### Measurement environment
 
 Each measurement is performed in a virtual Ubuntu machine running on the BP workstations.
-Ideally there a no applications running in background (e.g. Chrome or other disk writing software).
+Make sure that there are no applications running in background (e.g. Chrome or other disk writing software).
 
 A running image is distributed in the team.
 

@@ -3,8 +3,8 @@
 To create a ramdisk execute the following commands:
 ~~~
 sudo mkdir /media/ramdisk #or where you want to mount your ramdisk
-sudo chown postgres /media/ramdisk #or your database root user
 sudo mount -t tmpfs -o size=6000M tmpfs /media/ramdisk
+sudo chown postgres /media/ramdisk #or your database root user
 ~~~
 If you want to assure that there is no data written into swap use:
 ~~~

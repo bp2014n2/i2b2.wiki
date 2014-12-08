@@ -18,7 +18,7 @@ Next, we truncate all data. The observation_fact table will be our master table 
 TRUNCATE i2b2demodata.observation_fact;
 ~~~
 
-We now need to create our partitions manually. Each partition inherits from our master table and has a constraint for which can be stored inside.
+We now need to create our partitions manually. Each partition inherits from our master table and has a constraint for which data can be stored inside.
 ~~~sql
 CREATE TABLE i2b2demodata.observation_fact_b2007 (
     CHECK ( start_date < TIMESTAMP '2007-01-01 00:00:00' )

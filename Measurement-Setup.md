@@ -3,6 +3,12 @@
 Each measurement is performed in a virtual Ubuntu machine running on the BP workstations.
 Make sure that there are no applications running in background (e.g. Chrome or other disk writing software).
 
+VM settings:
+- Ubuntu 14.04
+- 2 Cores
+- 6 GB RAM
+- 64 GB HDD
+
 A running image is distributed in the team.
 
 ### Measurement process

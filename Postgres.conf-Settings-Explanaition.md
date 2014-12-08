@@ -3,6 +3,7 @@
 ##postgresql.conf
 
 #####mac location: ~/Library/Application Support/Postgres/var-9.3/postgresql.conf
+#####ubuntu location: /etc/postgresql/9.3/main/postgresql.conf
 
 ####shared_buffers (default 24MB)
 - Speicherblock, den PostgreSQL nutzt um Requests im Arbeitsspeicher zu halten / laden, die auf kernel buffer oder CPU warten

@@ -1,4 +1,4 @@
-##In-Memory Setup
+##Setup
 
 To create a ramdisk execute the following commands:
 ~~~

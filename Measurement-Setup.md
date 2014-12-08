@@ -15,6 +15,10 @@ A running image is distributed in the team.
 
 The following code line performs a single measurement, sums all seperate execution times and prints the overall execution time for a specific level.
 
-[t.b.a]
+Use get_times.sh from masterbranch to measure the query times of sql files.
+~~~
+Usage: (Example)
+sudo sh get_times.sh level1.sql
+~~~
 
 Perform this measurement 10 times for each level and use the average value for comparisons.

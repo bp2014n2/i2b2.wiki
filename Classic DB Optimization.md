@@ -1,15 +1,5 @@
 ### [Explanaition of settings](https://github.com/bp2014n2/i2b2/wiki/Postgres.conf-Settings-Explanaition)
 
-## Test machines
-
-| citeria | machine 1             | machine 2             |
-|---------|-----------------------|-----------------------|
-| OS      | Mac OS 10.10          | Ubuntu 14.04 (64 bit) | 
-| CPU     | 2,8 GHz Intel Core i7 | 3,2 GHz Intel Core i5 |
-| RAM     | 16 GB 1600 MHz DDR3   | 4 GB DDR3             |
-| DISK    | SSD                   | SATA HDD              |
-
-
 ## 1. PostgreSQL 9.3 vs PostgreSQL 9.4
 
 | Query & machine -| PostgreSQL 9.3 (no changes) | PostgreSQL 9.4 beta 3 (no changes) | PostgreSQL 9.4 RC1 (no changes) |
@@ -34,14 +24,11 @@
 |full_page_writes    | on      | off      |
 
 
-| Query & machine -| PostgreSQL 9.3 (no changes) | general config changes |
-|------------------|-----------------------------|------------------------|
-| Level 1 (Mac)    | 72.1 / 64.4                 | 55.0 / 50.3            | 
-| Level 1 (Ubuntu) | 115.4 / 107.6               |                        |
-| Level 2 (Mac)    | 71.8 / 76.9                 | 68.2 / 68.0            |
-| Level 2 (Ubuntu) | 1453.7 / 1182.5             |                        |
-| Level 3 (Mac)    | 176.3                       |                        |
-| Level 3 (Ubuntu) | 1394.9 / 1098.2             |                        |
+| Query & machine -| PostgreSQL 9.4 RC1 (no changes) | general config changes |
+|------------------|---------------------------------|------------------------|
+| Level 1 (Ubuntu) | 115.4 / 107.6                   |                        |
+| Level 2 (Ubuntu) | 1453.7 / 1182.5                 |                        |
+| Level 3 (Ubuntu) | 1394.9 / 1098.2                 |                        |
 
 
 ## 3. shared buffer

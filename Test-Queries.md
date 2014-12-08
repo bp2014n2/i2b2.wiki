@@ -7,8 +7,8 @@ For each query has been generated an sql file, which performs all necessary prep
 Create tables for i2b2
 
 ~~~sql
-drop table QUERY_GLOBAL_TEMP;
-drop table DX;
+DROP TABLE IF EXISTS QUERY_GLOBAL_TEMP;
+DROP TABLE IF EXISTS DX;
 --drop table MASTER_QUERY_GLOBAL_TEMP;
 
 CREATE TEMP TABLE QUERY_GLOBAL_TEMP (

@@ -19,16 +19,15 @@
 |work_mem            | unset   | 2GB      |
 |maintenance_work_mem| unset   | 16MB     |
 |max_stack_depth     | unset   | 7680kB   |
-|fsync               | on      | off      |
-|synchronous_commit  | on      | off      |
-|full_page_writes    | on      | off      |
+
+* unset in PostgreSQL 9.4 RC1: fsync, synchronous_commit, full_page_writes
 
 
 | Query & machine -| PostgreSQL 9.4 RC1 (no changes) | general config changes |
 |------------------|---------------------------------|------------------------|
-| Level 1 (Ubuntu) | 115.4 / 107.6                   |                        |
-| Level 2 (Ubuntu) | 1453.7 / 1182.5                 |                        |
-| Level 3 (Ubuntu) | 1394.9 / 1098.2                 |                        |
+| Level 1 (Ubuntu) | 94.0 / 78.1                     |                        |
+| Level 2 (Ubuntu) | 13.8 / 6.6                      |                        |
+| Level 3 (Ubuntu) | 23.6 / 22.7                     |                        |
 
 
 ## 3. shared buffer

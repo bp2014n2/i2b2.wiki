@@ -1,1 +1,0 @@
-For comparable testing we all use the same virtual machine, which is an Ubuntu 14.04 system with 5 GB RAM & 4 CPU cores. A set up machine with i2b2 installed and all the database loaded can be found in the **eha-hpcc** bucket on the S3.

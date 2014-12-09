@@ -6,8 +6,8 @@ Make sure that there are no applications running in background (e.g. Chrome or o
 VM settings:
 - Ubuntu 14.04
 - 2 Cores
-- 6 GB RAM
-- 64 GB HDD
+- 4 GB RAM
+- 128 GB HDD
 
 A running image is distributed in the team.
 

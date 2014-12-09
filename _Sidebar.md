@@ -8,6 +8,7 @@
 - [[i2b2 setup]]
 - [[Database setup]]
 - [[Data loading | Daten laden]]
+- [[Standard testing environment]]
 
 ### Documentation
 - [[AWS Server]]

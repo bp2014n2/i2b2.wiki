@@ -33,6 +33,9 @@ COPY i2b2demodata.provider_dimension(PROVIDER_ID, PROVIDER_PATH, NAME_CHAR, PROV
 
 TRUNCATE i2b2demodata.patient_dimension;
 COPY i2b2demodata.patient_dimension(PATIENT_NUM, VITAL_STATUS_CD, BIRTH_DATE, DEATH_DATE, SEX_CD, AGE_IN_YEARS_NUM, LANGUAGE_CD, RACE_CD, MARITAL_STATUS_CD, RELIGION_CD, ZIP_CD, STATECITYZIP_PATH, INCOME_CD, PATIENT_BLOB, UPDATE_DATE, DOWNLOAD_DATE, IMPORT_DATE, SOURCESYSTEM_CD, UPLOAD_ID) FROM '/path/to/stammdaten/patient_dimension.csv' DELIMITER '|' CSV;
+
+\i Your/Path/testdata/datamart/concept_dimension.sql
+\i Your/Path/testdata/datamart/modifier_dimension.sql
 ~~~
 
 ###Creating Ontologies

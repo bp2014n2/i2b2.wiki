@@ -90,6 +90,43 @@ Duration:  35301.297 ms
 * Running Query Level-3.sql
 * Duration:  43880.781 ms
 
+####RAM & Partitions
+~~~
+Running Level-1.sql
+Duration:  27809.572 ms
+Duration:  27770.815 ms
+Duration:  29299.344 ms
+Duration:  27733.334 ms
+Duration:  27649.369 ms
+Duration:  27723.527 ms
+Duration:  27781.578 ms
+Duration:  27974.652 ms
+Duration:  27716.698 ms
+Duration:  27709.813 ms
+Running Level-2.sql
+Duration:  5181.244 ms
+Duration:  5187.242 ms
+Duration:  5173.686 ms
+Duration:  5157.313 ms
+Duration:  5160.848 ms
+Duration:  5136.113 ms
+Duration:  5163.470 ms
+Duration:  5132.917 ms
+Duration:  5185.085 ms
+Duration:  5126.661 ms
+Running Level-3.sql
+Duration:  35418.063 ms
+Duration:  35355.516 ms
+Duration:  35333.326 ms
+Duration:  35274.340 ms
+Duration:  35362.986 ms
+Duration:  35317.777 ms
+Duration:  35405.749 ms
+Duration:  35489.959 ms
+Duration:  35321.218 ms
+Duration:  35463.298 ms
+~~~
+
 # Results
 
 Test Environment: VM: Ubuntu 14.04.1, 5GB RAM, 2x3.2GHz Intel i5  on reduced observation_fact with 1 million entries.

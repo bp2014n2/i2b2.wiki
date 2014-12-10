@@ -9,14 +9,6 @@ AWS:
 * Running Query Level-3.sql
 * Duration:  43915.823 ms
 
-####After Partitioning
-Running Query Level-1.sql
-Duration:  13.822 ms
-Running Query Level-2.sql
-Duration:  36.170 ms
-Running Query Level-3.sql
-Duration:  23913.348 ms
-
 ####RAM Only
 * Running Query Level-1.sql
 * Duration:  30986.627 ms

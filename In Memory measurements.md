@@ -1,3 +1,13 @@
+#ToDo: Format
+AWS:
+
+Running Query Level-1.sql
+Duration:  30986.627 ms
+Running Query Level-2.sql
+Duration:  11095.785 ms
+Running Query Level-3.sql
+Duration:  43880.781 ms
+
 # Results
 
 Test Environment: VM: Ubuntu 14.04.1, 5GB RAM, 2x3.2GHz Intel i5  on reduced observation_fact with 1 million entries.

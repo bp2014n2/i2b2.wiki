@@ -45,6 +45,43 @@ Duration:  43808.031 ms
 Duration:  43714.649 ms
 ~~~
 
+####With Partitions
+~~~
+Running Level-1.sql
+Duration:  28350.050 ms
+Duration:  27738.722 ms
+Duration:  28348.261 ms
+Duration:  27645.445 ms
+Duration:  28813.637 ms
+Duration:  27656.320 ms
+Duration:  28778.314 ms
+Duration:  27681.753 ms
+Duration:  28287.040 ms
+Duration:  27577.667 ms
+Running Level-2.sql
+Duration:  5102.555 ms
+Duration:  5079.207 ms
+Duration:  5111.450 ms
+Duration:  5059.269 ms
+Duration:  5100.793 ms
+Duration:  5052.646 ms
+Duration:  5097.637 ms
+Duration:  5046.390 ms
+Duration:  5106.061 ms
+Duration:  5050.121 ms
+Running Level-3.sql
+Duration:  35263.495 ms
+Duration:  35225.399 ms
+Duration:  35262.535 ms
+Duration:  35179.952 ms
+Duration:  35199.469 ms
+Duration:  35276.911 ms
+Duration:  35283.138 ms
+Duration:  35343.998 ms
+Duration:  35267.453 ms
+Duration:  35301.297 ms
+~~~
+
 ####RAM Only
 * Running Query Level-1.sql
 * Duration:  30986.627 ms

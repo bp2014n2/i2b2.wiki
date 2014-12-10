@@ -9,6 +9,42 @@ AWS:
 * Running Query Level-3.sql
 * Duration:  43915.823 ms
 
+~~~
+Running Level-1.sql
+Duration:  104360.210 ms
+Duration:  31482.515 ms
+Duration:  30803.393 ms
+Duration:  32165.747 ms
+Duration:  31061.223 ms
+Duration:  31430.518 ms
+Duration:  31144.480 ms
+Duration:  32123.580 ms
+Duration:  31172.797 ms
+Duration:  31198.095 ms
+Running Level-2.sql
+Duration:  11746.611 ms
+Duration:  10966.906 ms
+Duration:  10923.492 ms
+Duration:  10912.742 ms
+Duration:  10925.140 ms
+Duration:  10892.514 ms
+Duration:  10939.348 ms
+Duration:  10904.231 ms
+Duration:  10937.999 ms
+Duration:  10943.183 ms
+Running Level-3.sql
+Duration:  43958.489 ms
+Duration:  43763.743 ms
+Duration:  43856.941 ms
+Duration:  43817.063 ms
+Duration:  43745.974 ms
+Duration:  43695.576 ms
+Duration:  43679.324 ms
+Duration:  43630.685 ms
+Duration:  43808.031 ms
+Duration:  43714.649 ms
+~~~
+
 ####RAM Only
 * Running Query Level-1.sql
 * Duration:  30986.627 ms

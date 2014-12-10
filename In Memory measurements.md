@@ -1,12 +1,12 @@
 #ToDo: Format
 AWS:
 
-Running Query Level-1.sql
-Duration:  30986.627 ms
-Running Query Level-2.sql
-Duration:  11095.785 ms
-Running Query Level-3.sql
-Duration:  43880.781 ms
+* Running Query Level-1.sql
+* Duration:  30986.627 ms
+* Running Query Level-2.sql
+* Duration:  11095.785 ms
+* Running Query Level-3.sql
+* Duration:  43880.781 ms
 
 # Results
 

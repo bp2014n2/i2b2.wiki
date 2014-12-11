@@ -1,5 +1,4 @@
-#ToDo: Format
-AWS:
+#AWS Messergebnisse
 
 ####Before Partitioning
 * Running Query Level-1.sql

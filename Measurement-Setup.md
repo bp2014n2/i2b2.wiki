@@ -9,7 +9,7 @@ VM settings:
 - 4 GB RAM
 - 128 GB HDD
 
-A running image is distributed in the team.
+**A running image named "StandardizedUbuntuSystem" is available on the S3 in the eha-hpcc bucket.**
 
 ### Measurement process
 

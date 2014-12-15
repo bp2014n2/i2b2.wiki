@@ -11,6 +11,18 @@
 - PostgreSQL verlässt sich beim Cache sehr auf das OS, für dieses sollte also noch genügend zur Verfügung stehen
 - Gute Möglichkeit des Austestens: sehr hohen Wert setzen, mit ipcs die shared memory usage beobachten und den 1.5 - 2 fachen Wert der Ausnutzung bei starker Benutzung verwenden
 
+###Measure Shared Buffers
+~~~SQL
+SELECT c.relname, count(*) AS buffers
+FROM pg_buffercache b INNER JOIN pg_class c
+ON b.relfilenode = pg_relation_filenode(c.oid) AND
+   b.reldatabase IN (0, (SELECT oid FROM pg_database
+                         WHERE datname = current_database()))
+GROUP BY c.relname
+ORDER BY 2 DESC
+LIMIT 10;
+~~~
+
 ####effective_cache_size (default 128MB)
 - Gibt die Speichermenge an, die das Betriebssystem für PostgreSQL in den "härtesten Zeiten" zur Verfügung stellen wird
 - Danach wird unter anderem der Query Plan generiert

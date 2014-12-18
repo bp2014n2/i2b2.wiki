@@ -13,8 +13,8 @@ sudo mount -t ramfs ramfs /media/ramdisk
 Afterwards log into psql i2b2 as postgres (or your database and user).
 Execute the following SQL commands, to create a tablespace on the ramdisk and move the observation_fact table into ram:
 ~~~
-create tablespace ramdisk location '/media/ramdisk';
-alter table i2b2demodata.observation_fact set tablespace ramdisk;
+CREATE TABLESPACE ramdisk LOCATION '/media/ramdisk';
+ALTER TABLE i2b2demodata.observation_fact SET TABLESPACE ramdisk;
 ~~~
 You can alter every tables' tablespace (/location) this way.
 

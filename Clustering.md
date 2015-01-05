@@ -7,5 +7,5 @@ CLUSTER table USING index;
 For our database we could cluster like that
 
 ~~~sql
-CLUSTER i2b2demodata.observation_fact USING OFIDX_ClusteredConcept;
+CLUSTER i2b2demodata.observation_fact USING OF_IDX_ClusteredConcept;
 ~~~

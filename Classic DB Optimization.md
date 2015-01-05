@@ -29,6 +29,8 @@ The table we partitioned is `i2b2demodata.observation_fact`
 | Level 2 | 1627.178 | 1214.269 (-25.4%) |
 | Level 3 | 3378.083 | 2301.551 (-31.7%) |
 
+![image](https://cloud.githubusercontent.com/assets/3071446/5612967/42efc33e-94dd-11e4-9a62-247630c57770.png)
+
 ##Total
 
 |         | Standard | Configuration | Partitioning     | Clustering       | PostgreSQL 9.4    | Merged          |

@@ -6,6 +6,6 @@ CLUSTER table USING index;
 
 For our database we could cluster like that
 
-~~sql
+~~~sql
 CLUSTER i2b2demodata.observation_fact USING OFIDX_ClusteredConcept;
 ~~~

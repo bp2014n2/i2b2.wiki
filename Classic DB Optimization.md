@@ -1,3 +1,21 @@
+##Configuration
+
+##Partitioning
+The table we partitioned is `i2b2demodata.observation_fact`
+
+|         | Standard | start_date       | concept_cd       |
+| ------- | -------- | ---------------- | ---------------- |
+| Level 1 |  141.550 | 184.479 (+30.3%) | 257.153 (+81.7%) |
+| Level 2 | 1627.178 |  10.312 (-99.4%) |  54.636 (-96.6%) |
+| Level 3 | 3378.083 |  45.965 (-98.6%) | 434.474 (-87.1%) |
+
+##Clustering
+
+##PostgreSQL 9.4
+
+***
+#OLD
+
 ### [Explanaition of settings](https://github.com/bp2014n2/i2b2/wiki/Postgres.conf-Settings-Explanaition)
 
 ## 1. PostgreSQL 9.3 vs PostgreSQL 9.4

@@ -37,4 +37,4 @@ The table we partitioned is `i2b2demodata.observation_fact`
 | Level 2 | 1627.178 |               |  10.312 (-99.4%) | 136.505 (-91.6%) | 1214.269 (-25.4%) |  5.674 (-99.7%) |
 | Level 3 | 3378.083 |               |  45.965 (-98.6%) |  39.901 (-98.8%) | 2301.551 (-31.7%) | 31.937 (-99.1%) |
 
-![image](https://cloud.githubusercontent.com/assets/2177801/5612298/f9733880-94d2-11e4-8803-aff53f212e6d.png)
+![image](https://cloud.githubusercontent.com/assets/2177801/5612566/600ef418-94d7-11e4-975c-34158b35b286.png)

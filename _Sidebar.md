@@ -15,6 +15,7 @@
 - [[Jenkins]]
 - [[In-Memory]]
 - [[Partitioning]]
+- [[Clustering]]
 
 ### Laufende Analysen
 - [[Measurement Setup]]

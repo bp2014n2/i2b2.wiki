@@ -11,6 +11,12 @@ The table we partitioned is `i2b2demodata.observation_fact`
 
 ##Clustering
 
+|         | Standard | OF_IDX_ClusteredConcept |
+| ------- | -------- | ---------------- |
+| Level 1 |  141.550 | 147.768  (+4.4%) |
+| Level 2 | 1627.178 | 136.505 (-91.6%) |
+| Level 3 | 3378.083 |  39.901 (-98.8%) |
+
 ##PostgreSQL 9.4
 
 ***

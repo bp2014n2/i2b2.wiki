@@ -1,4 +1,4 @@
-#AWS Messergebnisse
+##AWS Messergebnisse
 
 ####Before Partitioning
 * Running Query Level-1.sql
@@ -126,7 +126,7 @@ Duration:  35321.218 ms
 Duration:  35463.298 ms
 ~~~
 
-# Results
+## Results
 
 Test Environment: VM: Ubuntu 14.04.1, 5GB RAM, 2x3.2GHz Intel i5  on reduced observation_fact with 1 million entries.
 

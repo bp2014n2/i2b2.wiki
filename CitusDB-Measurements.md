@@ -1,25 +1,14 @@
-[Spreadsheet](https://docs.google.com/spreadsheets/d/1OlgkG5piwl2gOlOtK5mowzompP9aCX9wldXi28TZce4/edit?usp=sharing)
+## CStore
 
-## Results
+The column-oriented table is `i2b2demodata.observation_fact`. We ordered by start_date and concept_cd.
+The table `patient_dimension`is stored in column-orientation, too.
 
-Average of 10 runs per level, default cache settings
+|         | Standard | start_date        | concept_cd        |
+| ------- | -------- | ----------------- | ----------------- |
+| Level 1 |  141.550 |   52.617 (-62.8%) |   61.406 (-56.6%) |
+| Level 2 | 1627.178 |  151.431 (-90.7%) |  149.505 (-90.8%) |
+| Level 3 | 3378.083 | 1451.784 (-57.0%) | 1515.277 (-55.1%) |
 
-| |PostgreSQL (row-oriented) | PostgreSQL with cstore | CitusDB-Cluster without cstore | CitusDB-Cluster with cstore |
-| --- | --- | --- | --- | --- |
-| Level 1 | 111.1s  | 58.6s   | | |
-| Level 2 | 1035.9s | 148.6s  | | |
-| Level 3 | 2422.1s | 1449.6s | | |
 
-## Details
-
-### Level 1
-![image](https://cloud.githubusercontent.com/assets/2177801/5278935/60fd809a-7adf-11e4-8d87-b5e10c82b8c7.png)
-
-### Level 2
-![image](https://cloud.githubusercontent.com/assets/2177801/5278939/667e0030-7adf-11e4-8f0c-dcde5291b663.png)
-
-### Level 3
-![image](https://cloud.githubusercontent.com/assets/2177801/5278940/6d4393d0-7adf-11e4-8093-b7d3970822ca.png)
-
-### Comparison
-![image](https://cloud.githubusercontent.com/assets/2177801/5278942/722cdbf4-7adf-11e4-8aa3-870b1f68f6f6.png)
+## Total
+![image](https://cloud.githubusercontent.com/assets/7254100/5626134/6d8dbc72-9587-11e4-8073-9273ea4e342b.png)

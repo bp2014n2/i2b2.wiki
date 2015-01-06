@@ -11,4 +11,4 @@ The table `patient_dimension`is stored in column-orientation, too.
 
 
 ## Total
-![image](https://cloud.githubusercontent.com/assets/7254100/5626134/6d8dbc72-9587-11e4-8073-9273ea4e342b.png)
+![image 1](https://cloud.githubusercontent.com/assets/7254100/5626169/f69fb0ec-9587-11e4-8c98-4882950d550c.png)

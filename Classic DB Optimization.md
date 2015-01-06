@@ -1,5 +1,3 @@
-##Configuration
-
 ##Partitioning
 The table we partitioned is `i2b2demodata.observation_fact`
 

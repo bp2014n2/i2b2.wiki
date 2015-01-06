@@ -1,4 +1,15 @@
-##AWS Messergebnisse
+##In-Memory
+The table we move to and kept in memory is `i2b2demodata.observation_fact`
+
+|         | Standard | obs_fact IM      |
+| ------- | -------- | ---------------- |
+| Level 1 |  141.550 | 100.535 (-29.0%) |
+| Level 2 | 1627.178 |  37.914 (-97.7%) |
+| Level 3 | 3378.083 |  93.536 (-97.2%) |
+
+![image](https://cloud.githubusercontent.com/assets/6913115/5626141/893a5fac-9587-11e4-97c6-43e2cdcf8dd1.png)
+
+#AWS Messergebnisse
 
 ####Before Partitioning
 * Running Query Level-1.sql

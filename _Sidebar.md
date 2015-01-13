@@ -16,7 +16,7 @@
 - [[In-Memory]]
 - [[Partitioning]]
 - [[Clustering]]
-- [[Schemas]]
+- [[Database]]
 
 ### Laufende Analysen
 - [[Measurement Setup]]

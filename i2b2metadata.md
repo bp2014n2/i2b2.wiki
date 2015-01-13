@@ -1,4 +1,4 @@
-This schmea is responsible for the ontologies
+This schema is responsible for the ontologies
 
 ## Tables
 - birn

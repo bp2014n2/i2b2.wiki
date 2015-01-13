@@ -22,3 +22,4 @@
 | 18.12.14 |[[Telko|18.12.14 Telko]] |
 | 06.01.15 |[[Telko|06.01.15 Telko]] |
 | 08.01.15 |[[5. Sprint Meeting|08.01.15 Sprint]] |
+| 13.01.15 |[[Telko|13.01.15 Telko]] |

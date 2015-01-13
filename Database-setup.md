@@ -83,9 +83,9 @@ Log in as root user
 Execute the following commands
 
 ~~~
-echo "host    all             all             54.93.194.56/32         md5" >> /etc/postgresql/9.3/main/pg_hba.conf
-echo "host    all             all             141.89.224.0/21         md5" >> /etc/postgresql/9.3/main/pg_hba.conf
-sed "s/#listen_addresses = '\*'/listen_addresses = 'localhost'/g" /etc/postgresql/9.3/main/postgresql.conf -i
+echo "host    all             all             54.93.194.56/32         md5" >> /etc/postgresql/9.4/main/pg_hba.conf
+echo "host    all             all             141.89.224.0/21         md5" >> /etc/postgresql/9.4/main/pg_hba.conf
+sed "s/#listen_addresses = '\*'/listen_addresses = 'localhost'/g" /etc/postgresql/9.4/main/postgresql.conf -i
 /etc/init.d/postgresql restart
 exit
 ~~~

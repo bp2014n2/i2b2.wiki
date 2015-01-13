@@ -89,3 +89,6 @@ sed "s/#listen_addresses = 'localhost'/listen_addresses = '\*'/g" /etc/postgresq
 /etc/init.d/postgresql restart
 exit
 ~~~
+
+## Migration
+[Tutorial](http://no0p.github.io/postgresql/2014/03/29/upgrading-pg-ubuntu.html)

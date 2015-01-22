@@ -1,3 +1,8 @@
+## General
+
+- [[Measurement Setup]]
+- [[Test Queries]]
+
 ## Classical Optimization
 
 - [[Partitioning]]

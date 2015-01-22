@@ -1,5 +1,6 @@
 ## Tables
 
+- code_lookup
 - concept_dimension
 - modifier_dimension
 - observation_fact

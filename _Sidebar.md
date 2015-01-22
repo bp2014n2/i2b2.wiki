@@ -16,7 +16,3 @@
 - [[Database]]
 - [[HPCC]]
 - [[R]]
-
-### Laufende Analysen
-- [[Measurement Setup]]
-- [[Test Queries]]

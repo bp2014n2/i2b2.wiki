@@ -1,5 +1,5 @@
 ## Topics
 
-- jdbc wrapper for federated database
-- jdbc driver for HPCC
-- HPCC ECL for i2b2
+- jdbc wrapper for federated database (Sven)
+- jdbc driver for HPCC (Peter)
+- HPCC ECL for i2b2 (Marc)

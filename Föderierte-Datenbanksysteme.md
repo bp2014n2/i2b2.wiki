@@ -2,7 +2,7 @@ Bei föderierten Datenbanksystemen geht es um die Integration bereits bestehende
 
 - Integrationsproblemen
 - Multidatenbanksprachen
-- 
+
 
 In der Regel existiert ein globales Schema (unser bisheriges), das die zugrundeliegenden DBS versteckt.
 

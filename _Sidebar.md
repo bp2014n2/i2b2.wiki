@@ -11,7 +11,6 @@
 
 ### Documentation
 - [[AWS Server]]
-- [[CitusDB]]
 - [[Jenkins]]
 - [[Database Optimization]]
 - [[Database]]
@@ -21,9 +20,3 @@
 ### Laufende Analysen
 - [[Measurement Setup]]
 - [[Test Queries]]
-- [[i2b2 performance parameters]]
-
-### Optimization
-- [[Classic DB Optimization]]
-- [[In-Memory measurements]]
-- [[CitusDB Measurements]]

@@ -17,6 +17,8 @@
 - [[Partitioning]]
 - [[Clustering]]
 - [[Database]]
+- [[HPCC]]
+- [[R]]
 
 ### Laufende Analysen
 - [[Measurement Setup]]

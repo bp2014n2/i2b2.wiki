@@ -17,6 +17,7 @@
 - [[Partitioning]]
 - [[Clustering]]
 - [[Database]]
+- [[Föderierte-Datenbanksysteme]]
 
 ### Laufende Analysen
 - [[Measurement Setup]]

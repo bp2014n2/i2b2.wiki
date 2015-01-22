@@ -9,3 +9,9 @@ In der Regel existiert ein globales Schema (unser bisheriges), das die zugrundel
 
 [Amazon Buch](http://www.amazon.de/F%C3%B6derierte-Datenbanksysteme-Datenintegration-Stefan-Conrad/dp/3540631763/ref=sr_1_1?ie=UTF8&qid=1421934731&sr=8-1&keywords=f%C3%B6derierte+datenbanksysteme)
 
+## Arbeitsschritte
+
+- biete API eines JDBC Drivers für i2b2
+- erkenne angefragte Tabellen
+- rufe API der JDBC Driver von PostgreSQL bzw. HPCC passend auf
+- erkenne Deadlocks

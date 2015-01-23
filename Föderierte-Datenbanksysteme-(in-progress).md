@@ -16,7 +16,16 @@ In der Regel existiert ein globales Schema (unser bisheriges), das die zugrundel
 
 ## Arbeitsschritte
 
+1. Variante (eigenen JDBC-Driver entwickeln)
 - biete API eines JDBC Drivers für i2b2
 - erkenne angefragte Tabellen
 - rufe API der JDBC Driver von PostgreSQL bzw. HPCC passend auf
-- erkenne Deadlocks
+- erkenne Deadlocks etc.
+
+2. Variante (Datenbanken beim Deployen angeben)
+- für CRC
+   - etc/jboss/crc-ds.xml
+   - etc/spring/CRCLoaderApplicationContext.xml
+   - beim Demo-Datensatz auf HPCC umstellen
+       - build.properties anpassen
+   - (zunächst mit Oracle prüfen, bis HPCC JDBC-Treiber verfügbar)

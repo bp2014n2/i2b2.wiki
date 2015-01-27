@@ -6,6 +6,19 @@ Bei föderierten Datenbanksystemen geht es um die Integration bereits bestehende
 
 In der Regel existiert ein globales Schema (unser bisheriges), das die zugrundeliegenden DBS versteckt.
 
+mediator-basiertes Informationssystem
+
+Föderierte DBS entstehen in der Regel durch Zusammenschluss von verschiedenen DBS, dadurch häufig strukturelle Konflikte, Heterogenitätskonflikte etc. Spielen bei uns keine Rolle
+
+Welche Probleme bringen föderierte Datenbanksysteme?
+- keine globale Transaktionalität
+- fehlende Deadlockerkennung
+
+daher notwendig:
+- Scheduling
+- Synchronisation (Sperren, …)
+- Recovery-Mechanismen
+
 ## Informationen
 
 - [Amazon Buch](http://www.amazon.de/F%C3%B6derierte-Datenbanksysteme-Datenintegration-Stefan-Conrad/dp/3540631763/ref=sr_1_1?ie=UTF8&qid=1421934731&sr=8-1&keywords=f%C3%B6derierte+datenbanksysteme)

@@ -1,7 +1,7 @@
 ## About
 Bei föderierten Datenbanksystemen geht es um die Integration bereits bestehender, unabhängig voneinander entstandener Systeme. 
 
-- Integrationsproblemen
+- Integrationsproblem
 - Multidatenbanksprachen
 
 In der Regel existiert ein globales Schema (unser bisheriges), das die zugrundeliegenden DBS versteckt.
@@ -17,15 +17,32 @@ In der Regel existiert ein globales Schema (unser bisheriges), das die zugrundel
 ## Arbeitsschritte
 
 1. Variante (eigenen JDBC-Driver entwickeln)
-- biete API eines JDBC Drivers für i2b2
-- erkenne angefragte Tabellen
-- rufe API der JDBC Driver von PostgreSQL bzw. HPCC passend auf
-- erkenne Deadlocks etc.
+   
+   - biete API eines JDBC Drivers für i2b2
+   - erkenne angefragte Tabellen (ist Schema gleich "demodata"?)
+   - rufe API der JDBC Driver von PostgreSQL bzw. HPCC passend auf
+   - erkenne Deadlocks etc.
 
 2. Variante (Datenbanken beim Deployen angeben)
-- für CRC
-   - etc/jboss/crc-ds.xml
-   - etc/spring/CRCLoaderApplicationContext.xml
-   - beim Demo-Datensatz auf HPCC umstellen
-       - build.properties anpassen
-   - (zunächst mit Oracle prüfen, bis HPCC JDBC-Treiber verfügbar)
+
+Diese Variante wird mittels zweier Datenbanken in zwei verschiedenen VMs A und B getestet, die eine enthält das Schema i2b2demodata, die andere nicht. In letzterer VM B laufen der Webclient, i2b2 und der JBoss Server. Zur Umsetzung dessen gibt es 2 Ansätze: das Verschieben der gesamten CRC-Zelle auf die VM A oder aber nur das Anlegen des Schemas in VM A. In beiden Fällen muss für die CRC-Zelle in den folgenden beiden Files die DB-Location angegeben werden.
+      
+- etc/jboss/crc-ds.xml
+- etc/spring/CRCLoaderApplicationContext.xml
+
+   a)    nur das Schema i2b2demodata auf 2. Datenbank verschieben
+      - in CRC-Zelle zweite Datenbank angeben 
+      - JBoss läuft nur auf VM A
+
+   b)    gesamte CRC-Zelle verschieben
+      - beim Demo-Datensatz auf HPCC umstellen
+          - build.properties anpassen
+      - JBoss läuft in beiden VMs A und B
+      - (zunächst mit 2 PSQL-Datenbanken prüfen, bis HPCC JDBC-Treiber verfügbar)
+
+### Erstes Zwischenergebnis
+Zweite Variante in einem Spike getestet:
+- hat auf Anhieb nicht funktioniert
+- im Webclient tritt Fehler auf, sodass der Querytyp nicht auswählbar ist (PatientSet, Number of patients etc.)
+
+

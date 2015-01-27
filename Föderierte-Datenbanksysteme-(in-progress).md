@@ -53,9 +53,14 @@ Diese Variante wird mittels zweier Datenbanken in zwei verschiedenen VMs A und B
       - JBoss läuft in beiden VMs A und B
       - (zunächst mit 2 PSQL-Datenbanken prüfen, bis HPCC JDBC-Treiber verfügbar)
 
-### Erstes Zwischenergebnis
-Zweite Variante in einem Spike getestet:
-- hat auf Anhieb nicht funktioniert
-- im Webclient tritt Fehler auf, sodass der Querytyp nicht auswählbar ist (PatientSet, Number of patients etc.)
+### Zwischenergebnis
+Zweite Variante in einem Spike getestet (Schema i2b2demodata auf entfernte DB ausgelagert:
+
+in der `i2b2/edu.harvard.i2b2.cc/etc/jboss/crc-ds.xml` folgendes anpassen:
+
+- für die Datasource "QueryToolDemoDS" in der Connection-URL die IP-Adresse der entfernten DB angeben
+- dazu muss die entfernte DB von außen erreichbar sein
+
+Nächster Schritt: entfernte DB statt mit PostgreSQL mit Oracle aufsetzen - als vorläufiger HPCC-Ersatz
 
 

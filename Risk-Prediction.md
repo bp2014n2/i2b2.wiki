@@ -57,6 +57,8 @@ model.observations.data=c(1,1,0,0,0,1,0,0,1,0,1,0,0,0,0,0,0,0)
 model.target.data=c(1,1,0,0,0,1)
 newdata.observations.data=c(1,0,0,0,1,1,1,0,1,0,0,0)
 
+# sparse matrices only store values different from a default value (usually 0)
+# we can assume that most of our values are 0 (FALSE)
 model.observations=Matrix(model.observations.data,model.observations.total,feature.total,sparse=TRUE)
 model.target=Matrix(model.target.data,model.observations.total,1,sparse=TRUE)
 newdata.observations=Matrix(newdata.observations.data,newdata.observations.total,feature.total,sparse=TRUE)

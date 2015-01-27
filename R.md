@@ -2,4 +2,4 @@
 
 - Data visualization (Carl)
 - Propensity Score Matching (Jan-Peter)
-- Risk prediction with [[Logistic Regression]] (Philipp)
+- [[Risk prediction with Logistic Regression | Risk Prediction]] (Philipp)

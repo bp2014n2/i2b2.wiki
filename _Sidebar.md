@@ -12,7 +12,7 @@
 ### Documentation
 - [[AWS Server]]
 - [[Jenkins]]
-- [[Database Optimization]]
 - [[Database]]
+- [[Database Optimization]]
 - [[HPCC]]
 - [[R]]

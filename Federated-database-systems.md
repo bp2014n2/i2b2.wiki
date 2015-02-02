@@ -52,15 +52,15 @@ This option is tested by two databases running in two different virtual machines
 2. Only inserting the schema on VM A
 In both cases the database location has to be set in the following two files of the CRC cell:
       
-- etc/jboss/crc-ds.xml
-- etc/spring/CRCLoaderApplicationContext.xml
+- `etc/jboss/crc-ds.xml`
+- `etc/spring/CRCLoaderApplicationContext.xml`
 
-   1.    Moving the whole CRC
-      - set database type in build.properties
-      - JBoss is running on both VMs
-   2.    Only inserting the schema 
-      - set the IP of second database in CRC cell 
-      - JBoss is running only on VM A
+a.    Moving the whole CRC
+   - set database type in build.properties
+   - JBoss is running on both VMs
+b.    Only inserting the schema 
+   - set the IP of second database in CRC cell 
+   - JBoss is running only on VM A
 
 ### Intermediate result
 Tested option #2 in a spike

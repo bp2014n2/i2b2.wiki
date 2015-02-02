@@ -42,6 +42,7 @@ OUTPUT(allPeople,,'~i2b2demodata::observation_fact',CSV);
 ~~~
 
 
+
 What can you see?
 
 First the option 'outputlimit' needs to be set to the highest value (2000MB) to ensure that the data can be uploaded. HPCC has big trouble when uploading such a big data package like the observation fact table.

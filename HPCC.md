@@ -1,5 +1,5 @@
 ## Topics
 
 - [[Federated database systems]] (Sven)
-- jdbc driver for HPCC (Peter)
+- [[jdbc driver for HPCC]] (Peter)
 - HPCC ECL for i2b2 (Marc)

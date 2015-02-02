@@ -77,6 +77,7 @@ HPCCResultSet resultSet= (HPCCResultSet) sqlStatement.executeQuery(query);
 
 ## Troubles
 
+* Compiling the driver is not that easy (currently a downloaded .jar is used)
 * (Several) data types not (perfectly) supported yet
 * Several driver functions not implemented yet
 
@@ -85,3 +86,4 @@ HPCCResultSet resultSet= (HPCCResultSet) sqlStatement.executeQuery(query);
 * Import all of the tables into HPCC (write a Script to get the ECL import code from our SQL scripts)
 * Run queries and compare time needed to the PostgreSQL benchmark
 * If needed for the process below implement missing functions of the driver
+* Make compiling the driver easy

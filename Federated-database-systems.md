@@ -4,7 +4,7 @@ Federated database systems are used to integrate existing, independent sources o
 - Integrationsproblem
 - Multidatenbanksprachen
 
-In general there is a global database scheme (in our case the existing one) that hides the different underlying database systems
+In general there is a global database scheme (in our case the existing one) that hides the different underlying database systems.
 
 mediator-basiertes Informationssystem
 
@@ -23,6 +23,7 @@ daher notwendig:
 
 1. Implement HPCC-conform SQL-syntax in i2b2
 2. Query Optimizing? For easier query parsing
+3. Check compatibility of linking i2b2 CRC cell to another database with HPCC (if not, a new JDBC Wrapper has to be implemented)
 
 ## Informationen
 

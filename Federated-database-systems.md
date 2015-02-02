@@ -22,8 +22,18 @@ daher notwendig:
 ## Roadmap
 
 1. Implement HPCC-conform SQL-syntax in i2b2
-2. Query Optimizing? For easier query parsing
+   - based upon implementation for PostgreSQL
+2. Query Optimizing?
+   - all temp tables needed?
+   - better joining?
+   - making syntax clearer?
+   - easier query parsing for translation to ECL
+   - build a query tree in to optimise db accesses
+   - build ECL from query/object tree?
 3. Check compatibility of linking i2b2 CRC cell to another database with HPCC (if not, a new JDBC Wrapper has to be implemented)
+   - currently just tested with two PostgreSQL databases
+   - due to experiences with i2b2: should not be a problem
+   - 
 
 ## Informationen
 

@@ -55,20 +55,16 @@ Assuming you have a running server with an HPCC cluster and data in it you can s
 
 ~~~JAVA
 Class.forName("org.hpccsystems.jdbcdriver.HPCCDriver");
-			Driver jdbcdriver = DriverManager.getDriver("jdbc:hpcc");
-			HPCCConnection connection = null;
-			Properties connprops = new Properties();
-			connprops.put("ServerAddress", "192.168.56.101");
-			connprops.put("EclResultLimit", "100");
-			String jdbcurl = "jdbc:hpcc;ServerAddress=192.168.124.128";
-			connection = (HPCCConnection) jdbcdriver.connect(jdbcurl, connprops);
-		
-		
-			/* create HPCCStatement object for single use SQL query execution */
-			 HPCCStatement stmt = (HPCCStatement) connection.createStatement();
+Driver jdbcdriver = DriverManager.getDriver("jdbc:hpcc");
+HPCCConnection connection = null;
+Properties connectionProperties = new Properties();
+connectionProperties .put("ServerAddress", "192.168.56.101");
+connectionProperties .put("EclResultLimit", "100");
+String jdbcURL = "jdbc:hpcc;ServerAddress=192.168.124.128";
+hpccConnection= (HPCCConnection) jdbcdriver.connect(jdbcURL , connectionProperties);
+			
+HPCCStatement sqlStatement= (HPCCStatement) hpccConnection.createStatement();
 			 
-			/* Create your SQL query */
-			 String mysql = "select * from i2b2demodata::observation_fact";
-			/* Execute your SQL query */
-			 HPCCResultSet res1 = (HPCCResultSet) stmt.executeQuery(mysql);
+String query= "select * from i2b2demodata::observation_fact";
+HPCCResultSet resultSet= (HPCCResultSet) sqlStatement.executeQuery(query);
 ~~~

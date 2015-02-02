@@ -74,3 +74,8 @@ HPCCStatement sqlStatement= (HPCCStatement) hpccConnection.createStatement();
 String query= "select * from i2b2demodata::observation_fact";
 HPCCResultSet resultSet= (HPCCResultSet) sqlStatement.executeQuery(query);
 ~~~
+
+## Troubles
+
+* (Several) data types not (perfectly) supported yet
+* Several driver functions not implemented yet

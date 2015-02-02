@@ -53,27 +53,24 @@ In both cases the database location has to be set in the following two files of 
 - etc/jboss/crc-ds.xml
 - etc/spring/CRCLoaderApplicationContext.xml
 
-   a)    nur das Schema i2b2demodata auf 2. Datenbank verschieben
-      - in CRC-Zelle zweite Datenbank angeben 
-      - JBoss läuft nur auf VM A
-
-   b)    gesamte CRC-Zelle verschieben
-      - beim Demo-Datensatz auf HPCC umstellen
-          - build.properties anpassen
-      - JBoss läuft in beiden VMs A und B
-      - (zunächst mit 2 PSQL-Datenbanken prüfen, bis HPCC JDBC-Treiber verfügbar)
+   1.    Moving the whole CRC
+      - set database type in build.properties
+      - JBoss is running on both VMs
+   2.    Only inserting the schema 
+      - set the IP of second database in CRC cell 
+      - JBoss is running only on VM A
 
 ### Intermediate result
-Tested option #2 in a spike (moved schema
+Tested option #2 in a spike
 
-in der `i2b2/edu.harvard.i2b2.cc/etc/jboss/crc-ds.xml` folgendes anpassen:
+configure in `i2b2/edu.harvard.i2b2.cc/etc/jboss/crc-ds.xml` the following:
 
-- für die Datasource "QueryToolDemoDS" in der Connection-URL die IP-Adresse der entfernten DB angeben
-- dazu muss die entfernte DB von außen erreichbar sein
+- for data source "QueryToolDemoDS" the connection url has to be the IP-address of the remote database
+- the remote database has to be accessible for external accesses
 
 Skipped testing with Oracle DB because of the complexity setting up Oracle DB. Due to limited time other aspects are more relevant.
 
-## Informationen
+## Information
 
 - [Dissertation as book about federated databases(German)](http://www.amazon.de/F%C3%B6derierte-Datenbanksysteme-Datenintegration-Stefan-Conrad/dp/3540631763/ref=sr_1_1?ie=UTF8&qid=1421934731&sr=8-1&keywords=f%C3%B6derierte+datenbanksysteme)
 - JDBC Driver HPCC: [Source Code](https://github.com/hpcc-systems/hpcc-jdbc) &

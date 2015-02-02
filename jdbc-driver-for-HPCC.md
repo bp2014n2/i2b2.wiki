@@ -1,4 +1,4 @@
-1. 1. ## General information
+## General information
 
 The jdbc driver for HPCC is avaible [here](http://hpccsystems.com/products-and-services/products/plugins/JDBC-Driver).
 
@@ -83,12 +83,9 @@ HPCCResultSet resultSet= (HPCCResultSet) sqlStatement.executeQuery(query);
 
 ## Roadmap
 
-* Import all of the tables into HPCC 
-
-1. _Write a Script to get the ECL import code from our SQL scripts_
-
-1. 1. _Make it easier to upload files - maybe put it directly on the server?_
-
-* Run queries and compare time needed to the PostgreSQL benchmark
-* If needed for the process below implement missing functions of the driver
-* Make compiling the driver easy
+1. * Import all of the tables into HPCC 
+1.1._Write a Script to get the ECL import code from our SQL scripts_
+1.2._Make it easier to upload files - maybe put it directly on the server?_
+2.* Run queries and compare time needed to the PostgreSQL benchmark
+3.* If needed for the process below implement missing functions of the driver
+4.* Make compiling the driver easy

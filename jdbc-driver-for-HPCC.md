@@ -51,20 +51,26 @@ Fourth the data set is written to disk.
 
 Assuming you have a running server with an HPCC cluster and data in it you can simply use the provided jdbc driver like every jdbc driver you know. 
 
-**Example**
+**Example** (commented code)
 
 ~~~JAVA
+/* Where can you find the driver */
 Class.forName("org.hpccsystems.jdbcdriver.HPCCDriver");
 Driver jdbcdriver = DriverManager.getDriver("jdbc:hpcc");
-HPCCConnection connection = null;
+
+/* Create a new connection and properties for it */
+HPCCConnection hpccConnection= null;
 Properties connectionProperties = new Properties();
-connectionProperties .put("ServerAddress", "192.168.56.101");
-connectionProperties .put("EclResultLimit", "100");
+connectionProperties.put("ServerAddress", "192.168.56.101");
+/* The EclResultLimit property is the property which limits the result set to a certain number (same as "LIMIT 100") */
+connectionProperties.put("EclResultLimit", "100");
 String jdbcURL = "jdbc:hpcc;ServerAddress=192.168.124.128";
+
+/* Establish the connection to the server */
 hpccConnection= (HPCCConnection) jdbcdriver.connect(jdbcURL , connectionProperties);
-			
-HPCCStatement sqlStatement= (HPCCStatement) hpccConnection.createStatement();
-			 
+
+/* Create your SQL statement and execute it */
+HPCCStatement sqlStatement= (HPCCStatement) hpccConnection.createStatement();			 
 String query= "select * from i2b2demodata::observation_fact";
 HPCCResultSet resultSet= (HPCCResultSet) sqlStatement.executeQuery(query);
 ~~~

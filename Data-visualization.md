@@ -1,0 +1,21 @@
+# Roadmap
+
+- Erstellung einer Zelle für die Generierung der Reports basierend auf GIRI (größtenteils fertig)
+- Einarbeitung in R
+- Erstellung von Analysen des Patient Sets hinsichtlich
+    - Alter
+    - Geschlecht
+    - Wohnort
+        - Granularität variabel einstellbar, Bundesland biz hin zu 3 stellige PLZ oder Kreisgemeindeschlüssel
+    - Frequenz der Hausarztbesuche
+    - Frequenz der Facharzt-Besuche
+    - Anzahl der Krankenhausfälle
+    - Moralitätsrate
+    - Kostenanalysen
+    - Krankheitshäufungen
+- Einarbeitung in d3.js
+- Erstellung von interaktiven Elementen mit d3 und JavaScript (evtl. auch in GIRI-R möglich, noch offen)
+- Erhöhung der Anpassungsmöglichkeiten der Ausgabeobjekte
+    - Eigene Kriterien definieren
+    - Erstellung eines PDF Ausdrucks
+    - Anpassung der PDF in Corporate Layout

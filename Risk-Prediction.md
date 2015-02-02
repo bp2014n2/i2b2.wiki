@@ -9,7 +9,7 @@
 
 ## Theory
 
-We can use our observations from the past an use the knowledge about certain consequences to predict occurences of those consequences in the future.
+We can use our observations from the past and use the knowledge about certain consequences to predict occurrences of those consequences in the future.
 Consider we're having a matrix with m columns for features we're dealing with and one column which defines our target (boolean value). There is one row for each patient we're investigating. This is supposed to be our model
 
 | patient | feature1 | feature2 | ... | featureN | target |

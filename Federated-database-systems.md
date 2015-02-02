@@ -1,10 +1,7 @@
 ## About
 Federated database systems are used to integrate existing, independent sources of data in order to allow an abstract access.
 
-- Integrationsproblem
-- Multidatenbanksprachen
-
-In general there is a global database scheme (in our case the existing one) that hides the different underlying database systems.
+In general there is a global database scheme (in our case the existing one, but mostly a new one) that hides the different underlying database systems.
 
 Federated database systems normally arise out of the fusion of different database systems, which often results in e.g. structural conflicts. (Relational vs. object-oriented ones)
 However, we are currently not affected of such problems.
@@ -12,11 +9,13 @@ However, we are currently not affected of such problems.
 Which problems may occur using federated database systems?
 - no global transactions
 - missing Deadlock-recognition
+- problem of integrating different data sources?
+- need different languages to access the databases?
 
-necessary:
-- Scheduling
-- Synchronisation
-- Recovery-Mechanisms
+necessary to solve these problems:
+- scheduling
+- synchronisation
+- recovery mechanisms
 
 There are different ways to implement a federated database system, which I would be if it becomes necessary.
 

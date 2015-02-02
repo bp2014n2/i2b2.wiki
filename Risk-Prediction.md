@@ -3,7 +3,7 @@
 1. Develop (and validate) formula to predict values for fixed data set and model
 2. Develop API to access all patients in R and build model with fixed features
 3. Let the user drop patient sets (more than one?) for which target should be predicted (fixed features)
-4. Let the user configure the features used by dropping concepts
+4. Let the user configure the features and target used by dropping concepts
 5. (optional: Optimize patient set loading (DB vs. R), optimize model and prediction computation)
 6. (optional: Let the user drop a patient set acting as our model)
 

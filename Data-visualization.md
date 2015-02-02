@@ -1,7 +1,5 @@
 # Roadmap
 
-![](https://camo.githubusercontent.com/c04581f8f66157bba1ac4d950955213a08cfa79d/687474703a2f2f636c2e6c792f5a576f382f62696c642e706e67)
-
 - Erstellung einer Zelle für die Generierung der Reports basierend auf GIRI (größtenteils fertig)
 - Einarbeitung in R
 - __Erstellung von Analysen des Patient Sets__ hinsichtlich

@@ -67,6 +67,4 @@ in der `i2b2/edu.harvard.i2b2.cc/etc/jboss/crc-ds.xml` folgendes anpassen:
 - für die Datasource "QueryToolDemoDS" in der Connection-URL die IP-Adresse der entfernten DB angeben
 - dazu muss die entfernte DB von außen erreichbar sein
 
-Nächster Schritt: entfernte DB statt mit PostgreSQL mit Oracle aufsetzen - als vorläufiger HPCC-Ersatz
-
-
+Skipped testing with Oracle DB because of the complexity setting up Oracle DB. Due to limited time other aspects are more relevant.

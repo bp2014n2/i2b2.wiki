@@ -2,7 +2,7 @@
 
 - Erstellung einer Zelle für die Generierung der Reports basierend auf GIRI (größtenteils fertig)
 - Einarbeitung in R
-- Erstellung von Analysen des Patient Sets hinsichtlich
+- __Erstellung von Analysen des Patient Sets__ hinsichtlich
     - Alter
     - Geschlecht
     - Wohnort
@@ -17,5 +17,5 @@
 - Erstellung von interaktiven Elementen mit d3 und JavaScript (evtl. auch in GIRI-R möglich, noch offen)
 - Erhöhung der Anpassungsmöglichkeiten der Ausgabeobjekte
     - Eigene Kriterien definieren
-    - Erstellung eines PDF Ausdrucks
-    - Anpassung der PDF in Corporate Layout
+    - __Erstellung eines PDF Ausdrucks__
+    - Anpassung der PDF __in Corporate Layout__

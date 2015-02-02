@@ -2,7 +2,6 @@
 
 The jdbc driver for HPCC is avaible [here](http://hpccsystems.com/products-and-services/products/plugins/JDBC-Driver).
 
-
 ## Importing data to HPCC
 
 To start querying data via the jdbc driver there is a need to import this data first into the HPCC Cluster. For test purposes a virtual machine (avaibale [here](http://hpccsystems.com/download/hpcc-vm-image)) has been set up. Afterwards you start this machine and simultaneously open a web browser. Connect to the "server" (the standard address of the machine is http://192.168.56.101:8010/). In the top bar go to "Files" and then to "Landing zone". Upload your file ("~i2b2demodata" as a prefix!). **ATTENTION: Make sure that ~ is written before the prefix!!!**. Before you can query via jdbc you need to use the OUTPUT command. In the top bar go to "ECL" and then "Playground". Use the schema of the data and the OUTPUT command to create the meta data needed.
@@ -41,11 +40,35 @@ allPeople := DATASET('~i2b2demodata::observation_fact.csv',Layout_Obs,CSV(separa
 OUTPUT(allPeople,,'~i2b2demodata::observation_fact',CSV);
 ~~~
 
-
-
 What can you see?
 
 First the option 'outputlimit' needs to be set to the highest value (2000MB) to ensure that the data can be uploaded. HPCC has big trouble when uploading such a big data package like the observation fact table.
 Second the schema for the observation fact table is set via the key word "RECORD" and is saved into a variable.
 Third a data set is created from the file you uploaded.
 Fourth the data set is written to disk.
+
+## The jdbc driver itself
+
+Assuming you have a running server with an HPCC cluster and data in it you can simply use the provided jdbc driver like every jdbc driver you know. 
+
+**Example**
+
+~~~JAVA
+Class.forName("org.hpccsystems.jdbcdriver.HPCCDriver");
+			Driver jdbcdriver = DriverManager.getDriver("jdbc:hpcc");
+			HPCCConnection connection = null;
+			Properties connprops = new Properties();
+			connprops.put("ServerAddress", "192.168.56.101");
+			connprops.put("EclResultLimit", "100");
+			String jdbcurl = "jdbc:hpcc;ServerAddress=192.168.124.128";
+			connection = (HPCCConnection) jdbcdriver.connect(jdbcurl, connprops);
+		
+		
+			/* create HPCCStatement object for single use SQL query execution */
+			 HPCCStatement stmt = (HPCCStatement) connection.createStatement();
+			 
+			/* Create your SQL query */
+			 String mysql = "select * from i2b2demodata::observation_fact";
+			/* Execute your SQL query */
+			 HPCCResultSet res1 = (HPCCResultSet) stmt.executeQuery(mysql);
+~~~

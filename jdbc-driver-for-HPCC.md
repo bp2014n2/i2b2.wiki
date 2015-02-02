@@ -84,6 +84,7 @@ HPCCResultSet resultSet= (HPCCResultSet) sqlStatement.executeQuery(query);
 ## Roadmap
 
 1. Import all of the tables into HPCC
+
   i. _Fix NumberFormatException bug_
 
   ii. _Write a Script to get the ECL import code from our SQL scripts_

@@ -83,7 +83,8 @@ HPCCResultSet resultSet= (HPCCResultSet) sqlStatement.executeQuery(query);
 
 ## Roadmap
 
-1. Import all of the tables into HPCC 
+1. Import all of the tables into HPCC
+
   i.  _Write a Script to get the ECL import code from our SQL scripts_
   ii. _Make it easier to upload files - maybe put it directly on the server?_
 2. Run queries and compare time needed to the PostgreSQL benchmark

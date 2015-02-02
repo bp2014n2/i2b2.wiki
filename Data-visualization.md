@@ -19,3 +19,4 @@
     - Eigene Kriterien definieren
     - __Erstellung eines PDF Ausdrucks__
     - Anpassung der PDF __in Corporate Layout__
+    - Analyse, wie interaktive Elemente am besten als Print ausgegeben werden + Umsetzung

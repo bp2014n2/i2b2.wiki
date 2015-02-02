@@ -79,3 +79,9 @@ HPCCResultSet resultSet= (HPCCResultSet) sqlStatement.executeQuery(query);
 
 * (Several) data types not (perfectly) supported yet
 * Several driver functions not implemented yet
+
+## Roadmap
+
+* Import all of the tables into HPCC
+* Run queries and compare time needed to the PostgreSQL benchmark
+* If needed for the process below implement missing functions of the driver

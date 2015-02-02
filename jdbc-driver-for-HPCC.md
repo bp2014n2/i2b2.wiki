@@ -88,6 +88,6 @@ HPCCResultSet resultSet= (HPCCResultSet) sqlStatement.executeQuery(query);
   i.  _Write a Script to get the ECL import code from our SQL scripts_
 
   ii. _Make it easier to upload files - maybe put it directly on the server?_
-2. Run queries and compare the time needed with the PostgreSQL benchmark
+2. Run queries (L1 - L3) and compare the time needed with the PostgreSQL benchmark
 3. If needed for the process above implement missing functions of the driver
 4. Make compiling the driver easy

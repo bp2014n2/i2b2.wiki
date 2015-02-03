@@ -21,16 +21,17 @@ There are different ways to implement a federated database system, which I would
 
 ## Roadmap
 
-1. Implement HPCC-conform SQL-syntax in i2b2
+1. Implement HPCC-conform SQL-syntax in i2b2 (min. 3 days)
+   - understanding the i2b2 code and find all pieces where sql queries are generated
    - based upon implementation for PostgreSQL
-2. Query Optimizing?
+2. Query Optimizing? (open end)
    - all temp tables needed?
    - better joining?
    - making syntax clearer?
    - easier query parsing for translation to ECL
    - build a query tree in to optimise db accesses
    - build ECL from query/object tree?
-3. Check compatibility of "linking i2b2 CRC cell to a remote database" with HPCC (if not compatible, a new JDBC Wrapper has to be implemented)
+3. Check compatibility of "linking i2b2 CRC cell to a remote database" with HPCC (if not compatible, a new JDBC Wrapper has to be implemented, would need a new estimation) (1 day after HPCC JDBC driver is ready)
    - currently just tested with two PostgreSQL databases
    - due to experiences with i2b2: should not be a problem
        - set IP

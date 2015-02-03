@@ -23,6 +23,7 @@ There are different ways to implement a federated database system, which I would
 
 1. Implement HPCC-conform SQL-syntax in i2b2 (min. 3 days)
    - understanding the i2b2 code and find all pieces where sql queries are generated
+   - refactor current sql generation for PostgreSQL
    - based upon implementation for PostgreSQL
 2. Query Optimizing? (open end)
    - all temp tables needed?

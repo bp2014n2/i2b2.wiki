@@ -10,13 +10,13 @@ To start querying data via the jdbc driver there is a need to import this data f
 #OPTION('outputlimit', 2000);
 
 Layout_Obs := RECORD
- UNSIGNED1 encounter_num;
- UNSIGNED1 patient_num;
+ UNSIGNED5 encounter_num;
+ UNSIGNED5 patient_num;
  STRING50 concept_cd;
  STRING50 provider_id;
  STRING25 start_date;
  STRING100 modifier_cd;
- UNSIGNED1 instance_num;
+ UNSIGNED5 instance_num;
  STRING50 valtype_cd;
  STRING255 tval_char;
  DECIMAL18_5 nval_num;
@@ -31,13 +31,11 @@ Layout_Obs := RECORD
  STRING25 download_date;
  STRING25 import_date;
  STRING50 sourcesystem_cd;
- UNSIGNED1 upload_id;
+ UNSIGNED5 upload_id;
 END;
 
-
-
 allPeople := DATASET('~i2b2demodata::observation_fact.csv',Layout_Obs,CSV(separator('|')));
-OUTPUT(allPeople,,'~i2b2demodata::observation_fact',CSV);
+OUTPUT(allPeople,,'~i2b2demodata::observation_fact',OVERWRITE);
 ~~~
 
 What can you see?

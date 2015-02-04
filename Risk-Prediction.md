@@ -74,23 +74,25 @@ newdata.observations=Matrix(newdata.observations.data,newdata.observations.total
 
 # compute the fit model using multiple cores
 # this is the actual logistic regression process
-fit=cv.glmnet(model.observations,model.target,parallel=TRUE)
+
+# fit=cv.glmnet(model.observations,model.target,parallel=TRUE, family="multinomial", type.multinomial = "grouped")
+# gives error "Error in apply(nz, 1, median) : dim(X) must have a positive length"
+fit=cv.glmnet(model.observations,model.target,parallel=TRUE, family = "binomial", type.measure = "class")
 
 # predict probabilities for target vector
-prediction=predict(fit,newx=newdata.observations)
+prediction=predict(fit,newx=newdata.observations, type = "response")
 
 # print result
 print(prediction)
-
 ~~~
 
 This outputs
 
-| # |     target |
-|---|------------|
-| 1 | 0.98542473 |
-| 2 | 0.01457527 |
-| 3 | 0.01457527 |
-| 4 | 0.01457527 |
+| # |    target |
+|---|-----------|
+| 1 | 0.6217683 |
+| 2 | 0.3782317 |
+| 3 | 0.3782317 |
+| 4 | 0.3782317 |
 
-This means that it's 98.5% likely the target occurs for patient 1. For the others there is only a small chance of 1.5%. This seems very likely because there is a certain relations between feature1 and the target in our model. Anyway, for more accurate and relevant results we should consider to use larger data sets for our model computation.
+This means that it's 62.2% likely the target occurs for patient 1. For the others there is only a small chance of 37.8%. This seems very likely because there is a certain relations between feature1 and the target in our model. Anyway, for more accurate and relevant results we should consider to use larger data sets for our model computation.

@@ -1,6 +1,6 @@
 ## Basics
 
-In order to translate SQL to ECL we take advantage of an intermediate step. By that we are able on one hand to work simultaneously on that problem, but on the other hand we can also use an abstraction 
+In order to translate SQL to ECL we take advantage of an intermediate step. By that we are able on one hand to work simultaneously on that problem, but on the other hand we can also use an abstraction to reduce the complexity of generating ECL code.
 
 ## Sample queries
 

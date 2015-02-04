@@ -2,6 +2,22 @@
 
 In order to translate SQL to ECL we take advantage of an intermediate step. By that we are able on one hand to work simultaneously on that problem, but on the other hand we can also use an abstraction to reduce the complexity of generating ECL code.
 
+## Used SQL Statement Types
+
+    - SELECT .. FROM .. WHERE .. ORDER BY .. LIMIT
+    - INSERT INTO .. VALUES .. RETURNING *
+    - SELECT nextval(..)
+    - UPDATE .. SET .. WHERE ..
+    - DROP TABLE ..
+    - CREATE TABLE ..
+    - CREATE TEMP TABLE ..
+    - INSERT INTO .. WITH T AS ( 
+    SELECT .. FROM .. WHERE .. IN (SELECT .. FROM .. WHERE ..) AND ( .. IN  (SELECT .. FROM .. WHERE ..))  
+    GROUP BY .. ) 
+    SELECT .. AS .. FROM ..
+    - INSERT INTO .. SELECT .. FROM ( SELECT DISTINCT .. FROM .. WHERE .. ) q
+    - SELECT COUNT( .. ) AS .. FROM ..
+
 ## Sample queries
 
 `select * from i2b2demodata.qt_query_result_type order by result_type_id`

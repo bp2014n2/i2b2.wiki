@@ -23,6 +23,8 @@ With the technique of logistic regression we now try to predict the target vecto
 
 ## Implementation in R
 
+[Paper from Stanford] (http://web.stanford.edu/~hastie/glmnet/glmnet_alpha.html)
+
 Because the data we deal with will be rather large and computation an expensive but easy to parallelize process, we will use two packages: `doMC` for parallelization and `Matrix` for sparse matrices which save memory usage. A package providing logistic regression functionality is `gmlnet`.
 
 This is a sample implementation with fixed data

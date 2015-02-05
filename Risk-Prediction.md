@@ -77,8 +77,6 @@ newdata.observations=Matrix(newdata.observations.data,newdata.observations.total
 # compute the fit model using multiple cores
 # this is the actual logistic regression process
 
-# fit=cv.glmnet(model.observations,model.target,parallel=TRUE, family="multinomial", type.multinomial = "grouped")
-# gives error "Error in apply(nz, 1, median) : dim(X) must have a positive length"
 fit=cv.glmnet(model.observations,model.target,parallel=TRUE, family = "binomial", type.measure = "class")
 
 # predict probabilities for target vector

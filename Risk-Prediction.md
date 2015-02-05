@@ -47,26 +47,26 @@ newdata.observations.total=4
 # sample data used
 #
 # model:
-# | # | f1 | f2 | f3 | t |
-# |---|----|----|----|---|
-# | 1 |  1 |  0 |  0 | 1 |
-# | 2 |  1 |  0 |  0 | 1 |
-# | 3 |  0 |  1 |  0 | 0 |
-# | 4 |  0 |  0 |  0 | 0 |
-# | 5 |  0 |  1 |  0 | 0 |
-# | 6 |  1 |  0 |  0 | 1 |
+# | # |    f1 | f2 | f3 | t |
+# |---|-------|----|----|---|
+# | 1 |  0.75 |  0 |  0 | 1 |
+# | 2 |  1.00 |  0 |  0 | 1 |
+# | 3 |  0.00 |  1 |  0 | 0 |
+# | 4 |  0.00 |  0 |  0 | 0 |
+# | 5 |  0.00 |  1 |  0 | 0 |
+# | 6 |  0.40 |  0 |  0 | 1 |
 #
 # observations to be predicted:
-# | # | f1 | f2 | f3 |
-# |---|----|----|----|
-# | 1 |  1 |  1 |  1 |
-# | 2 |  0 |  1 |  0 |
-# | 3 |  0 |  1 |  0 |
-# | 4 |  0 |  0 |  0 |
+# | # |   f1 | f2 | f3 |
+# |---|------|----|----|
+# | 1 |  0.6 |  1 |  1 |
+# | 2 |  0.3 |  1 |  0 |
+# | 3 |  0.8 |  1 |  0 |
+# | 4 |  0.0 |  0 |  0 |
 
-model.observations.data=c(1,1,0,0,0,1,0,0,1,0,1,0,0,0,0,0,0,0)
-model.target.data=c(1,1,0,0,0,1)
-newdata.observations.data=c(1,0,0,0,1,1,1,0,1,0,0,0)
+model.observations.data=c(0.75,1.0,0,0,0,0.4,0,0,1,0,1,0,0,0,0,0,0,0)
+model.target.data=c(1,1,0,0,0,0)
+newdata.observations.data=c(0.6,0.3,0.8,0,1,1,1,0,1,0,0,0)
 
 # sparse matrices only store values different from a default value (usually 0)
 # we can assume that most of our values are 0 (FALSE)
@@ -84,15 +84,16 @@ prediction=predict(fit,newx=newdata.observations, type = "response")
 
 # print result
 print(prediction)
+
 ~~~
 
 This outputs
 
-| # |    target |
-|---|-----------|
-| 1 | 0.6217683 |
-| 2 | 0.3782317 |
-| 3 | 0.3782317 |
-| 4 | 0.3782317 |
+| # | target_prob |
+|---|-------------|
+| 1 |  0.52266558 |
+| 2 |  0.16759139 |
+| 3 |  0.77201731 |
+| 4 |  0.03569787 |
 
-This means that it's 62.2% likely the target occurs for patient 1. For the others there is only a small chance of 37.8%. This seems very likely because there is a certain correlation between feature1 and the target in our model. Anyway, for more accurate and relevant results we should consider using larger data sets for our model computation.
+This means that it's 52.3% likely the target is TRUE for patient 1 and so on. This seems very likely because there is a certain correlation between feature1 and the target in our model. Anyway, for more accurate and relevant results we should consider using larger data sets for our model computation.

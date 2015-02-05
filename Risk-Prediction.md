@@ -95,4 +95,4 @@ This outputs
 | 3 | 0.3782317 |
 | 4 | 0.3782317 |
 
-This means that it's 62.2% likely the target occurs for patient 1. For the others there is only a small chance of 37.8%. This seems very likely because there is a certain correlation between feature1 and the target in our model. Anyway, for more accurate and relevant results we should consider to use larger data sets for our model computation.
+This means that it's 62.2% likely the target occurs for patient 1. For the others there is only a small chance of 37.8%. This seems very likely because there is a certain correlation between feature1 and the target in our model. Anyway, for more accurate and relevant results we should consider using larger data sets for our model computation.

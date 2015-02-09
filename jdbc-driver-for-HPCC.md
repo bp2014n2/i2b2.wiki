@@ -80,7 +80,7 @@ HPCCResultSet resultSet= (HPCCResultSet) sqlStatement.executeQuery(query);
 * Several driver functions not implemented yet
 
 ## Roadmap
-1. Copy/Paste HPCC driver > hopefully easier to compile
+1. Copy/Paste HPCC driver > adapt functions to our needs (hopefully easier to compile)
 
    i. _Fix NumberFormatException bug_
 2. Extend driver so that all query types are going to work

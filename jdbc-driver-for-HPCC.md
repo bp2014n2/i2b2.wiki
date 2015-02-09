@@ -85,5 +85,4 @@ HPCCResultSet resultSet= (HPCCResultSet) sqlStatement.executeQuery(query);
    i. _Fix NumberFormatException bug_
 2. Extend driver so that all query types are going to work
 3. Run queries (L1 - L3) and compare the time needed with the PostgreSQL benchmark
- 
-If needed for the process above implement missing functions of the driver
+4. If needed for the process above implement missing functions of the driver

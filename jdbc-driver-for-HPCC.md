@@ -80,14 +80,9 @@ HPCCResultSet resultSet= (HPCCResultSet) sqlStatement.executeQuery(query);
 * Several driver functions not implemented yet
 
 ## Roadmap
-
-1. Import all of the tables into HPCC
-
-  i. _Fix NumberFormatException bug_
-
-  ii. _Write a Script to get the ECL import code from our SQL scripts_
-
-  iii. _Make it easier to upload files - maybe put it directly on the server?_
-2. Run queries (L1 - L3) and compare the time needed with the PostgreSQL benchmark
-3. If needed for the process above implement missing functions of the driver
-4. Make compiling the driver easy
+1. Copy/Paste HPCC driver > hopefully easier to compile
+   i. _Fix NumberFormatException bug_
+2. Extend driver so that all query types are going to work
+3. Run queries (L1 - L3) and compare the time needed with the PostgreSQL benchmark
+ 
+If needed for the process above implement missing functions of the driver

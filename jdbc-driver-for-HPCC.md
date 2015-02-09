@@ -81,6 +81,7 @@ HPCCResultSet resultSet= (HPCCResultSet) sqlStatement.executeQuery(query);
 
 ## Roadmap
 1. Copy/Paste HPCC driver > hopefully easier to compile
+
    i. _Fix NumberFormatException bug_
 2. Extend driver so that all query types are going to work
 3. Run queries (L1 - L3) and compare the time needed with the PostgreSQL benchmark

@@ -1,5 +1,5 @@
 [[HPCC ECL for i2b2]]
-~~~ecl
+~~~sql
 Layout_PatDim := RECORD
   UNSIGNED5 patient_num;
   STRING50 vital_status_cd;

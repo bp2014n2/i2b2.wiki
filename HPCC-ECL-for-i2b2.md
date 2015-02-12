@@ -43,7 +43,7 @@ The concept_dimension_*.sql files all insert into the concept_dimension table. U
 
 Now one further script will combine these tables into one. Note the correct way to load tables, which already are on HPCC:
 
-~~~ecl
+~~~sql
 Layout_table := RECORD //get from ecl scripts
    //parameter list
 END;

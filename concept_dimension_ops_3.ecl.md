@@ -1,5 +1,5 @@
 [[HPCC ECL for i2b2]]
-~~~ecl
+~~~sql
 Layout_ConDim := RECORD
   STRING700 concept_path;
   STRING50 concept_cd;
@@ -1406,4 +1406,4 @@ conDim := DATASET([{'\\OPS\\Nichtoperative therapeutische Maßnahmen\\Maßnahmen
 {'\\OPS\\Operationen\\Operationen an den Bewegungsorganen\\Operationen an anderen Knochen\\Osteotomie und Korrekturosteotomie: Varisierende (De-)Rotationsosteotomie\\', 'OPS:57816', '57816 Osteotomie und Korrekturosteotomie: Varisierende (De-)Rotationsosteotomie', '', '', '', '', '', ''},
 {'\\OPS\\Diagnostische Maßnahmen\\Diagnostische Endoskopie\\Diagnostische Endoskopie durch Inzision und intraoperativ\\Andere diagnostische Endoskopie durch Punktion, Inzision und intraoperativ: Endoskopie der Nasennebenhöhlen\\', 'OPS:16990', '16990 Andere diagnostische Endoskopie durch Punktion, Inzision und intraoperativ: Endoskopie der Nasennebenhöhlen', '', '', '', '', '', ''},
 {'\\OPS\\Nichtoperative therapeutische Maßnahmen\\Maßnahmen für den Blutkreislauf\\Perkutan-transluminale Stentimplantation\\Perkutan-transluminale Implantation von sonstigen gecoverten großlumigen Stents: Zwei und mehr Stents: Andere Gefäße thorakal\\', 'OPS:884a18', '884a18 Perkutan-transluminale Implantation von sonstigen gecoverten großlumigen Stents: Zwei und mehr Stents: Andere Gefäße thorakal', '', '', '', '', '', ''},
-{'\\OPS\\Operationen\\Operationen am hämatopoetischen und Lymphgefäßsystem\\Operationen am Lymphgewebe\\Radikale (systematische) Lymphadenektomie als selbständiger Eingriff: Peribronchial, offen chirurgisch\\', 'OPS:5404j', '5404j Radikale (systematische) Lymphadenektomie als selbst
+{'\\OPS\\Operationen\\Operationen am hämatopoetischen und Lymphgefäßsystem\\Operationen am Lymphgewebe\\Radikale (systematische) Lymphadenektomie als selbständiger Eingriff: Peribronchial, offen chirurgisch\\', 'OPS:5404j', '5404j Radikale (systematische) Lymph

@@ -1,5 +1,5 @@
 [[HPCC ECL for i2b2]]
-~~~ecl
+~~~sql
 Layout_ProDim := RECORD
   STRING50 provider_id;
   STRING700 provider_path;

@@ -1,3 +1,4 @@
+[[HPCC ECL for i2b2]]
 ~~~ecl
 Layout_ProDim := RECORD
   STRING50 provider_id;

@@ -1,5 +1,5 @@
 [[HPCC ECL for i2b2]]
-~~~ecl
+~~~sql
 Layout_ConDim := RECORD
   STRING700 concept_path;
   STRING50 concept_cd;
@@ -1398,4 +1398,4 @@ conDim := DATASET([{'\\OPS\\Operationen\\Operationen am Herzen\\Operationen an d
 {'\\OPS\\Operationen\\Operationen am Verdauungstrakt\\Andere Operationen an Dünn- und Dickdarm\\Andere Operationen am Darm: Entfernung einer selbstexpandierenden Prothese: Endoskopisch\\', 'OPS:5469m3', '5469m3 Andere Operationen am Darm: Entfernung einer selbstexpandierenden Prothese: Endoskopisch', '', '', '', '', '', ''},
 {'\\OPS\\Nichtoperative therapeutische Maßnahmen\\Maßnahmen für den Blutkreislauf\\Therapeutische Katheterisierung und Kanüleneinlage in Gefäße\\Perkutan-transluminale Gefäßintervention an Gefäßen des Lungenkreislaufes: Blade-Angioplastie (Cutting-balloon): Pulmonalvene\\', 'OPS:883811', '883811 Perkutan-transluminale Gefäßintervention an Gefäßen des Lungenkreislaufes: Blade-Angioplastie (Cutting-balloon): Pulmonalvene', '', '', '', '', '', ''},
 {'\\OPS\\Operationen\\Operationen an den Bewegungsorganen\\Operationen an anderen Knochen\\Implantation von alloplastischem Knochenersatz: Knochenzement mit Antibiotikumzusatz: Skapula\\', 'OPS:57851z', '57851z Implantation von alloplastischem Knochenersatz: Knochenzement mit Antibiotikumzusatz: Skapula', '', '', '', '', '', ''},
-{'\\OPS\\Operationen\\Operationen am Verdauungstrakt\\Inzision, 
+{'\\OPS\\Operationen\\Operationen am Verda

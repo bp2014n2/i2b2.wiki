@@ -1,5 +1,5 @@
 [[HPCC ECL for i2b2]]
-~~~ecl
+~~~sql
 Layout_PatMap := RECORD  
   STRING200 patient_ide;
   STRING50 patient_ide_source;

@@ -1,5 +1,5 @@
 [[HPCC ECL for i2b2]]
-~~~ecl
+~~~sql
 Layout_modDim := RECORD
   STRING700 modifier_path;
   STRING50 modifier_cd;

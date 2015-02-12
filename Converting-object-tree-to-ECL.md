@@ -17,7 +17,7 @@ END;
 ##SELECT .. FROM .. WHERE .. ORDER BY
 ~~~sql
 //SQL
-SELECT column1, column2 FROM i2b2demodata,table WHERE column3 = value1 ORDER BY column4;
+SELECT column1, column2 FROM i2b2demodata.table WHERE column3 = value1 ORDER BY column4;
 
 //ECL
 Layout_table := RECORD;

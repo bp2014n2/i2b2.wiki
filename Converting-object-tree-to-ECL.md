@@ -1,5 +1,4 @@
-#Mapping
-##Conditions
+###Conditions
 In any case you need a layout declaration for each table you work with (except they have the same record structure). For example:
 ~~~ecl
 Layout_ConDim := RECORD
@@ -14,6 +13,7 @@ Layout_ConDim := RECORD
   UNSIGNED5 upload_id;
 END;
 ~~~
+#Mapping
 ##SELECT .. FROM .. WHERE .. ORDER BY
 ~~~sql
 //SQL

@@ -1,15 +1,15 @@
 #Mapping
-##SELECT
+##SELECT .. FROM .. WHERE .. ORDER BY
 ~~~ecl
 //SQL
-SELECT column1, column2 FROM table WHERE column3 = value;
+SELECT column1, column2 FROM table WHERE column3 = value1 ORDER BY column4;
 
 //ECL
 Layout_table := RECORD;
  //colummns
 END;
 table := DATASET('~i2b2demodata::table',Layout_table,FLAT);
-newTable := table(column3 = value);
+newTable := SORT(table(column3 = value1), column4);
 OUTPUT(newTable,{column1,column2});
 ~~~
 ##INSERT

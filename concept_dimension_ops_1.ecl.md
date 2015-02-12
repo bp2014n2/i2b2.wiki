@@ -1,5 +1,5 @@
 [[HPCC ECL for i2b2]]
-~~~ecl
+~~~sql
 Layout_ConDim := RECORD
   STRING700 concept_path;
   STRING50 concept_cd;
@@ -1389,4 +1389,4 @@ conDim := DATASET([{'\\OPS\\Operationen\\Operationen an den Bewegungsorganen\\Op
 {'\\OPS\\Operationen\\Operationen an den Harnorganen\\Operationen an der Niere\\Rekonstruktion der Niere: Nierenbeckenplastik: Sonstige\\', 'OPS:55574x', '55574x Rekonstruktion der Niere: Nierenbeckenplastik: Sonstige', '', '', '', '', '', ''},
 {'\\OPS\\Operationen\\Operationen an den Bewegungsorganen\\Offen chirurgische Gelenkoperationen\\Offen chirurgische Refixation und Plastik am Kapselbandapparat des Sprunggelenkes: Bandplastik des unteren Sprunggelenkes\\', 'OPS:5806b', '5806b Offen chirurgische Refixation und Plastik am Kapselbandapparat des Sprunggelenkes: Bandplastik des unteren Sprunggelenkes', '', '', '', '', '', ''},
 {'\\OPS\\Operationen\\Operationen an den Augen\\Operationen an der Linse\\Andere Linsenextraktionen: Sonstige: Ohne Implantation einer alloplastischen Linse\\', 'OPS:5145x0', '5145x0 Andere Linsenextraktionen: Sonstige: Ohne Implantation einer alloplastischen Linse', '', '', '', '', '', ''},
-{'\\OPS\\Operationen\\Operationen an Haut und Unterhaut\\Operationen an H
+{'\\OPS\\Operationen\\Operationen an Haut und Unter

@@ -17,7 +17,7 @@ END;
 ##SELECT .. FROM .. WHERE .. ORDER BY
 ~~~sql
 //SQL
-SELECT column1, column2 FROM table WHERE column3 = value1 ORDER BY column4;
+SELECT column1, column2 FROM i2b2demodata,table WHERE column3 = value1 ORDER BY column4;
 
 //ECL
 Layout_table := RECORD;
@@ -30,7 +30,7 @@ OUTPUT(newTable,{column1,column2});
 ##INSERT INTO .. VALUES
 ~~~sql
 //SQL
-INSERT INTO table(columns..) VALUES (values...);
+INSERT INTO i2b2demodata.table(columns..) VALUES (values...);
 
 //ECL
 Layout_table := RECORD;
@@ -43,7 +43,7 @@ OUTPUT(newTable,,'~i2b2demodata::table_inserted',OVERWRITE);
 ##UPDATE .. SET .. WHERE
 ~~~sql
 //SQL
-UPDATE table SET column1 = value1 WHERE column2 = value2;
+UPDATE i2b2demodata.table SET column1 = value1 WHERE column2 = value2;
 
 //ECL
 Layout_table := RECORD;

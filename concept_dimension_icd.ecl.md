@@ -1,5 +1,5 @@
 [[HPCC ECL for i2b2]]
-~~~ecl
+~~~sql
 Layout_ConDim := RECORD
   STRING700 concept_path;
   STRING50 concept_cd;
@@ -3758,4 +3758,4 @@ conDim := DATASET([{'\\ICD\\N00-N99\\N80-N98\\N92\\0\\', 'ICD:N920', 'N920 Zu st
 {'\\ICD\\M00-M99\\M80-M85\\M81\\8\\', 'ICD:M818', 'M818 Sonstige Osteoporose', '', '', '', '', '', ''},
 {'\\ICD\\M00-M99\\M05-M14\\M13\\9\\3\\', 'ICD:M1393', 'M1393 Arthritis, nicht näher bezeichnet: Unterarm [Radius, Ulna, Handgelenk]', '', '', '', '', '', ''},
 {'\\ICD\\H00-H59\\H15-H22\\H20\\0\\', 'ICD:H200', 'H200 Akute und subakute Iridozyklitis', '', '', '', '', '', ''},
-{'\\ICD\\L00-L99\\L60-L75\\L70\\2
+{'\\ICD\\L0

@@ -1,5 +1,5 @@
 [[HPCC ECL for i2b2]]
-~~~ecl
+~~~sql
 Layout_table1 := RECORD;
  //parameters1
 END;

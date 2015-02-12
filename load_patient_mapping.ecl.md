@@ -1,3 +1,4 @@
+[[HPCC ECL for i2b2]]
 ~~~ecl
 Layout_PatMap := RECORD  
   STRING200 patient_ide;

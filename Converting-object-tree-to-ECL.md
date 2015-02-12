@@ -1,6 +1,6 @@
 #Mapping
 ##Conditions
-In any case you need a layout declaration, when you work with a table. For example:
+In any case you need a layout declaration for each table you work with (except they have the same record structure). For example:
 ~~~ecl
 Layout_ConDim := RECORD
   STRING700 concept_path;

@@ -30,3 +30,4 @@
 | 03.02.15 |[[7. Sprint Meeting|03.02.15 Sprint]] |
 | 05.02.15 |[[Telko|05.02.15 Telko]] |
 | 10.02.15 |[[Telko|10.02.15 Telko]] |
+| 12.02.15 |[[Telko|12.02.15 Telko]] |

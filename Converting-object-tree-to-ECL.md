@@ -1,4 +1,5 @@
 #Mapping
+##SELECT
 ~~~ecl
 //SQL
 SELECT column1, column2 FROM table WHERE column3 = value;
@@ -10,7 +11,9 @@ END;
 table := DATASET('~i2b2demodata::table',Layout_table,FLAT);
 newTable := table(column3 = value);
 OUTPUT(newTable,{column1,column2});
-
+~~~
+##INSERT
+~~~ecl
 //SQL
 INSERT INTO table(columns..) VALUES (values...);
 

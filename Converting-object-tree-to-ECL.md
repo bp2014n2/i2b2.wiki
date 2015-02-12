@@ -1,7 +1,9 @@
 #Mapping
+~~~ecl
+//SQL
+SELECT column1, column2 FROM table WHERE column3 = value;
 
-##SELECT column1, column2 FROM table WHERE column3 = value;
-
+//ECL
 Layout_table := RECORD;
  //colummns
 END;
@@ -9,8 +11,10 @@ table := DATASET('~i2b2demodata::table',Layout_table,FLAT);
 newTable := table(column3 = value);
 OUTPUT(newTable,{column1,column2});
 
-##INSERT INTO table(columns..) VALUES (values...);
+//SQL
+INSERT INTO table(columns..) VALUES (values...);
 
+//ECL
 Layout_table := RECORD;
  //colummns
 END;

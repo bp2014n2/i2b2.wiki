@@ -56,3 +56,30 @@ table_to_update := table(column2 = value2);
 updated_table := PROJECT//..transform..project..
 newTable := table_rest + updated_table;
 OUTPUT(newTable,,'~i2b2demodata::newTable');
+~~~
+##CREATE TABLE ..
+In ecl you can already provide data here, so you don't have to insert it later.
+~~~sql
+//SQL
+CREATE TABLE table(columns...);
+
+//ECL
+Layout_table := RECORD;
+ //colummns
+END;                     1 row               another row
+table := DATASET([{'val11','val21',...},{'val21','val22',...},...],Layout_table,FLAT); // empty: []
+OUTPUT(table,,'~i2b2demodata::table');
+~~~
+##SELECT .. FROM .. WHERE .. IN (SUBQUERY1) AND ( .. IN (SUBQUERY2))
+~~~sql
+//SQL
+SELECT column1, column2 FROM table1 WHERE column3 IN SQ1_RESULT AND column4 IN SQ2_RESULT;
+
+//ECL
+Layout_table := RECORD;
+ //colummns
+END;
+table := DATASET('~i2b2demodata::table',Layout_table,FLAT);
+//not yet done
+//..transform..project..
+OUTPUT(newTable,{column1,column2});

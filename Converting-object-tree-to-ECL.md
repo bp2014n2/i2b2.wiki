@@ -2,7 +2,17 @@
 ##Conditions
 In any case you need a layout declaration, when you work with a table. For example:
 ~~~ecl
-
+Layout_ConDim := RECORD
+  STRING700 concept_path;
+  STRING50 concept_cd;
+  STRING2000 name_char;
+  STRING concept_blob;
+  STRING25 update_date;
+  STRING25 download_date;
+  STRING25 import_date;
+  STRING50 sourcesystem_cd;
+  UNSIGNED5 upload_id;
+END;
 ~~~
 ##SELECT .. FROM .. WHERE .. ORDER BY
 ~~~sql

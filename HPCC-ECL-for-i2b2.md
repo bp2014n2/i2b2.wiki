@@ -20,10 +20,10 @@ After uploading the csv files and spraying them as i2b2demodata::*.csv, executin
 ##ECL from SQL files instering data into i2b2demodata
 
 The modifier_dimension and concept_dimension are provided with data by 
-- [[modifier_dimension.sql]](3 inserts), 
-- [[concept_dimension_atc.sql]](1934 inserts), 
-- [[concept_dimension_icd.sql]](12453 inserts) and 
-- [[concept_dimension_ops.sql]](32490 inserts).
+- modifier_dimension.sql (3 inserts), 
+- concept_dimension_atc.sql (1934 inserts), 
+- concept_dimension_icd.sql (12453 inserts) and 
+- concept_dimension_ops.sql (32490 inserts).
 
 With string operations you can extract the data out of these and convert them into ecl scripts:
 

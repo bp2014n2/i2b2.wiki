@@ -1,5 +1,5 @@
 [[HPCC ECL for i2b2]]
-~~~ecl
+~~~sql
 Layout_Obs := RECORD
  UNSIGNED5 encounter_num;
  UNSIGNED5 patient_num;

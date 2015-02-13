@@ -53,6 +53,6 @@ table; //select * from table
 
 [[concept_dimension.ecl]]
 
-6 of the remaining tables in i2b2demodata are empty but can be provided with the following script, which creates empty tables in the correct Layout:
+Most of the remaining tables in i2b2demodata are empty. However, the layout definitions will be from benefit when converting the object tree to sql.
 
 [[i2b2demodata_empty_tables.ecl]]

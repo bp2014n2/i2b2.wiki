@@ -55,4 +55,4 @@ table; //select * from table
 
 Most of the remaining tables in i2b2demodata are empty. However, the layout definitions will be from benefit when converting the object tree to sql.
 
-[[i2b2demodata_empty_tables.ecl]]
+[[i2b2demodata_tables_definitions.ecl]]

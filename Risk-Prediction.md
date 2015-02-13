@@ -55,7 +55,7 @@ newdata.observations.total=4
 # | 3 |  0.00 |  1 |  0 | 0 |
 # | 4 |  0.00 |  0 |  0 | 0 |
 # | 5 |  0.00 |  1 |  0 | 0 |
-# | 6 |  0.40 |  0 |  0 | 1 |
+# | 6 |  0.40 |  0 |  0 | 0 |
 #
 # observations to be predicted:
 # | # |    f1 | f2 | f3 |

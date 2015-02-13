@@ -1,0 +1,7 @@
+- [[glmnet]]
+
+- [[speedglm]]
+
+- [[doMC]]
+
+- [[Matrix]]

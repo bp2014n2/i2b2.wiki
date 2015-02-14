@@ -6,7 +6,7 @@
 4. Let the user configure the features and target used by dropping concepts
 5. (optional: Let the user drop a patient set acting as our model)
 6. (optional: Optimize patient set loading (DB vs. R), optimize model and prediction computation)
-  - speedglm
+  - [[speedglm]]
 
 ## Theory
 

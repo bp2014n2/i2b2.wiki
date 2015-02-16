@@ -61,3 +61,69 @@ III. Known issues:
 - Firefox caches i2b2_loader.js (ans all other .js files) and so it doesn't recognize changes
 	-> Type in address of js file ( http://localhost/webclient/js-i2b2/i2b2_loader.js ) and reload (press F5)
 - The libs in the common package of this cell are almost the same as in other cells. There's one small difference: the axis2-1.1 lib was replaced by axis2-1.1.1 as the former had a bug causing a MethodNotFoundException
+
+## API
+
+### report.patients\[\[i\]\]
+
+Data from patient_dimension for i-th patient set
+
+Noteworthy columns:
+- patient_num
+- vital_status_cd
+- birth_date
+- death_date
+- sex_cd
+- age_in_years_num
+- language_cd
+- race_cd
+- marital_status_cd
+- religion_cd
+- zip_cd
+- income_cd
+
+### report.observations\[\[i\]\]
+
+Data from observation_fact filtered on dropped concepts for i-th patient set
+
+Noteworthy columns:
+- patient_id_value -> patient_num
+- concept_cd_name
+- concept_cd_value
+- concept_path
+- event_id_value
+- modifier_cd_name
+- modifier_cd_value
+- observer_cd_name
+- observer_cd_value
+- start_date
+- end_date
+
+### report.events\[\[i\]\]
+
+Data from visit_dimension for i-th patient set
+
+Noteworthy columns:
+- patient_num
+- start_date
+- end_date
+- event_id
+- length_of_stay
+
+### report.observers\[\[i\]\]
+
+Data from provider_dimension for observations of i-th patient set
+
+Noteworthy columns:
+- name_char
+- observer_cd
+- observer_path 
+
+### report.modifiers\[\[i\]\]
+
+Data from modifier_dimension for observations of i-th patient set
+
+Noteworthy columns:
+- modifier_cd
+- modifier_path
+- name_char

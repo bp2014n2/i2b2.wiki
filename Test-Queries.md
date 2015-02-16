@@ -58,7 +58,7 @@ with t as (
     where f.provider_id IN (
         select provider_id
         from i2b2demodata.provider_dimension
-        where provider_path LIKE '\\PROVIDER\\ARZT\\10\\%'
+        where provider_path LIKE '\\PROVIDER\\ARZT\\1\\%'
     )   
     group by  f.patient_num  
 )  

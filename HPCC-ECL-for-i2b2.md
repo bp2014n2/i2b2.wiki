@@ -83,20 +83,20 @@ Most of the remaining tables in i2b2demodata are empty. However, the layout defi
 
 - upload_status.ecl
 
-There is also a little remaining data in few tables. After further sql log analysis we will learn whether we need this data or not. For now these are also provided without data.
+There is also a little remaining data in few tables. After further sql log analysis we will learn whether we need this data or not. For now these are also provided without data. The annotated number describes the number of rows of the table in i2b2 on pg.
 
-- code_lookup.ecl
+- code_lookup.ecl (350)
 
-- encounter_mapping.ecl
+- encounter_mapping.ecl (12386)
 
-- qt_breakdown_path.ecl
+- qt_breakdown_path.ecl (4)
 
-- qt_privilege.ecl
+- qt_privilege.ecl (6)
 
-- qt_query_result_type.ecl
+- qt_query_result_type.ecl (9)
 
-- qt_query_status_type.ecl
+- qt_query_status_type.ecl (10)
 
-- set_type.ecl
+- set_type.ecl (8)
 
-- visit_dimension.ecl
+- visit_dimension.ecl (12387)

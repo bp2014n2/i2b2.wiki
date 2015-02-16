@@ -79,7 +79,7 @@ Most of the remaining tables in i2b2demodata are empty. However, the layout defi
 
 - set_upload_status.ecl
 
- -source_master.ecl
+- source_master.ecl
 
 - upload_status.ecl
 

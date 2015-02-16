@@ -84,13 +84,13 @@ Clone our git Repository (https://github.com/bp2014n2/i2b2.git)
 Stop the JBoss service. 
 On Windows by executing the following command from an administrator command prompt  
 
-    `net stop JBAS72SVC`
+`net stop JBAS72SVC`
 
 On Mac via _crtl + c_
 
 In the your local copy of the repository, navigate to the edu.harvard.i2b2.server-common, open a command prompt and execute this command  
 
-    `ant clean dist deploy jboss_pre_deployment_setup`
+`ant clean dist deploy jboss_pre_deployment_setup`
 
 ## 5. Project Management (PM) Cell Install (Chapter 5)
 Make sure the JBoss service is stopped (see above)  
@@ -98,7 +98,7 @@ In the your local copy of the repository, navigate to the _edu.harvard.i2b2.pm_
 If you use another database than 54.93.194.65, you need to adjust the _etc/jboss/pm-ds.xml_ file  
 Now open a command prompt and execute this command 
  
-    `ant -f master_build.xml clean build-all deploy`  
+`ant -f master_build.xml clean build-all deploy`  
 
 Start the JBoss service
 

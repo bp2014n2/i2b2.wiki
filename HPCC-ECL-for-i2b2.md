@@ -7,15 +7,15 @@
 
 ##ECL for loading CSV Tables into HPCC
 
+####All code files are available in 'i2b2-db/setup/ecl scripts'!
+
 After uploading the csv files and spraying them as i2b2demodata::*.csv, executing these ecl scripts loads them as flat tables with full record access into HPCC. You should execute it on thor:
 
-[[load_obervation_fact.ecl]]
+- load_obs_f.ecl
+- load_pat_map.ecl
+- load_pat_dim.ecl
+- load_pro_dim.ecl
 
-[[load_patient_mapping.ecl]]
-
-[[load_patient_dimension.ecl]]
-
-[[load_provider_dimension.ecl]]
 
 ##ECL from SQL files instering data into i2b2demodata
 
@@ -27,19 +27,19 @@ The modifier_dimension and concept_dimension are provided with data by
 
 With string operations you can extract the data out of these and convert them into ecl scripts:
 
-[[modifier_dimension.ecl]]
+- modifier_dimension.ecl
 
 The concept_dimension_*.sql files all insert into the concept_dimension table. Unfortunately, the HPCC compiler doesn't seem to be able to read a 1934 + 12453 + 32490 = 46877 lines long ecl script. The limit is somewhere around 14000 lines. So the following ecl scripts will first upload the parts of the concept dimension into different tables:
 
-[[concept_dimension_atc.ecl]]
+concept_dimension_atc.ecl
 
-[[concept_dimension_icd.ecl]]
+concept_dimension_icd.ecl
 
-[[concept_dimension_ops_1.ecl]]
+concept_dimension_ops_1.ecl
 
-[[concept_dimension_ops_2.ecl]]
+concept_dimension_ops_2.ecl
 
-[[concept_dimension_ops_3.ecl]]
+concept_dimension_ops_3.ecl
 
 Now one further script will combine these tables into one. Note the correct way to load tables, which already are on HPCC:
 
@@ -51,50 +51,52 @@ table := DATASET('~i2b2demodata::table',Layout_table,FLAT);
 table; //select * from table
 ~~~
 
-[[concept_dimension.ecl]]
+- concept_dimension.ecl
 
-Most of the remaining tables in i2b2demodata are empty. However, the layout definitions will be from benefit when converting the object tree to sql.
+Most of the remaining tables in i2b2demodata are empty. However, the layout definitions will be from benefit when converting the object tree to sql. Therefore you can find an ecl script for each table, creating it as an empty dataset. Some of these tables might not be necessarily created, but the layout definitions will be from benefit anyway.
 
-- [[archive_observation_fact.ecl]]
+- archive_observation_fact.ecl
 
-- [[code_lookup.ecl]]
+- datamart_report.ecl
 
-- [[datamart_report.ecl]]
+- qt_analysis_plugin.ecl
 
-- [[encounter_mapping.ecl]]
+- qt_analysis_plugin_result_type.ecl
 
-- [[qt_analysis_plugin.ecl]]
+- qt_patient_enc_collection.ecl
 
-- [[qt_analysis_plugin_result_type.ecl]]
+- qt_patient_set_collection.ecl
 
-- [[qt_breakdown_path.ecl]]
+- qt_pdo_query_master.ecl
 
-- [[qt_patient_enc_collection.ecl]]
+- qt_query_instance.ecl
 
-- [[qt_patient_set_collection.ecl]]
+- qt_query_master.ecl
 
-- [[qt_pdo_query_master.ecl]]
+- qt_query_result_instance.ecl
 
-- [[qt_privilege.ecl]]
+- qt_xml_result.ecl
 
-- [[qt_query_instance.ecl]]
+- set_upload_status.ecl
 
-- [[qt_query_master.ecl]]
+ -source_master.ecl
 
-- [[qt_query_result_instance.ecl]]
+- upload_status.ecl
 
-- [[qt_query_result_type.ecl]]
+There is also a little remaining data in few tables. After further sql log analysis we will learn whether we need this data or not. For now these are also provided without data.
 
-- [[qt_query_status_type.ecl]]
+- code_lookup.ecl
 
-- [[qt_xml_result.ecl]]
+- encounter_mapping.ecl
 
-- [[set_type.ecl]]
+- qt_breakdown_path.ecl
 
-- [[set_upload_status.ecl]]
+- qt_privilege.ecl
 
- -[[source_master.ecl]]
+- qt_query_result_type.ecl
 
-- [[upload_status.ecl]]
+- qt_query_status_type.ecl
 
-- [[visit_dimension.ecl]]
+- set_type.ecl
+
+- visit_dimension.ecl

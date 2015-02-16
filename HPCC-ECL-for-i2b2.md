@@ -15,7 +15,7 @@ After uploading the csv files and spraying them as i2b2demodata::*.csv, executin
 - load_pat_map.ecl
 - load_pat_dim.ecl
 - load_pro_dim.ecl
-
+- load_vis_dim.ecl
 
 ##ECL from SQL files instering data into i2b2demodata
 
@@ -98,5 +98,3 @@ There is also a little remaining data in few tables. After further sql log analy
 - qt_query_status_type.ecl (10)
 
 - set_type.ecl (8)
-
-- visit_dimension.ecl (12387)

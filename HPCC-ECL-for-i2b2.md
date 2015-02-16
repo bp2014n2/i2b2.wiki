@@ -1,3 +1,5 @@
+
+###All code files are available in 'i2b2-db/setup/ecl scripts'!
 #Roadmap
 - Upgrade HPCC Server to 5.0.41
 - Load csv files into HPCC
@@ -6,8 +8,6 @@
 - automatically generate ecl code out of object trees ([[Converting object tree to ECL]])
 
 ##ECL for loading CSV Tables into HPCC
-
-####All code files are available in 'i2b2-db/setup/ecl scripts'!
 
 After uploading the csv files and spraying them as i2b2demodata::*.csv, executing these ecl scripts loads them as flat tables with full record access into HPCC. You should execute it on thor:
 

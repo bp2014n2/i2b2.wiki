@@ -1,5 +1,5 @@
 
-###All code files are available in 'i2b2-db/setup/ecl scripts'!
+###All code files are available in i2b2-db/setup/ecl!
 #Roadmap
 - Upgrade HPCC Server to 5.0.41
 - Load csv files into HPCC

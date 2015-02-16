@@ -1,3 +1,9 @@
+## Table of Contents
+
+- [Setup](#Setup)
+- [GIRI install_notes](#GIRI-install_notes)
+- [API](#API)
+
 ## Setup
 
 

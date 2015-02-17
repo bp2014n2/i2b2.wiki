@@ -4,10 +4,12 @@ In order to translate SQL to ECL we take advantage of an intermediate step, an o
 
 ## Used SQL Statement Types
 
-    - SELECT .. nextval(..) .. COUNT( .. ) AS .. FROM .. WHERE .. IN (SELECT .. FROM .. WHERE ..) AND ( .. IN  (SELECT .. FROM .. WHERE ..)) GROUP BY .. ORDER BY .. LIMIT
+    - SELECT .. nextval(..) .. COUNT( .. ) AS .. FROM .. WHERE .. IN
+        (SELECT .. FROM .. WHERE ..) AND ( .. IN  (SELECT .. FROM .. WHERE ..)) 
+        GROUP BY .. ORDER BY .. LIMIT
     - INSERT INTO .. VALUES .. RETURNING *
     - INSERT INTO .. WITH T AS ( 
-    SELECT .. FROM .. ) 
+        SELECT .. FROM .. ) 
     - INSERT INTO .. SELECT .. FROM ( SELECT DISTINCT .. FROM .. WHERE .. ) q
     - UPDATE .. SET .. WHERE ..
     - DROP TABLE ..

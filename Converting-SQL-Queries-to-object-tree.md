@@ -4,7 +4,7 @@ In order to translate SQL to ECL we take advantage of an intermediate step, an o
 
 This converting is performed by the JSqlParser. Until the current state of developing every query could be represented with that object tree.
 
-The next step will be to implement the generation of the ECL code based upon the object tree.
+The next step will be implementing the generation of the ECL code based upon the object tree.
 [[Converting object tree to ECL]]
 
 ## Used Sample SQL Statement Types

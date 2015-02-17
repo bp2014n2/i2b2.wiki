@@ -2,7 +2,9 @@
 
 In order to translate SQL to ECL we take advantage of an intermediate step, an object tree. By that we are able on one hand to work simultaneously on that problem, but on the other hand we can also use an abstraction to reduce the complexity of generating ECL code.
 
-## Used SQL Statement Types
+This converting is performed by the JSqlParser. Until the current state of developing every query could be represented with that object tree.
+
+## Used Sample SQL Statement Types
 
     - SELECT .. nextval(..) .. COUNT( .. ) AS .. FROM .. WHERE .. IN
         (SELECT .. FROM .. WHERE ..) AND ( .. IN  (SELECT .. FROM .. WHERE ..)) 

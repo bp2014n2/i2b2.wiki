@@ -7,6 +7,6 @@
 
 ## Additional Sections
 
-- [[Converting SQL Queries to object tree]] (Sven)
-- [[Converting object tree to ECL]] (Marc)
+- [[Converting SQL Queries to object tree]]
+- [[Converting object tree to ECL]]
 - [[How-to compile HPCC driver|Setting-up-von-HPCC-JDBC-Driver]] (in work)

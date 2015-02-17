@@ -1,22 +1,18 @@
 ## Basics
 
-In order to translate SQL to ECL we take advantage of an intermediate step. By that we are able on one hand to work simultaneously on that problem, but on the other hand we can also use an abstraction to reduce the complexity of generating ECL code.
+In order to translate SQL to ECL we take advantage of an intermediate step, an object tree. By that we are able on one hand to work simultaneously on that problem, but on the other hand we can also use an abstraction to reduce the complexity of generating ECL code.
 
 ## Used SQL Statement Types
 
-    - SELECT .. FROM .. WHERE .. ORDER BY .. LIMIT
+    - SELECT .. nextval(..) .. COUNT( .. ) AS .. FROM .. WHERE .. IN (SELECT .. FROM .. WHERE ..) AND ( .. IN  (SELECT .. FROM .. WHERE ..)) GROUP BY .. ORDER BY .. LIMIT
     - INSERT INTO .. VALUES .. RETURNING *
-    - SELECT nextval(..)
+    - INSERT INTO .. WITH T AS ( 
+    SELECT .. FROM .. ) 
+    - INSERT INTO .. SELECT .. FROM ( SELECT DISTINCT .. FROM .. WHERE .. ) q
     - UPDATE .. SET .. WHERE ..
     - DROP TABLE ..
     - CREATE TABLE ..
-    - CREATE TEMP TABLE ..
-    - INSERT INTO .. WITH T AS ( 
-    SELECT .. FROM .. WHERE .. IN (SELECT .. FROM .. WHERE ..) AND ( .. IN  (SELECT .. FROM .. WHERE ..))  
-    GROUP BY .. ) 
-    SELECT .. AS .. FROM ..
-    - INSERT INTO .. SELECT .. FROM ( SELECT DISTINCT .. FROM .. WHERE .. ) q
-    - SELECT COUNT( .. ) AS .. FROM ..
+    
 
 ## Sample queries
 

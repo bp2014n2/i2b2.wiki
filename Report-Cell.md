@@ -133,3 +133,7 @@ Noteworthy columns:
 - modifier_cd
 - modifier_path
 - name_char
+
+### report.concept.names
+
+Comma separated list of dropped concept names

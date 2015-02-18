@@ -1,10 +1,12 @@
 
 ###All code files are available in i2b2-db/setup/ecl!
+####Current main task bold
 #Roadmap
 - Upgrade HPCC Server to 5.0.41
 - Load csv files into HPCC
 - Convert the sql files for data loading into ecl files
 - Load complete data into HPCC
+- __Create Indices__
 - automatically generate ecl code out of object trees ([[Converting object tree to ECL]])
 
 ##ECL for loading CSV Tables into HPCC

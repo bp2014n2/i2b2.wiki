@@ -1,3 +1,4 @@
+[[HPCC ECL for i2b2]]
 ###Conditions
 In any case you need a layout declaration for each table you work with (except they have the same record structure). For example:
 ~~~ecl

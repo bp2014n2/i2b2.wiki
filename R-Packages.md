@@ -1,7 +1,9 @@
-- [[glmnet]]
-
-- [[speedglm]]
-
 - [[doMC]]
 
+- [[glmnet]]
+
 - [[Matrix]]
+
+- [[RPostgreSQL]]
+
+- [[speedglm]]

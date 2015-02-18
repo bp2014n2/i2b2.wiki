@@ -6,7 +6,7 @@
 - Load csv files into HPCC
 - Convert the sql files for data loading into ecl files
 - Load complete data into HPCC
-- __[[Indeces on HPCC]]__
+- __[[Indices on HPCC]]__
 - automatically generate ecl code out of object trees ([[Converting object tree to ECL]])
 
 ##ECL for loading CSV Tables into HPCC

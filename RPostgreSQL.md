@@ -1,0 +1,1 @@
+[Documentation] (http://cran.r-project.org/web/packages/RPostgreSQL/RPostgreSQL.pdf)

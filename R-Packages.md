@@ -6,4 +6,6 @@
 
 - [[RPostgreSQL]]
 
+- [[RUnit]]
+
 - [[speedglm]]

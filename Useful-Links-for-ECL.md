@@ -1,0 +1,1 @@
+http://de.slideshare.net/FujioTurner/meet-up-sqldemopp

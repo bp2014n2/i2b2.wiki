@@ -1,0 +1,1 @@
+This is a new implemented property class. 

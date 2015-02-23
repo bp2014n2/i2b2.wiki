@@ -76,3 +76,18 @@ The next step will be implementing the generation of the ECL code based upon the
 `select * from i2b2demodata.qt_privilege where protection_label_cd = $1 and plugin_id is NULL`
 
 `SELECT nextval('qt_xml_result_xml_result_id_seq') `
+`SELECT patient_num, concept_cd, count(*) AS count
+    FROM (
+      SELECT patient_num, substring(concept_cd from '((ATC|ICD):.{3})') AS concept_cd
+      FROM i2b2demodata.observation_fact
+      WHERE concept_cd IN (
+        SELECT concept_cd
+        FROM i2b2demodata.concept_dimension
+        WHERE concept_cd SIMILAR TO '(ICD|ATC):%')
+      AND (start_date >= '2007-01-01T00:00:00' AND start_date <= '2008-01-01T00:00:00')
+      AND (true 
+      OR patient_num IN (
+        SELECT patient_num
+        FROM i2b2demodata.qt_patient_set_collection
+        WHERE result_instance_id = 1))) observations
+    GROUP BY patient_num, concept_cd`

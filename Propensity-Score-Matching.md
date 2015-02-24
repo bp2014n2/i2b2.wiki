@@ -5,3 +5,4 @@
 4. Logistic regression implementation for higher performance and without slower routines
 5. Speed comparison and evaluation
 6. Integration into output / visualization Plugin
+7. Extension to of feature set that is free to choose

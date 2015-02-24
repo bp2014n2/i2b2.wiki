@@ -40,18 +40,6 @@ The next step will be implementing the generation of the ECL code based upon the
 `update i2b2demodata.qt_query_result_instance set set_size = $1, real_set_size = $2 , obfusc_method = $3, status_type_id =$4, end_date = $5, message = $6  where result_instance_id = $7`
 
 `UPDATE i2b2demodata.QT_QUERY_MASTER set  GENERATED_SQL = $1, MASTER_TYPE_CD = $2 where query_master_id = $3`
-`parameters: $1 = 'insert into QUERY_GLOBAL_TEMP (patient_num, panel_count)
-  with t as ( 
-   select  f.patient_num  
-  from i2b2demodata.observation_fact f 
-  where  
-  f.concept_cd IN (select concept_cd from  i2b2demodata.concept_dimension   where concept_path LIKE ''\\Diagnoses\\(A00-B99) Cert~ugmm\\%'')  
-   AND  (f.MODIFIER_CD IN  (select MODIFIER_CD from i2b2demodata.MODIFIER_DIMENSION where MODIFIER_PATH LIKE ''\\Principal Diagnosis\\%''))  
-  group by  f.patient_num 
-   ) 
-  select  t.patient_num, 0 as panel_count  from t 
-  <*>
-   insert into DX (  patient_num   ) select * from ( select distinct  patient_num  from QUERY_GLOBAL_TEMP where panel_count = 0 ) q', $2 = NULL, $3 = '1'`
 
 `drop table QUERY_GLOBAL_TEMP`
 `drop table DX`

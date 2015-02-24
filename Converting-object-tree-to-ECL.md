@@ -1,4 +1,9 @@
 [[HPCC ECL for i2b2]]
+###Approach
+Based upon the hierarchical structure of the object tree the ECL code is generated. Since SQL has a syntax that allows nested queries by using subqueries, a recursive approach is used to generate the ECL code. 
+The object tree framework includes an abstract class Expression, which represents as well single columns as "ands" or subselects. E.g. each binary expression, as "and" or "equals to", can have another expression on each side of its operator. 
+Expressions are used for SelectItems, thus as representation for anything between "SELECT" and "FROM" in a sql query, for FromItems to represent tables or subselects after the "FROM", but also for the "WHERE".
+
 ###Conditions
 In any case you need a layout declaration for each table you work with (except they have the same record structure). For example:
 ~~~ecl

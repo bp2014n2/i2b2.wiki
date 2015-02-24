@@ -26,7 +26,7 @@
     END;
 
     observation_fact := DATASET('~i2b2demodata::observation_fact', observation_fact_record, FLAT);
-    EXPORT observation_fact_idx_inverted_provider_id := INDEX(observation_fact, {provider_id, patient_num}, '~i2b2demodata::observation_fact_idx_inverted_provider_id');
+    EXPORT observation_fact_idx := INDEX(observation_fact, {provider_id, patient_num}, '~i2b2demodata::observation_fact_idx_inverted_provider_id');
 
 #Create Payload INDEX - better performance
     EXPORT observation_fact_idx_inverted_provider_id := INDEX(observation_fact, {provider_id}, {patient_num}, '~i2b2demodata::observation_fact_idx_inverted_provider_id');

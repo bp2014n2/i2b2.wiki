@@ -85,8 +85,6 @@ SELECT myColumnA FROM myTableA WHERE myColumnB IN (SELECT myColumnC FROM myTable
 Layout_table := RECORD;
  //colummns
 END;
-table := DATASET('~i2b2demodata::table',Layout_table,FLAT);
-//not yet done
-//..transform..project..
-OUTPUT(newTable,{column1,column2});
+myTableA := DATASET('~i2b2demodata::myTableA',Layout_myTableA,FLAT);
+myTableB := DATASET('~i2b2demodata::myTableB',Layout_myTableB,FLAT);
 OUTPUT(Table(myTableA(myColumnB in set(Table(myTableB, {myColumnC}))), {myColumnA}));

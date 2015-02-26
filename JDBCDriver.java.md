@@ -113,3 +113,4 @@ public Connection connect(String url, Properties properties){
     return new HPCCConnection(driverProperties);
 }
 ```
+**Note:** Inside the if-statement inside of the loop one can assume that propertyKey is a String because driverProperties.keySet() only contains Strings. This is way one do not need to test whether propertyKey is an instance of Strig.

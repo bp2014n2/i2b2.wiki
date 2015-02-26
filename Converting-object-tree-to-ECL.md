@@ -79,7 +79,7 @@ OUTPUT(table,,'~i2b2demodata::table');
 ##SELECT .. FROM .. WHERE .. IN (SUBQUERY1) AND ( .. IN (SUBQUERY2))
 ~~~sql
 //SQL
-SELECT column1, column2 FROM table1 WHERE column3 IN SQ1_RESULT AND column4 IN SQ2_RESULT;
+SELECT myColumnA FROM myTableA WHERE myColumnB IN (SELECT myColumnC FROM myTableB)
 
 //ECL
 Layout_table := RECORD;
@@ -89,3 +89,4 @@ table := DATASET('~i2b2demodata::table',Layout_table,FLAT);
 //not yet done
 //..transform..project..
 OUTPUT(newTable,{column1,column2});
+OUTPUT(Table(myTableA(myColumnB in set(Table(myTableB, {myColumnC}))), {myColumnA}));

@@ -40,19 +40,24 @@ public HPCCDriverProperties(){
 
 public void initializeProperties() {
 	for(String key : defaultProperties.keySet()){
-		this.put(key, defaultProperties.get(key)[DEFAULT_VALUE]);
+		this.setProperty(key, defaultProperties.get(key)[DEFAULT_VALUE]);
 	}
 }
 ```
-#### Validating the input
+#### Validating the input & get value from key
+To easily cast the super get method without loss of generality the setProperty method validates that only 
 ```java
-public Object put(Object key, Object value){
+public Object setProperty(Object key, Object value){
 	boolean isInDefaultProperies = defaultProperties.containsKey(key);
 	if(isInDefaultProperies){
-		super.put(key, value);
+		super.setProperty(key, value);
 	}
 	return isInDefaultProperies;
 }
+
+public String getProperty(String key){
+	return (String) super.get(key);
+} 
 ```
 #### Get properties info
 ```java

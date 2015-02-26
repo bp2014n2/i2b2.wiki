@@ -56,7 +56,7 @@ public Object setProperty(Object key, Object value){
 }
 
 public String getProperty(String key){
-	return (String) super.get(key);
+	return (String) super.getProperty(key);
 } 
 ```
 #### Get properties info
@@ -71,7 +71,7 @@ private DriverPropertyInfo[] createPropertyInfo(){
 	int propertyCount = 0;
 	
 	for(String propertyName : defaultProperties.keySet()){
-		String propertyValue = (String) this.get(propertyName);
+		String propertyValue = (String) this.getProperty(propertyName);
 		String defaultValue = defaultProperties.get(propertyName)[DEFAULT_VALUE];
 		String propertyDescription = defaultProperties.get(propertyName)[DESCRIPTION]+"(default: "+defaultValue+")";
 		

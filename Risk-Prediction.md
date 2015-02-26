@@ -1,12 +1,15 @@
 ## Roadmap
 
-1. Develop (and validate) formula to predict values for fixed data set and model
-2. Develop API to access all patients in R and build model with fixed features
-3. Let the user drop patient sets (more than one?) for which target should be predicted (fixed features)
-4. Let the user configure the features and target used by dropping concepts
-5. (optional: Let the user drop a patient set acting as our model)
-6. (optional: Optimize patient set loading (DB vs. R), optimize model and prediction computation)
-  - [[speedglm]]
+1. ✓ Develop (and validate) formula to predict values for fixed data set and model using glmnet
+2. ✓ Develop API to access all patients in R and build model with fixed features
+3. ✓ Let the user configure target used by dropping concepts
+4. Let the user drop patient sets (more than one?) for which target should be predicted (fixed features)
+5. Transform formula using [[speedglm]]
+6. Provide more inputs (Dates, custom Patient sets, ...)
+7. Transform API to using CRC-Cell in Java (or at least REST-CRC-API in R)
+8. Let the user configure the features used by dropping concepts
+9. Let the user drop a patient set acting as our model
+10. (optional: Optimize)
 
 ## Theory
 

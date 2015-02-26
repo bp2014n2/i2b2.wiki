@@ -62,6 +62,7 @@ public String getProperty(String key){
 } 
 ```
 #### Get properties info
+The getProperties() method lazy initializes the DriverPropertyInfo array which is returned to the caller. Therefore the array always contains the newest information of the HPCCDriverProperties (the propertyValue is taken from the current HPCCDriverProperties of the driver). "Description" is taken from the default value hash map. All other values don't change over time but are still computed every time the method is called ("Required", "Choices" (for LazyLoad)). Why? This is a trade off between readability and performance.
 ```java
 public DriverPropertyInfo[] getProperties(){
 	return this.createPropertyInfo();

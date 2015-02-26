@@ -1,6 +1,6 @@
 [[HPCC ECL for i2b2]]
 #Create INDEX
-    EXPORT observation_fact_record := RECORD
+    observation_fact_record := RECORD
     UNSIGNED5   encounter_num;
     UNSIGNED5   patient_num;
     STRING50    concept_cd;
@@ -26,10 +26,10 @@
     END;
 
     observation_fact := DATASET('~i2b2demodata::observation_fact', observation_fact_record, FLAT);
-    EXPORT observation_fact_idx := INDEX(observation_fact, {provider_id, patient_num}, '~i2b2demodata::observation_fact_idx_inverted_provider_id');
+    observation_fact_idx := INDEX(observation_fact, {provider_id, patient_num}, '~i2b2demodata::observation_fact_idx_inverted_provider_id');
 
 #Create Payload INDEX - better performance
-    EXPORT observation_fact_idx_inverted_provider_id := INDEX(observation_fact, {provider_id}, {patient_num}, '~i2b2demodata::observation_fact_idx_inverted_provider_id');
+    observation_fact_idx_inverted_provider_id := INDEX(observation_fact, {provider_id}, {patient_num}, '~i2b2demodata::observation_fact_idx_inverted_provider_id');
 
 #Build INDEX 
     BUILD(observation_fact_idx_inverted_provider_id, OVERWRITE);
@@ -39,7 +39,7 @@
 
 # Build (remaining) INDEX for Query (Level 1)
 
-    EXPORT provider_dimension_record := RECORD
+    provider_dimension_record := RECORD
     STRING50    provider_id;
     STRING700   provider_path;
     STRING850   name_char;
@@ -52,7 +52,7 @@
     END;
 
     provider_dimension := DATASET('~i2b2demodata::provider_dimension', provider_dimension_record, FLAT);
-    EXPORT provider_dimension_inverted := INDEX(provider_dimension, {provider_path}, {provider_id}, '~i2b2demodata::provider_dimension_idx_inverted');
+    provider_dimension_inverted := INDEX(provider_dimension, {provider_path}, {provider_id}, '~i2b2demodata::provider_dimension_idx_inverted');
     BUILD(provider_dimension_inverted, SORT ALL, OVERWRITE);
 
 # Level 1 Query with INDEX

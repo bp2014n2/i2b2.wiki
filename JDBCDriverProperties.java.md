@@ -31,6 +31,7 @@ private static HashMap<String, String[]> defaultProperties = new HashMap<String,
 };
 ```
 #### Constructor & Initialization
+There is no magic over here. The Properties constructor is called and afterwards the created instance of HPCCDriverProperties is prefilled with the default values (initiliazeProperties).
 ```java
 public HPCCDriverProperties(){
 	super();
@@ -39,7 +40,7 @@ public HPCCDriverProperties(){
 
 public void initializeProperties() {
 	for(String key : defaultProperties.keySet()){
-		this.put(key, defaultProperties.get(key)[DEFAULT_VALUE_POSITION]);
+		this.put(key, defaultProperties.get(key)[DEFAULT_VALUE]);
 	}
 }
 ```
@@ -66,8 +67,8 @@ private DriverPropertyInfo[] createPropertyInfo(){
 	
 	for(String propertyName : defaultProperties.keySet()){
 		String propertyValue = (String) this.get(propertyName);
-		String defaultValue = defaultProperties.get(propertyName)[DEFAULT_VALUE_POSITION];
-		String propertyDescription = defaultProperties.get(propertyName)[DESCRIPTION_POSITION]+"(default: "+defaultValue+")";
+		String defaultValue = defaultProperties.get(propertyName)[DEFAULT_VALUE];
+		String propertyDescription = defaultProperties.get(propertyName)[DESCRIPTION]+"(default: "+defaultValue+")";
 		
 		propertyInformation[propertyCount] = new DriverPropertyInfo((String)propertyName, propertyValue);
 		propertyInformation[propertyCount].description = propertyDescription;

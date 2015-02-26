@@ -45,7 +45,9 @@ public void initializeProperties() {
 }
 ```
 #### Validating the input & get value from key
-To easily cast the super get method without loss of generality the setProperty method validates that only 
+To always receive a String when calling getProperty there is a getProperty method which just casts the super getProperty method.
+
+There is a white list principle used to validate the input when trying to set properties (i.e. only properties which are in the default value hash map are set). This leads to the fact that there will never be more than defaultProperties.size() values in HPCCDriverProperties.
 ```java
 public Object setProperty(Object key, Object value){
 	boolean isInDefaultProperies = defaultProperties.containsKey(key);

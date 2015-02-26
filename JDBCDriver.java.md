@@ -21,6 +21,9 @@ public HPCCDriver(){
 }
 ```
 #### AcceptsURL vs. isValidURL
+As already mentioned acceptsURL is called by the DriverManager when trying to access the existing driver. You need to use a getter (getDriver) to do so. Therefore there is an identifier "jdbc:hpcc" to identify the driver in the pool of drivers.
+
+IsValidURL is just a RegEx to proof that the assigned URL is a valid URI. It is used in the section among.
 ```java
 public boolean acceptsURL(String url) throws SQLException {
     return ((url != null) && (url.equals("jdbc:hpcc")));

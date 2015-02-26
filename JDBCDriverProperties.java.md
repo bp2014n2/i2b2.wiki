@@ -75,7 +75,7 @@ private DriverPropertyInfo[] createPropertyInfo(){
 		String defaultValue = defaultProperties.get(propertyName)[DEFAULT_VALUE];
 		String propertyDescription = defaultProperties.get(propertyName)[DESCRIPTION]+"(default: "+defaultValue+")";
 		
-		propertyInformation[propertyCount] = new DriverPropertyInfo((String)propertyName, propertyValue);
+		propertyInformation[propertyCount] = new DriverPropertyInfo(propertyName, propertyValue);
 		propertyInformation[propertyCount].description = propertyDescription;
 		propertyInformation[propertyCount].required = propertyName.equals("ServerAddress");
 		

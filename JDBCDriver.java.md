@@ -61,33 +61,33 @@ public Connection connect(String url, Properties properties){
     		url = url.replaceFirst("jdbc:hpcc;", "");
     	}
     	for(String property : driverProperties.getAllPropertiesUsingServerAddress()){
-    		driverProperties.put(property, url);
+    		driverProperties.setProperty(property, url);
     	}
     }else{
     	traceOutLine(url +" has the wrong format (e.g. missing protocol)");
     }
-        
+       
     if(properties != null){
     	for(Object propertyKey : properties.keySet()){
     		if((driverProperties.keySet().contains(propertyKey) && !propertyKey.equals("ServerAddress")) || (propertyKey.equals("user"))){
-    			String propertyValue = properties.getProperty((String) propertyKey);
-	    		String defaultValue = (String) driverProperties.get(propertyKey);
-    			switch((String)propertyKey){
-    				case "WsECLWatchAddress":
-    				case "WsECLAddress":
-    				case "WsECLDirectAddress":
-    					if(!isValidURL(propertyValue)){
-    						traceOutLine(propertyValue +" is not a valid URL for "+propertyKey, defaultValue);
-    						continue;
-    					}
-    					break;
-    				case "PageSize":
-    				case "PageOffset":
-    				case "ConnectTimeoutMilli":
-    				case "ReadTimeoutMilli":
-    					if(!HPCCJDBCUtils.isNumeric(propertyValue)){
-    						traceOutLine(propertyValue +" is not a number and not valid for "+propertyKey, defaultValue);
-						continue;
+	    		String propertyValue = properties.getProperty((String) propertyKey);
+	    		String defaultValue = driverProperties.getProperty((String) propertyKey);
+	    		switch((String)propertyKey){
+	    			case "WsECLWatchAddress":
+	    			case "WsECLAddress":
+	    			case "WsECLDirectAddress":
+	    				if(!isValidURL(propertyValue)){
+	    					traceOutLine(propertyValue +" is not a valid URL for "+propertyKey, defaultValue);
+	    					continue;
+	    				}
+	    				break;
+	    			case "PageSize":
+	    			case "PageOffset":
+	    			case "ConnectTimeoutMilli":
+	    			case "ReadTimeoutMilli":
+	    				if(!HPCCJDBCUtils.isNumeric(propertyValue)){
+	    					traceOutLine(propertyValue +" is not a number and not valid for "+propertyKey, defaultValue);
+	    					continue;
 	    				}
 	    				break;
 	    			case "EclResultLimit":
@@ -106,8 +106,8 @@ public Connection connect(String url, Properties properties){
 	    	}
 	    }
     }
-    	
-	driverProperties.put("Basic Auth", HPCCConnection.createBasicAuth(driverProperties.getProperty("username"), driverProperties.getProperty("password")));
+    
+	driverProperties.setProperty("Basic Auth", HPCCConnection.createBasicAuth(driverProperties.getProperty("username"), driverProperties.getProperty("password")));
 
 	traceOutLine("Connecting to " + driverProperties.getProperty("ServerAddress"));
     return new HPCCConnection(driverProperties);

@@ -22,7 +22,9 @@ Consider we're having a matrix with m columns for features we're dealing with an
 
 With the technique of logistic regression we now try to predict the target vector for another set of observations
 
-## Implementation in R### Using our i2b2 data and speedglm
+## Implementation in R
+
+### Using our i2b2 data and speedglm
 
 ~~~ R
 

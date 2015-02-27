@@ -1,5 +1,4 @@
 [[HPCC ECL for i2b2]]
-#[[Measurements|Measurements on HPCC]]
 #Create INDEX (general)
     table_record := RECORD
       //columns

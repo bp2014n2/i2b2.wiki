@@ -1,5 +1,13 @@
 [[HPCC ECL for i2b2]]
-#Create INDEX
+#[[Measurements|Measurements on HPCC]]
+#Create INDEX (general)
+    table_record := RECORD
+      //columns
+    END;
+    table := DATASET('i2b2demodata::table',table_record,FLAT);
+    table_idx := INDEX(table, {//indexed columns}, {//further columns for index table}, 'i2b2demodata::table_idx');
+    BUILD(table_idx,SORT ALL,OVERWRITE);
+#Indices for i2b2 on HPCC
     observation_fact_record := RECORD
     UNSIGNED5   encounter_num;
     UNSIGNED5   patient_num;

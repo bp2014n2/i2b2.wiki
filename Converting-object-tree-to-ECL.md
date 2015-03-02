@@ -4,6 +4,45 @@ Based upon the hierarchical structure of the object tree the ECL code is generat
 The object tree framework includes an abstract class Expression, which represents as well single columns as "ands" or subselects. E.g. each binary expression, as "and" or "equals to", can have another expression on each side of its operator. 
 Expressions are used for SelectItems, thus as representation for anything between "SELECT" and "FROM" in a sql query, for FromItems to represent tables or subselects after the "FROM", but also for the "WHERE".
 
+###Current status
+| Query Type | Test result |
+|------------|-------------|
+| select * from mySchema.myTable |   |
+| select myColumn from mySchema.myTable |   |
+| select distinct * from mySchema.myTable |   |
+| select distinct myColumn from mySchema.myTable |  |
+| select myColumnA, myColumnB as myNewColumnB from mySchema.myTable |  |
+| select * from mySchema.myTable where myColumn = 'foo' |  |
+| select myColumn from mySchema.myTable where myColumn = 'foo' |  |
+| select myColumn from mySchema.myTable where myColumn is NULL |  |
+| select * from mySchema.myTable where myColumn like 'foo%' |  |
+| select * from mySchema.myTable where myColumn like 'foo' |  |
+| select * from mySchema.myTable order by myColumn |  |
+| select myColumn from mySchema.myTable order by myColumn |  |
+| select distinct myColumn from mySchema.myTable order by myColumn |  |
+| select myColumn from myTable group by myColumn order by count(*) |  |
+| select myColumn from mySchema.myTable group by myColumn |  |
+| select count(myColumn) from mySchema.myTable group by myColumn |  |
+| select myColumn from mySchema.myTable group by myColumn order by count(*) |  |
+| select count(*) from mySchema.myTable |  |
+| select count(myColumn) from mySchema.myTable |  |
+| select myColumn from mySchema.myTable limit 1 |  |
+| select myColumn from mySchema.myTableA, mySchema.myTableB where myTableA.columnA = myTableB.columnB | x |
+| select myColumnA from (select myColumnA, myColumnB from myTable) |  |
+| select myColumnA from myTableA where myColumnB in (select myColumnC from myTableB) |  |
+| select nextval('mySequence') | x |
+| insert into myTable values (valueA, valueB, valueC) | x |
+| insert into myTable (myColumnA) values (valueA) | x |
+| insert into myTable (myColumnA, myColumnB) values (valueA, valueB) | x |
+| insert into myTable (myColumnA, myColumnB) values (valueA, valueB) returning * | x |
+| insert into myTable (myColumnA) with x as (select myColumnC from anotherTable) select x.myColumnB from x | x |
+| insert into myTable (myColumnA) select * from (select myColumnB from anotherTable) | x |
+| update myTable set myColumn = 'myValue' | x |
+| update myTable set myColumnA = 'myValue' where myColumnB = 'anotherValue' | x |
+| drop myTable | x |
+| create table newTable (myColumnA myTypeA, myColumnB myTypeB | x |
+| create temp table newTable (myColumnA myTypeA, myColumnB myTypeB | x |
+
 ###Conditions
 In any case you need a layout declaration for each table you work with (except they have the same record structure). For example:
 ~~~ecl

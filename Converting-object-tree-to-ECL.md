@@ -27,21 +27,21 @@ Expressions are used for SelectItems, thus as representation for anything betwee
 | select count(*) from mySchema.myTable | ✓ |
 | select count(myColumn) from mySchema.myTable | ✓ |
 | select myColumn from mySchema.myTable limit 1 | ✓ |
-| select myColumn from mySchema.myTableA, mySchema.myTableB where myTableA.columnA = myTableB.columnB | x |
+| select myColumn from mySchema.myTableA, mySchema.myTableB where myTableA.columnA = myTableB.columnB |  |
 | select myColumnA from (select myColumnA, myColumnB from myTable) | ✓ |
 | select myColumnA from myTableA where myColumnB in (select myColumnC from myTableB) | ✓ |
-| select nextval('mySequence') | x |
-| insert into myTable values (valueA, valueB, valueC) | x |
-| insert into myTable (myColumnA) values (valueA) | x |
-| insert into myTable (myColumnA, myColumnB) values (valueA, valueB) | x |
-| insert into myTable (myColumnA, myColumnB) values (valueA, valueB) returning * | x |
-| insert into myTable (myColumnA) with x as (select myColumnC from anotherTable) select x.myColumnB from x | x |
-| insert into myTable (myColumnA) select * from (select myColumnB from anotherTable) | x |
-| update myTable set myColumn = 'myValue' | x |
-| update myTable set myColumnA = 'myValue' where myColumnB = 'anotherValue' | x |
-| drop myTable | x |
-| create table newTable (myColumnA myTypeA, myColumnB myTypeB | x |
-| create temp table newTable (myColumnA myTypeA, myColumnB myTypeB | x |
+| select nextval('mySequence') |  |
+| insert into myTable values (valueA, valueB, valueC) |  |
+| insert into myTable (myColumnA) values (valueA) |  |
+| insert into myTable (myColumnA, myColumnB) values (valueA, valueB) |  |
+| insert into myTable (myColumnA, myColumnB) values (valueA, valueB) returning * |  |
+| insert into myTable (myColumnA) with x as (select myColumnC from anotherTable) select x.myColumnB from x |  |
+| insert into myTable (myColumnA) select * from (select myColumnB from anotherTable) |  |
+| update myTable set myColumn = 'myValue' |  |
+| update myTable set myColumnA = 'myValue' where myColumnB = 'anotherValue' |  |
+| drop myTable |  |
+| create table newTable (myColumnA myTypeA, myColumnB myTypeB |  |
+| create temp table newTable (myColumnA myTypeA, myColumnB myTypeB |  |
 
 ###Conditions
 In any case you need a layout declaration for each table you work with (except they have the same record structure). For example:

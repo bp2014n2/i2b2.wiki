@@ -7,29 +7,29 @@ Expressions are used for SelectItems, thus as representation for anything betwee
 ###Current status
 | Query Type | Test result |
 |------------|-------------|
-| select * from mySchema.myTable |   |
-| select myColumn from mySchema.myTable |   |
-| select distinct * from mySchema.myTable |   |
-| select distinct myColumn from mySchema.myTable |  |
-| select myColumnA, myColumnB as myNewColumnB from mySchema.myTable |  |
-| select * from mySchema.myTable where myColumn = 'foo' |  |
-| select myColumn from mySchema.myTable where myColumn = 'foo' |  |
-| select myColumn from mySchema.myTable where myColumn is NULL |  |
-| select * from mySchema.myTable where myColumn like 'foo%' |  |
-| select * from mySchema.myTable where myColumn like 'foo' |  |
-| select * from mySchema.myTable order by myColumn |  |
-| select myColumn from mySchema.myTable order by myColumn |  |
-| select distinct myColumn from mySchema.myTable order by myColumn |  |
-| select myColumn from myTable group by myColumn order by count(*) |  |
-| select myColumn from mySchema.myTable group by myColumn |  |
-| select count(myColumn) from mySchema.myTable group by myColumn |  |
-| select myColumn from mySchema.myTable group by myColumn order by count(*) |  |
-| select count(*) from mySchema.myTable |  |
-| select count(myColumn) from mySchema.myTable |  |
-| select myColumn from mySchema.myTable limit 1 |  |
+| select * from mySchema.myTable | ✓ |
+| select myColumn from mySchema.myTable | ✓ |
+| select distinct * from mySchema.myTable | ✓ |
+| select distinct myColumn from mySchema.myTable | ✓ |
+| select myColumnA, myColumnB as myNewColumnB from mySchema.myTable | ✓ |
+| select * from mySchema.myTable where myColumn = 'foo' | ✓ |
+| select myColumn from mySchema.myTable where myColumn = 'foo' | ✓ |
+| select myColumn from mySchema.myTable where myColumn is NULL | ✓ |
+| select * from mySchema.myTable where myColumn like 'foo%' | ✓ |
+| select * from mySchema.myTable where myColumn like 'foo' | ✓ |
+| select * from mySchema.myTable order by myColumn | ✓ |
+| select myColumn from mySchema.myTable order by myColumn | ✓ |
+| select distinct myColumn from mySchema.myTable order by myColumn | ✓ |
+| select myColumn from myTable group by myColumn order by count(*) | ✓ |
+| select myColumn from mySchema.myTable group by myColumn | ✓ |
+| select count(myColumn) from mySchema.myTable group by myColumn | ✓ |
+| select myColumn from mySchema.myTable group by myColumn order by count(*) | ✓ |
+| select count(*) from mySchema.myTable | ✓ |
+| select count(myColumn) from mySchema.myTable | ✓ |
+| select myColumn from mySchema.myTable limit 1 | ✓ |
 | select myColumn from mySchema.myTableA, mySchema.myTableB where myTableA.columnA = myTableB.columnB | x |
-| select myColumnA from (select myColumnA, myColumnB from myTable) |  |
-| select myColumnA from myTableA where myColumnB in (select myColumnC from myTableB) |  |
+| select myColumnA from (select myColumnA, myColumnB from myTable) | ✓ |
+| select myColumnA from myTableA where myColumnB in (select myColumnC from myTableB) | ✓ |
 | select nextval('mySequence') | x |
 | insert into myTable values (valueA, valueB, valueC) | x |
 | insert into myTable (myColumnA) values (valueA) | x |

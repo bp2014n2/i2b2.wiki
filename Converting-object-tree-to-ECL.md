@@ -59,18 +59,18 @@ Layout_ConDim := RECORD
 END;
 ~~~
 #Mapping
-##SELECT .. FROM .. WHERE .. ORDER BY
+##SELECT .. FROM .. WHERE .. ORDER BY .. LIMIT ..
 ~~~sql
 //SQL
-SELECT column1, column2 FROM i2b2demodata.table WHERE column3 = value1 ORDER BY column4;
+SELECT column1, column2 FROM i2b2demodata.myTable WHERE column3 = value1 ORDER BY column4 LIMIT n;
 
 //ECL
 Layout_table := RECORD;
  //colummns
 END;
-table := DATASET('~i2b2demodata::table',Layout_table,FLAT);
-newTable := SORT(table(column3 = value1), column4);
-OUTPUT(newTable,{column1,column2});
+myTable:= DATASET('~i2b2demodata::myTable',Layout_table,FLAT);
+newTable := SORT(myTable(column3 = value1), column4);
+OUTPUT(CHOOSEN(newTable,n),{column1,column2});
 ~~~
 ##INSERT INTO .. VALUES
 ~~~sql
@@ -84,23 +84,25 @@ END;
 table := DATASET('~i2b2demodata::table',Layout_table,FLAT);
 newTable := table + DATASET([{values...},...],Layout_table,FLAT); //even multiple insertations at once possible
 OUTPUT(newTable,,'~i2b2demodata::table_inserted',OVERWRITE);
+STD.File.DeleteLogicalFile('table');
+STD.File.RenameLogicalFile('table_inserted', 'table')
 ~~~
 ##UPDATE .. SET .. WHERE
 ~~~sql
 //SQL
-UPDATE i2b2demodata.table SET column1 = value1 WHERE column2 = value2;
+UPDATE i2b2demodata.myTable SET column1 = value1 WHERE column2 = value2;
 
 //ECL
 Layout_table := RECORD;
  //colummns
 END;
-table := DATASET('~i2b2demodata::table',Layout_table,FLAT);
-table_rest := table(column2 != value2);
-table_to_update := table(column2 = value2);
-//not yet don
-updated_table := PROJECT//..transform..project..
-newTable := table_rest + updated_table;
+myTable:= DATASET('~i2b2demodata::myTable',Layout_table,FLAT);
+table_updated := TABLE(TABLE(myTable(column2 != value2),{column2, col..}),{type1 column1 := value1, column2, col...});
+table_rest := myTable(column2 != value2);
+newTable := table_updated + table_rest;
 OUTPUT(newTable,,'~i2b2demodata::newTable');
+STD.File.DeleteLogicalFile('myTable');
+STD.File.RenameLogicalFile('newTable', 'myTable')
 ~~~
 ##CREATE TABLE ..
 In ecl you can already provide data here, so you don't have to insert it later.

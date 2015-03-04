@@ -123,5 +123,7 @@ OUTPUT(myTable,,'~i2b2demodata::myTable');
 DROP TABLE i2b2demodata.myTable;
 
 //ECL
-STD.File.DeleteLogicalFile('~i2b2demodata::myTable',TRUE);
+IF(STD.File.SuperFileExists('~i2b2demodata::myTable'),
+  STD.File.DeleteSuperFile('~i2b2demodata::myTable'),
+  STD.File.DeleteLogicalFile('~i2b2demodata::myTable',TRUE))
 ~~~

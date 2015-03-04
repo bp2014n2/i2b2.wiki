@@ -63,11 +63,6 @@ Layout_ConDim := RECORD
 END;
 ~~~
 #Mapping
-| SQL 	| ECL 	|
-|----------------------------------------------------------------------------------------------------	|-----------------------------------------------------------------------------------------------------------------------------	|
-| SELECT column1, column2 FROM i2b2demodata.myTable WHERE column3 = value1 ORDER BY column4 LIMIT n; 	| OUTPUT(CHOOSEN(SORT( DATASET('~i2b2demodata::myTable',Layout_table,FLAT)(column3 = value1), column4),n),{column1,column2}); 	|
-|  	|  	|
-|  	|  	|
 ##SELECT .. FROM .. WHERE .. ORDER BY .. LIMIT ..;
 ~~~sql
 //SQL
@@ -134,3 +129,6 @@ IF(STD.File.SuperFileExists('~i2b2demodata::myTable'),
   STD.File.DeleteSuperFile('~i2b2demodata::myTable'),
   STD.File.DeleteLogicalFile('~i2b2demodata::myTable',TRUE))
 ~~~
+#Example - Test Query 'Level 2'
+| SQL | ECL |
+| DROP TABLE IF EXISTS QUERY_GLOBAL_TEMP; | IF(STD.File.SuperFileExists('~i2b2demodata::query_global_temp'),  STD.File.DeleteSuperFile('~i2b2demodata::query_global_temp'),  STD.File.DeleteLogicalFile('~i2b2demodata::query_global_temp',TRUE)); |

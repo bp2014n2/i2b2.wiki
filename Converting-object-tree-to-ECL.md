@@ -68,7 +68,7 @@ END;
 | SELECT column1, column2 FROM i2b2demodata.myTable WHERE column3 = value1 ORDER BY column4 LIMIT n; 	| OUTPUT(CHOOSEN(SORT( DATASET('~i2b2demodata::myTable',Layout_table,FLAT)(column3 = value1), column4),n),{column1,column2}); 	|
 |  	|  	|
 |  	|  	|
-##INSERT INTO .. VALUES
+##SELECT .. FROM .. WHERE .. ORDER BY .. LIMIT ..;
 ~~~sql
 //SQL
 SELECT column1, column2 FROM i2b2demodata.myTable WHERE column3 = value1 ORDER BY column4 LIMIT n;;
@@ -79,9 +79,6 @@ Layout_table := RECORD
 END;
 OUTPUT(CHOOSEN(SORT( DATASET('~i2b2demodata::myTable',Layout_table,FLAT)(column3 = value1), column4),n),{column1,column2});
 ~~~
-| SQL | ECL |
-|:-----:|:-------:|
-| SELECT column1, column2 FROM i2b2demodata.myTable WHERE column3 = value1 ORDER BY column4 LIMIT n; | OUTPUT(CHOOSEN(SORT( DATASET('~i2b2demodata::myTable',Layout_table,FLAT)(column3 = value1), column4),n),{column1,column2}); |
 ##INSERT INTO .. VALUES
 ~~~sql
 //SQL

@@ -125,15 +125,13 @@ OUTPUT(myTable,,'~i2b2demodata::myTable');
 DROP TABLE i2b2demodata.myTable;
 
 //ECL
-IF(STD.File.SuperFileExists('~i2b2demodata::myTable'),
-  STD.File.DeleteSuperFile('~i2b2demodata::myTable'),
-  STD.File.DeleteLogicalFile('~i2b2demodata::myTable',TRUE))
+STD.File.DeleteLogicalFile('~i2b2demodata::myTable',TRUE)
 ~~~
 #Example - Test Query 'Level 2'
 | SQL | ECL |
 |-----|-----|
-| DROP TABLE IF EXISTS QUERY_GLOBAL_TEMP; | IF(STD.File.SuperFileExists('~i2b2demodata::query_global_temp'),  STD.File.DeleteSuperFile('~i2b2demodata::query_global_temp'),  STD.File.DeleteLogicalFile('~i2b2demodata::query_global_temp',TRUE)); |
-| DROP TABLE IF EXISTS DX; | IF(STD.File.SuperFileExists('~i2b2demodata::dx'),  STD.File.DeleteSuperFile('~i2b2demodata::dx'),  STD.File.DeleteLogicalFile('~i2b2demodata::dx',TRUE)) |
+| DROP TABLE IF EXISTS QUERY_GLOBAL_TEMP; | STD.File.DeleteLogicalFile('~i2b2demodata::query_global_temp',TRUE); |
+| DROP TABLE IF EXISTS DX; | STD.File.DeleteLogicalFile('~i2b2demodata::dx',TRUE); |
 | CREATE TEMP TABLE QUERY_GLOBAL_TEMP (  ENCOUNTER_NUM int,  PATIENT_NUM int,  INSTANCE_NUM int,  CONCEPT_CD varchar(50),  START_DATE TIMESTAMP,  PROVIDER_ID varchar(50),  PANEL_COUNT int,  fact_count int,  fact_panels int); | query_global_temp_record := RECORD UNSIGNED5 encounter_num; UNSIGNED5 patient_num; UNSIGNED5 instance_num, STRING50 concept_cd; STRING25 start_date; STRING50 provider_id; UNSIGNED5 panel_count; UNSIGNED5 fact_count; UNSIGNED5 fact_panels; END;  OUTPUT(DATASET([],query_global_temp_record),,'~i2b2demodata::query_global_temp',OVERWRITE); |
 | CREATE TEMP TABLE DX (  ENCOUNTER_NUM int,  PATIENT_NUM int,  INSTANCE_NUM int,  CONCEPT_CD varchar(50),  START_DATE TIMESTAMP,  PROVIDER_ID varchar(50),  temporal_start_date TIMESTAMP,  temporal_end_date TIMESTAMP); | dx_record := RECORD UNSIGNED5 encounter_num; UNSIGNED5 patient_num; UNSIGNED5 instance_num, STRING50 concept_cd; STRING25 start_date; STRING50 provider_id; STRING25 temporal_start_date; STRING25 temporal_end_date; END;  OUTPUT(DATASET([],dx_record),,'~i2b2demodata::dx',OVERWRITE); |
 | insert into QUERY_GLOBAL_TEMP (patient_num, panel_count)  with t as (  select f.patient_num  from i2b2demodata.observation_fact f  where f.concept_cd IN (  select concept_cd  from i2b2demodata.concept_dimension  where concept_path LIKE '\\ICD\\F00-F99\\F30-F39\\%')  AND (f.MODIFIER_CD IN (  select MODIFIER_CD  from i2b2demodata.MODIFIER_DIMENSION  where MODIFIER_PATH LIKE '\\Diagnosesicherheit\\%'))  AND (valtype_cd = 'T' AND tval_char IN ('G'))  AND (f.start_date >= '2012-01-01T00:00:00' AND f.start_date <= '2013-01-01T00:00:00')  group by  f.patient_num)  select t.patient_num, 0 as panel_count from t; | |

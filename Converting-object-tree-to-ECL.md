@@ -1,4 +1,8 @@
 [[HPCC ECL for i2b2]]
+
+####[[Mapping from SQL to ECL|https://github.com/bp2014n2/i2b2/wiki/Converting-object-tree-to-ECL#mapping]]
+####[[Example]]
+
 ###Approach
 Based upon the hierarchical structure of the object tree the ECL code is generated. Since SQL has a syntax that allows nested queries by using subqueries, a recursive approach is used to generate the ECL code. 
 The object tree framework includes an abstract class Expression, which represents as well single columns as "ands" or subselects. E.g. each binary expression, as "and" or "equals to", can have another expression on each side of its operator. 
@@ -45,7 +49,7 @@ Expressions are used for SelectItems, thus as representation for anything betwee
 
 ###Conditions
 In any case you need a layout declaration for each table you work with (except they have the same record structure). For example:
-~~~ecl
+~~~sql
 Layout_ConDim := RECORD
   STRING700 concept_path;
   STRING50 concept_cd;
@@ -59,18 +63,15 @@ Layout_ConDim := RECORD
 END;
 ~~~
 #Mapping
-##SELECT .. FROM .. WHERE .. ORDER BY .. LIMIT ..
-~~~sql
-//SQL
-SELECT column1, column2 FROM i2b2demodata.myTable WHERE column3 = value1 ORDER BY column4 LIMIT n;
-
-//ECL
+| SQL | ECL |
+|-----|-----|
+|SELECT column1, column2 FROM i2b2demodata.myTable WHERE column3 = value1 ORDER BY column4 LIMIT n;|
 Layout_table := RECORD;
  //colummns
 END;
 myTable:= DATASET('~i2b2demodata::myTable',Layout_table,FLAT);
 newTable := SORT(myTable(column3 = value1), column4);
-OUTPUT(CHOOSEN(newTable,n),{column1,column2});
+OUTPUT(CHOOSEN(newTable,n),{column1,column2});|
 ~~~
 ##INSERT INTO .. VALUES
 ~~~sql

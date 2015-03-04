@@ -63,8 +63,9 @@ Layout_ConDim := RECORD
 END;
 ~~~
 #Mapping
-|                                                 SQL                                                |                                                             ECL                                                             |
-|--------------------------------------------------------------------------------------------------:|---------------------------------------------------------------------------------------------------------------------------:|
+| SQL | ECL |
+|:-----:|:-------:|
+|:-----|:-------|
 | SELECT column1, column2 FROM i2b2demodata.myTable WHERE column3 = value1 ORDER BY column4 LIMIT n; | OUTPUT(CHOOSEN(SORT( DATASET('~i2b2demodata::myTable',Layout_table,FLAT)(column3 = value1), column4),n),{column1,column2}); |
 ##INSERT INTO .. VALUES
 ~~~sql

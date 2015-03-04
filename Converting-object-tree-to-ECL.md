@@ -131,4 +131,5 @@ IF(STD.File.SuperFileExists('~i2b2demodata::myTable'),
 ~~~
 #Example - Test Query 'Level 2'
 | SQL | ECL |
+|-----|-----|
 | DROP TABLE IF EXISTS QUERY_GLOBAL_TEMP; | IF(STD.File.SuperFileExists('~i2b2demodata::query_global_temp'),  STD.File.DeleteSuperFile('~i2b2demodata::query_global_temp'),  STD.File.DeleteLogicalFile('~i2b2demodata::query_global_temp',TRUE)); |

@@ -1,4 +1,4 @@
-[Documentation] (http://rocr.bioinf.mpi-sb.mpg.de/ROCR.pdf)
+[Documentation] (http://cran.r-project.org/web/packages/ROCR/ROCR.pdf)
 
 ### Installation
 ~~~R

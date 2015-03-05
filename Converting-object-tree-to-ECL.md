@@ -427,9 +427,11 @@ END;
 TABLE(DATASET('~i2b2demodata::dx',dx_record,Flat),{patient_num_count := COUNT(GROUP)},patient_num);
 ~~~
 
+#Example Measurement Results
+
 | Query | SQL | ECL |
 |-------|-----|-----|
-| 1 |  |  |
+| 1 | slow | fast |
 | 2 |  |  |
 | 3 |  |  |
 | 4 |  |  |

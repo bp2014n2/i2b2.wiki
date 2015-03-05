@@ -221,3 +221,13 @@ This outputs
 | 4 |  0.03569787 |
 
 This means that it's 52.3% likely the target is TRUE for patient 1 and so on. This seems very likely because there is a certain correlation between feature1 and the target in our model. Anyway, for more accurate and relevant results we should consider using larger data sets for our model computation.
+
+## Model validation
+
+### ROC curve
+
+#### Area under the curve
+
+### Precision/Recall curve
+
+### Positive Predict Value

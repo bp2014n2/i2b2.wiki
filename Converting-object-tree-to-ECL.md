@@ -131,7 +131,7 @@ STD.File.DeleteLogicalFile('~i2b2demodata::myTable',TRUE)
 #Example - Test Query 'Level 2'
 
 ###Sequence of 10 SQL queries
-The RECORD definitions and the "IMPORT STD;" commands are left out here, to focus on the data changing operations. See the whole ecl scripts [[here|somewhere]]!
+The RECORD definitions and the "IMPORT STD;" commands are left out here, to focus on the data changing operations. See the whole ecl scripts [[here|https://github.com/bp2014n2/i2b2-db/tree/master/setup/ecl/Level%202]]!
 ####Query 1
 __SQL__
 ~~~sql

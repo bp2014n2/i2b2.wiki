@@ -157,7 +157,16 @@ IF(STD.File.SuperFileExists('~i2b2demodata::dx'),
 ####Query 3
 __SQL__
 ~~~sql
-CREATE TEMP TABLE QUERY_GLOBAL_TEMP (  ENCOUNTER_NUM int,  PATIENT_NUM int,  INSTANCE_NUM int,  CONCEPT_CD varchar(50),  START_DATE TIMESTAMP,  PROVIDER_ID varchar(50),  PANEL_COUNT int,  fact_count int,  fact_panels int);
+CREATE TEMP TABLE QUERY_GLOBAL_TEMP
+ (ENCOUNTER_NUM int,
+  PATIENT_NUM int,
+  INSTANCE_NUM int,
+  CONCEPT_CD varchar(50),
+  START_DATE TIMESTAMP,
+  PROVIDER_ID varchar(50),
+  PANEL_COUNT int,
+  fact_count int,
+  fact_panels int);
 ~~~
 __ECL__
 ~~~c++
@@ -183,7 +192,15 @@ STD.File.FinishSuperFileTransaction());
 ####Query 4
 __SQL__
 ~~~sql
-CREATE TEMP TABLE DX (  ENCOUNTER_NUM int,  PATIENT_NUM int,  INSTANCE_NUM int,  CONCEPT_CD varchar(50),  START_DATE TIMESTAMP,  PROVIDER_ID varchar(50),  temporal_start_date TIMESTAMP,  temporal_end_date TIMESTAMP);
+CREATE TEMP TABLE DX
+ (ENCOUNTER_NUM int,
+  PATIENT_NUM int,
+  INSTANCE_NUM int,
+  CONCEPT_CD varchar(50),
+  START_DATE TIMESTAMP,
+  PROVIDER_ID varchar(50),
+  temporal_start_date TIMESTAMP,
+  temporal_end_date TIMESTAMP);
 ~~~
 __ECL__
 ~~~c++
@@ -202,7 +219,19 @@ OUTPUT(DATASET([],dx_record),,'~i2b2demodata::dx',OVERWRITE);
 ####Query 5
 __SQL__
 ~~~sql
-insert into QUERY_GLOBAL_TEMP (patient_num, panel_count)  with t as (  select f.patient_num  from i2b2demodata.observation_fact f  where f.concept_cd IN (  select concept_cd  from i2b2demodata.concept_dimension  where concept_path LIKE '\\ICD\\F00-F99\\F30-F39\\%')  AND (f.MODIFIER_CD IN (  select MODIFIER_CD  from i2b2demodata.MODIFIER_DIMENSION  where MODIFIER_PATH LIKE '\\Diagnosesicherheit\\%'))  AND (valtype_cd = 'T' AND tval_char IN ('G'))  AND (f.start_date >= '2012-01-01T00:00:00' AND f.start_date <= '2013-01-01T00:00:00')  group by  f.patient_num)  select t.patient_num, 0 as panel_count from t;
+insert into QUERY_GLOBAL_TEMP (patient_num, panel_count)  
+  with t as
+    (select f.patient_num  from i2b2demodata.observation_fact f
+      where f.concept_cd IN
+        (select concept_cd  from i2b2demodata.concept_dimension
+          where concept_path LIKE '\\ICD\\F00-F99\\F30-F39\\%')
+      AND (f.MODIFIER_CD IN 
+        (select MODIFIER_CD  from i2b2demodata.MODIFIER_DIMENSION
+          where MODIFIER_PATH LIKE '\\Diagnosesicherheit\\%'))
+      AND (valtype_cd = 'T' AND tval_char IN ('G'))
+      AND (f.start_date >= '2012-01-01T00:00:00' AND f.start_date <= '2013-01-01T00:00:00')
+      group by  f.patient_num)
+  select t.patient_num, 0 as panel_count from t;
 ~~~
 __ECL__
 ~~~c++

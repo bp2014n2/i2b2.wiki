@@ -18,7 +18,7 @@
 5. ✓ Transform formula using [[speedglm]]
 6. ✓ Provide more inputs (Dates, custom Patient sets, ...)
 7. Transform API to using CRC-Cell in Java (or at least REST-CRC-API in R)
-8. Let the user configure the features used by dropping concepts
+8. (✓) Let the user configure the features used by dropping concepts
 9. ✓ Let the user drop a patient set acting as our model
 10. (optional: Optimize)
 

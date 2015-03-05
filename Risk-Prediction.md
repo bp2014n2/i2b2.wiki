@@ -38,7 +38,7 @@ With the technique of logistic regression we now try to predict the target vecto
 
 ## Implementation in R
 
-Look [here](https://github.com/bp2014n2/i2b2/tree/log_reg/reportScripts/Logistic%20Regression)
+For code look [here](https://github.com/bp2014n2/i2b2/tree/log_reg/reportScripts/Logistic%20Regression)
 
 ## Model validation
 

@@ -247,24 +247,14 @@ query_global_temp_record := RECORD
   UNSIGNED5 fact_count;
   UNSIGNED5 fact_panels;
 END;
-query_global_temp := DATASET('~i2b2demodata::query_global_temp',
-  query_global_temp_record,
-  FLAT);
+query_global_temp := DATASET('~i2b2demodata::query_global_temp',query_global_temp_record,FLAT);
 t := TABLE(observation_fact(
-  (concept_cd IN 
-    SET(concept_dimension(
-      concept_path[1..21]='\\ICD\\F00-F99\\F30-F39\\'),
-      concept_cd)) 
-  AND (modifier_cd IN
-    SET(modifier_dimension(
-      modifier_path[1..20]='\\Diagnosesicherheit\\'),
-      modifier_cd)) 
-  AND (valtype_cd = 'T') 
-  AND (tval_char = 'G') 
-  AND (start_date >= '2012-01-01T00:00:00'
-    AND start_date <= '2013-01-01T00:00:00')),
- {patient_num},
-  patient_num);
+    (concept_cd IN SET(concept_dimension(concept_path[1..21]='\\ICD\\F00-F99\\F30-F39\\'),concept_cd)) 
+    AND (modifier_cd IN SET(modifier_dimension(modifier_path[1..20]='\\Diagnosesicherheit\\'),modifier_cd)) 
+    AND (valtype_cd = 'T') 
+    AND (tval_char = 'G') 
+    AND (start_date >= '2012-01-01T00:00:00' AND start_date <= '2013-01-01T00:00:00')),
+  {patient_num},patient_num);
 inserts := TABLE(t,
   {UNSIGNED5 encounter_num,
    patient_num,
@@ -275,16 +265,12 @@ inserts := TABLE(t,
    UNSIGNED5 panel_count := 0,
    UNSIGNED5 fact_count,
    UNSIGNED5 fact_panels});
-OUTPUT(query_global_temp + inserts,
-  '~i2b2demodata::query_global_temp_20150305150833',
-  OVERWRITE);
+OUTPUT(query_global_temp + inserts,'~i2b2demodata::query_global_temp_20150305150833',OVERWRITE);
 SEQUENTIAL(
 Std.File.StartSuperFileTransaction(),
 Std.File.ClearSuperFile('~i2b2demodata::query_global_temp'),
-Std.File.DeleteLogicalFile((STRING)'~'
-  + Std.File.GetSuperFileSubName('~i2b2demodata::query_global_temp', 1)),
-Std.File.AddSuperFile('~i2b2demodata::query_global_temp',
-  '~i2b2demodata::query_global_temp_20150305150833'),
+Std.File.DeleteLogicalFile((STRING)'~' + Std.File.GetSuperFileSubName('~i2b2demodata::query_global_temp', 1)),
+Std.File.AddSuperFile('~i2b2demodata::query_global_temp','~i2b2demodata::query_global_temp_20150305150833'),
 Std.File.FinishSuperFileTransaction());
 ~~~
 ####Query 6

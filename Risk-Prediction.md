@@ -1,3 +1,12 @@
+## Table of contents
+
+- [Roadmap](#roadmap)
+- [Theory](#theory)
+- [Implementation in R](#implementation-in-r)
+  - [Using our i2b2 data and speedglm](#using-our-i2b2-data-and-speedglm)
+  - [Old implementation using glmnet](#old-implementation-using-glmnet)
+- [Model validation](#model-validation)
+
 ## Roadmap
 
 1. ✓ Develop (and validate) formula to predict values for fixed data set and model using glmnet

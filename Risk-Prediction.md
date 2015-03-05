@@ -6,6 +6,10 @@
   - [Using our i2b2 data and speedglm](#using-our-i2b2-data-and-speedglm)
   - [Old implementation using glmnet](#old-implementation-using-glmnet)
 - [Model validation](#model-validation)
+  - [ROC curve](#roc-curve)
+    - [Area under the curve](#area-under-the-curve)
+  - [Precision/Recall curve](#precisionrecall-curve)
+  - [Positive Predict Value](#positive-predict-value)
 
 ## Roadmap
 

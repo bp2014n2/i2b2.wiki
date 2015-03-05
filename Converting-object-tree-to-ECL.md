@@ -2,6 +2,7 @@
 
 ####[[Mapping from SQL to ECL|https://github.com/bp2014n2/i2b2/wiki/Converting-object-tree-to-ECL#mapping]]
 ####[[Example|https://github.com/bp2014n2/i2b2/wiki/Converting-object-tree-to-ECL#example---test-query-level-2]]
+####[[Example Measurements Results|https://github.com/bp2014n2/i2b2/wiki/Converting-object-tree-to-ECL#example-measurement-results]]
 
 ###Approach
 Based upon the hierarchical structure of the object tree the ECL code is generated. Since SQL has a syntax that allows nested queries by using subqueries, a recursive approach is used to generate the ECL code. 

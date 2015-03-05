@@ -130,6 +130,7 @@ STD.File.DeleteLogicalFile('~i2b2demodata::myTable',TRUE)
 #Example - Test Query 'Level 2'
 
 ###Sequence of 10 SQL queries
+The RECORD definitions are left out here, as they need too much space for this purpose. See the whole ecl scripts [[here|somewhere]]!
 ####Query 1
 __SQL__
 ~~~sql

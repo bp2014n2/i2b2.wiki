@@ -34,7 +34,9 @@ Consider we're having a matrix with m columns for features we're dealing with an
 |     ... |      ... |      ... | ... |      ... |    ... |
 |       n |     TRUE |       43 | ... |     TRUE |  FALSE |
 
-With the technique of logistic regression we now try to predict the target vector for another set of observations
+With the technique of logistic regression we now try to predict the target vector for another set of observations.
+
+If we have our feature matrix and target vector, we can fit the model and target to calculate coefficients for each of the features. For our new data, we want to predict the target for, we just need to multiply the matrix with the coefficients and apply the sigmoid function to get values between 0 and 1. These are our probabilities for occurence of our target for the new data.
 
 ## Implementation in R
 

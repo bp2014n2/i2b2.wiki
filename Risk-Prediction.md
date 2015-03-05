@@ -7,7 +7,7 @@
   - [Old implementation using glmnet](#old-implementation-using-glmnet)
 - [Model validation](#model-validation)
   - [ROC curve](#roc-curve)
-    - [Area under the curve](#area-under-the-curve)
+    - [Area Under the Curve](#area-under-the-curve)
   - [Precision/Recall curve](#precisionrecall-curve)
   - [Positive Predict Value](#positive-predict-value)
 
@@ -239,8 +239,16 @@ This means that it's 52.3% likely the target is TRUE for patient 1 and so on. Th
 
 ### ROC curve
 
-#### Area under the curve
+A ROC curve plots the proportion between false positive rate & true positive rate.
+
+#### Area Under the Curve
+
+The Area Under the Curve (AUC) gives us the area under the ROC curve.
 
 ### Precision/Recall curve
 
+A Precision/Recall curve plots the proportion between positive predict value & true positive rate.
+
 ### Positive Predict Value
+
+The Positive Predict Value (PPV) gives us the rate of true positive in regard of all positive predictions. For our Use Case we measure PPV for the top 10% of our prediction.

@@ -136,10 +136,10 @@ __SQL__
 DROP TABLE IF EXISTS QUERY_GLOBAL_TEMP;
 ~~~
 __ECL__
-~~~c++
+~~~sql
 IMPORT STD;
 IF(STD.File.SuperFileExists('~i2b2demodata::query_global_temp'),
-  STD.File.RemoveSuperFile('~i2b2demodata::query_global_temp'),
+  STD.File.DeleteSuperFile('~i2b2demodata::query_global_temp'),
   STD.File.DeleteLogicalFile('~i2b2demodata::query_global_temp',TRUE));
 ~~~
 ####Query 2
@@ -148,10 +148,10 @@ __SQL__
 DROP TABLE IF EXISTS DX;
 ~~~
 __ECL__
-~~~c++
+~~~sql
 IMPORT STD;
 IF(STD.File.SuperFileExists('~i2b2demodata::dx'),
-  STD.File.RemoveSuperFile('~i2b2demodata::dx'),
+  STD.File.DeleteSuperFile('~i2b2demodata::dx'),
   STD.File.DeleteLogicalFile('~i2b2demodata::dx',TRUE));
 ~~~
 ####Query 3
@@ -169,7 +169,7 @@ CREATE TEMP TABLE QUERY_GLOBAL_TEMP
   fact_panels int);
 ~~~
 __ECL__
-~~~c++
+~~~sql
 IMPORT STD;
 query_global_temp_record := RECORD
   UNSIGNED5 encounter_num;
@@ -187,7 +187,6 @@ SEQUENTIAL(STD.File.CreateSuperFile('~i2b2demodata::query_global_temp'),
 STD.File.StartSuperFileTransaction(),
 STD.File.AddSuperFile('~i2b2demodata::query_global_temp','~i2b2demodata::output_empty'),
 STD.File.FinishSuperFileTransaction());
-
 ~~~
 ####Query 4
 __SQL__
@@ -203,7 +202,7 @@ CREATE TEMP TABLE DX
   temporal_end_date TIMESTAMP);
 ~~~
 __ECL__
-~~~c++
+~~~sql
 dx_record := RECORD
   UNSIGNED5 encounter_num;
   UNSIGNED5 patient_num;
@@ -235,7 +234,8 @@ insert into QUERY_GLOBAL_TEMP (patient_num, panel_count)
   select t.patient_num, 0 as panel_count from t;
 ~~~
 __ECL__
-~~~c++
+~~~sql
+IMPORT STD;
 query_global_temp_record := RECORD
   UNSIGNED5 encounter_num;
   UNSIGNED5 patient_num;
@@ -247,6 +247,55 @@ query_global_temp_record := RECORD
   UNSIGNED5 fact_count;
   UNSIGNED5 fact_panels;
 END;
+observation_fact_record := RECORD
+ UNSIGNED5 encounter_num;
+ UNSIGNED5 patient_num;
+ STRING50 concept_cd;
+ STRING50 provider_id;
+ STRING25 start_date;
+ STRING100 modifier_cd;
+ UNSIGNED5 instance_num;
+ STRING50 valtype_cd;
+ STRING255 tval_char;
+ DECIMAL18_5 nval_num;
+ STRING50 valueflag_cd;
+ DECIMAL18_5 quantity_num;
+ STRING50 vunits_cd;
+ STRING25 end_date;
+ STRING50 location_cd;
+ STRING observation_blob;
+ DECIMAL18_5 confidence;
+ STRING25 update_date;
+ STRING25 download_date;
+ STRING25 import_date;
+ STRING50 sourcesystem_cd;
+ UNSIGNED5 upload_id;
+END;
+concept_dimension_record := RECORD
+  STRING700 concept_path;
+  STRING50 concept_cd;
+  STRING2000 name_char;
+  STRING concept_blob;
+  STRING25 update_date;
+  STRING25 download_date;
+  STRING25 import_date;
+  STRING50 sourcesystem_cd;
+  UNSIGNED5 upload_id;
+END;
+modifier_dimension_record := RECORD
+  STRING700 modifier_path;
+  STRING50 modifier_cd;
+  STRING2000 name_char;
+  STRING modifier_blob;
+  STRING25 update_date;
+  STRING25 download_date;
+  STRING25 import_date;
+  STRING50 sourcesystem_cd;
+  UNSIGNED5 upload_id;
+END;
+observation_fact := DATASET('~i2b2demodata::observation_fact',observation_fact_record,FLAT);
+concept_dimension := DATASET('~i2b2demodata::concept_dimension',concept_dimension_record,FLAT);
+modifier_dimension := DATASET('~i2b2demodata::modifier_dimension',modifier_dimension_record,FLAT);
 query_global_temp := DATASET('~i2b2demodata::query_global_temp',query_global_temp_record,FLAT);
 t := TABLE(observation_fact(
     (concept_cd IN SET(concept_dimension(concept_path[1..21]='\\ICD\\F00-F99\\F30-F39\\'),concept_cd)) 
@@ -256,78 +305,267 @@ t := TABLE(observation_fact(
     AND (start_date >= '2012-01-01T00:00:00' AND start_date <= '2013-01-01T00:00:00')),
   {patient_num},patient_num);
 inserts := TABLE(t,
-  {UNSIGNED5 encounter_num,
+  {UNSIGNED5 encounter_num := '',
    patient_num,
-   UNSIGNED5 instance_num,
-   STRING50 concept_cd,
-   STRING25 start_date,
-   STRING50 provider_id,
+   UNSIGNED5 instance_num := '',
+   STRING50 concept_cd := '',
+   STRING25 start_date := '',
+   STRING50 provider_id := '',
    UNSIGNED5 panel_count := 0,
-   UNSIGNED5 fact_count,
-   UNSIGNED5 fact_panels});
-OUTPUT(query_global_temp + inserts,'~i2b2demodata::query_global_temp_20150305150833',OVERWRITE);
+   UNSIGNED5 fact_count := '',
+   UNSIGNED5 fact_panels := ''});
+OUTPUT(query_global_temp + inserts,,'~i2b2demodata::query_global_temp_20150305150833',OVERWRITE);
 SEQUENTIAL(
-Std.File.StartSuperFileTransaction(),
-Std.File.ClearSuperFile('~i2b2demodata::query_global_temp'),
-Std.File.DeleteLogicalFile((STRING)'~' + Std.File.GetSuperFileSubName('~i2b2demodata::query_global_temp', 1)),
-Std.File.AddSuperFile('~i2b2demodata::query_global_temp','~i2b2demodata::query_global_temp_20150305150833'),
-Std.File.FinishSuperFileTransaction());
+STD.File.StartSuperFileTransaction(),
+STD.File.ClearSuperFile('~i2b2demodata::query_global_temp'),
+STD.File.DeleteLogicalFile((STRING)'~' + Std.File.GetSuperFileSubName('~i2b2demodata::query_global_temp', 1)),
+STD.File.AddSuperFile('~i2b2demodata::query_global_temp','~i2b2demodata::query_global_temp_20150305150833'),
+STD.File.FinishSuperFileTransaction());
 ~~~
 ####Query 6
 __SQL__
 ~~~sql
-DROP TABLE IF EXISTS QUERY_GLOBAL_TEMP;
+update QUERY_GLOBAL_TEMP  set panel_count = 1  
+  where QUERY_GLOBAL_TEMP.panel_count = 0
+  and exists
+    (select 1 from
+      (select f.patient_num  from i2b2demodata.observation_fact f  
+        where f.concept_cd IN
+          (select concept_cd  from i2b2demodata.concept_dimension
+            where concept_path LIKE '\\ICD\\M00-M99\\M50-M54\\M54\\%')
+        AND (f.MODIFIER_CD IN
+          (select MODIFIER_CD from i2b2demodata.MODIFIER_DIMENSION
+            where MODIFIER_PATH LIKE '\\Diagnosesicherheit\\%'))
+        AND (valtype_cd = 'T' AND tval_char IN ('G'))
+        AND (f.start_date >= '2011-01-01T00:00:00' 
+          AND f.start_date <= '2012-01-01T00:00:00')
+        group by f.patient_num) t
+      where QUERY_GLOBAL_TEMP.patient_num = t.patient_num);
 ~~~
 __ECL__
-~~~c++
-STD.File.DeleteLogicalFile('~i2b2demodata::query_global_temp',TRUE);
+~~~sql
+IMPORT STD;
+query_global_temp_record := RECORD
+  UNSIGNED5 encounter_num;
+  UNSIGNED5 patient_num;
+  UNSIGNED5 instance_num,
+  STRING50 concept_cd;
+  STRING25 start_date;
+  STRING50 provider_id;
+  UNSIGNED5 panel_count;
+  UNSIGNED5 fact_count;
+  UNSIGNED5 fact_panels;
+END;
+observation_fact_record := RECORD
+ UNSIGNED5 encounter_num;
+ UNSIGNED5 patient_num;
+ STRING50 concept_cd;
+ STRING50 provider_id;
+ STRING25 start_date;
+ STRING100 modifier_cd;
+ UNSIGNED5 instance_num;
+ STRING50 valtype_cd;
+ STRING255 tval_char;
+ DECIMAL18_5 nval_num;
+ STRING50 valueflag_cd;
+ DECIMAL18_5 quantity_num;
+ STRING50 vunits_cd;
+ STRING25 end_date;
+ STRING50 location_cd;
+ STRING observation_blob;
+ DECIMAL18_5 confidence;
+ STRING25 update_date;
+ STRING25 download_date;
+ STRING25 import_date;
+ STRING50 sourcesystem_cd;
+ UNSIGNED5 upload_id;
+END;
+concept_dimension_record := RECORD
+  STRING700 concept_path;
+  STRING50 concept_cd;
+  STRING2000 name_char;
+  STRING concept_blob;
+  STRING25 update_date;
+  STRING25 download_date;
+  STRING25 import_date;
+  STRING50 sourcesystem_cd;
+  UNSIGNED5 upload_id;
+END;
+modifier_dimension_record := RECORD
+  STRING700 modifier_path;
+  STRING50 modifier_cd;
+  STRING2000 name_char;
+  STRING modifier_blob;
+  STRING25 update_date;
+  STRING25 download_date;
+  STRING25 import_date;
+  STRING50 sourcesystem_cd;
+  UNSIGNED5 upload_id;
+END;
+observation_fact := DATASET('~i2b2demodata::observation_fact',observation_fact_record,FLAT);
+concept_dimension := DATASET('~i2b2demodata::concept_dimension',concept_dimension_record,FLAT);
+modifier_dimension := DATASET('~i2b2demodata::modifier_dimension',modifier_dimension_record,FLAT);
+query_global_temp := DATASET('~i2b2demodata::query_global_temp',query_global_temp_record,FLAT);
+oldFile := (STRING)'\'~'+Std.File.GetSuperFileSubName('~i2b2demodata::query_global_temp', 1)+'\'';
+valid_pns := SET(observation_fact((concept_cd IN valid_con_cds2) 
+	AND (modifier_cd IN valid_mod_cds) 
+	AND (valtype_cd = 'T') 
+	AND (tval_char = 'G') 
+	AND (start_date >= '2011-01-01T00:00:00')
+	AND (start_date <= '2012-01-01T00:00:00')),patient_num);
+updates := TABLE(TABLE(query_global_temp(patient_num IN valid_pns),{patient_num}),
+  {UNSIGNED5 encounter_num := '',
+   patient_num,
+   UNSIGNED5 instance_num := '',
+   STRING50 concept_cd := '',
+   STRING25 start_date := '',
+   STRING50 provider_id := '',
+   UNSIGNED5 panel_count := 1,
+   UNSIGNED5 fact_count := '',
+   UNSIGNED5 fact_panels := ''});
+OUTPUT(query_global_temp(patient_num NOT IN valid_pns) + updates,,'~i2b2demodata::output_20150305150836',OVERWRITE);
+SEQUENTIAL(
+Std.File.StartSuperFileTransaction(),
+Std.File.ReplaceSuperFile(SuperFile, oldFile, '~i2b2demodata::output_20150305150836'),
+Std.File.FinishSuperFileTransaction(),
+Std.File.DeleteLogicalFile(oldFile));
 ~~~
 ####Query 7
 __SQL__
 ~~~sql
-DROP TABLE IF EXISTS QUERY_GLOBAL_TEMP;
+update QUERY_GLOBAL_TEMP set panel_count = 2
+  where QUERY_GLOBAL_TEMP.panel_count = 1
+  and exists 
+    (select 1 from 
+      (select f.patient_num  from i2b2demodata.observation_fact f
+        where f.provider_id IN
+          (select provider_id  from i2b2demodata.provider_dimension
+            where provider_path LIKE '\\PROVIDER\\ARZT\\10\\%')
+        AND (f.start_date >= '2011-01-01T00:00:00'
+          AND f.start_date <= '2012-01-01T00:00:00')
+        group by  f.patient_num) t
+     where QUERY_GLOBAL_TEMP.patient_num = t.patient_num);
 ~~~
 __ECL__
-~~~c++
-STD.File.DeleteLogicalFile('~i2b2demodata::query_global_temp',TRUE);
+~~~sql
+IMPORT STD;
+query_global_temp_record := RECORD
+  UNSIGNED5 encounter_num;
+  UNSIGNED5 patient_num;
+  UNSIGNED5 instance_num,
+  STRING50 concept_cd;
+  STRING25 start_date;
+  STRING50 provider_id;
+  UNSIGNED5 panel_count;
+  UNSIGNED5 fact_count;
+  UNSIGNED5 fact_panels;
+END;
+observation_fact_record := RECORD
+ UNSIGNED5 encounter_num;
+ UNSIGNED5 patient_num;
+ STRING50 concept_cd;
+ STRING50 provider_id;
+ STRING25 start_date;
+ STRING100 modifier_cd;
+ UNSIGNED5 instance_num;
+ STRING50 valtype_cd;
+ STRING255 tval_char;
+ DECIMAL18_5 nval_num;
+ STRING50 valueflag_cd;
+ DECIMAL18_5 quantity_num;
+ STRING50 vunits_cd;
+ STRING25 end_date;
+ STRING50 location_cd;
+ STRING observation_blob;
+ DECIMAL18_5 confidence;
+ STRING25 update_date;
+ STRING25 download_date;
+ STRING25 import_date;
+ STRING50 sourcesystem_cd;
+ UNSIGNED5 upload_id;
+END;
+provider_dimension_record := RECORD
+  STRING50 provider_id;
+  STRING700 provider_path;
+  STRING850 name_char;
+  STRING provider_blob;
+  STRING25 update_date;
+  STRING25 download_date;
+  STRING25 import_date;
+  STRING50 sourcesystem_cd;
+  UNSIGNED5 upload_id;
+END;
+observation_fact := DATASET('~i2b2demodata::observation_fact',observation_fact_record,FLAT);
+provider_dimension := DATASET('~i2b2demodata::provider_dimension',provider_dimension_record,FLAT);
+query_global_temp := DATASET('~i2b2demodata::query_global_temp',query_global_temp_record,FLAT);
+oldFile := (STRING)'\'~'+Std.File.GetSuperFileSubName('~i2b2demodata::query_global_temp', 1)+'\'';
+valid_pns := SET(observation_fact((provider_id IN valid_pro_ids)
+	AND (start_date >= '2011-01-01T00:00:00')
+	AND (start_date <= '2012-01-01T00:00:00')),patient_num);
+updates := TABLE(TABLE(query_global_temp(patient_num IN valid_pns),{patient_num}),
+  {UNSIGNED5 encounter_num := '',
+   patient_num,
+   UNSIGNED5 instance_num := '',
+   STRING50 concept_cd := '',
+   STRING25 start_date := '',
+   STRING50 provider_id := '',
+   UNSIGNED5 panel_count := 1,
+   UNSIGNED5 fact_count := '',
+   UNSIGNED5 fact_panels := ''});
+OUTPUT(query_global_temp(patient_num NOT IN valid_pns) + updates,,'~i2b2demodata::output_20150305150840',OVERWRITE);
+SEQUENTIAL(
+Std.File.StartSuperFileTransaction(),
+Std.File.ReplaceSuperFile(SuperFile, oldFile, '~i2b2demodata::output_20150305150840'),
+Std.File.FinishSuperFileTransaction(),
+Std.File.DeleteLogicalFile(oldFile));
 ~~~
 ####Query 8
 __SQL__
 ~~~sql
-DROP TABLE IF EXISTS QUERY_GLOBAL_TEMP;
+update QUERY_GLOBAL_TEMP  set panel_count = -1  where QUERY_GLOBAL_TEMP.panel_count = 2  and exists (  select 1  from (  select f.patient_num  from i2b2demodata.observation_fact f  where f.concept_cd IN (  select concept_cd  from i2b2demodata.concept_dimension  where concept_path LIKE '\\ICD\\F00-F99\\F30-F39\\%')  AND (f.MODIFIER_CD IN (  select MODIFIER_CD  from i2b2demodata.MODIFIER_DIMENSION  where MODIFIER_PATH LIKE '\\Diagnosesicherheit\\%'))  AND (valtype_cd = 'T' AND tval_char IN ('G'))  AND (f.start_date >= '2011-01-01T00:00:00' AND f.start_date <= '2012-01-01T00:00:00')  group by f.patient_num) t  where QUERY_GLOBAL_TEMP.patient_num = t.patient_num);
 ~~~
 __ECL__
-~~~c++
+~~~sql
 STD.File.DeleteLogicalFile('~i2b2demodata::query_global_temp',TRUE);
 ~~~
 ####Query 9
 __SQL__
 ~~~sql
-DROP TABLE IF EXISTS QUERY_GLOBAL_TEMP;
+insert into DX (patient_num)  select * from (  select distinct patient_num  from QUERY_GLOBAL_TEMP  where panel_count = 2) q;
 ~~~
 __ECL__
-~~~c++
+~~~sql
 STD.File.DeleteLogicalFile('~i2b2demodata::query_global_temp',TRUE);
 ~~~
 ####Query 10
 __SQL__
 ~~~sql
-DROP TABLE IF EXISTS QUERY_GLOBAL_TEMP;
+select count(distinct patient_num) as patient_num_count from DX;
 ~~~
 __ECL__
-~~~c++
-STD.File.DeleteLogicalFile('~i2b2demodata::query_global_temp',TRUE);
+~~~sql
+dx_record := RECORD
+  UNSIGNED5 encounter_num;
+  UNSIGNED5 patient_num;
+  UNSIGNED5 instance_num;
+  STRING50 concept_cd;
+  STRING25 start_date;
+  STRING50 provider_id;
+  STRING25 temporal_start_date;
+  STRING25 temporal_end_date;
+END;
+TABLE(DATASET('~i2b2demodata::dx',dx_record,Flat),{patient_num_count := COUNT(GROUP)},patient_num);
 ~~~
 
 | Query | SQL | ECL |
 |-------|-----|-----|
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-| update QUERY_GLOBAL_TEMP  set panel_count = 1  where QUERY_GLOBAL_TEMP.panel_count = 0  and exists (  select 1  from (  select f.patient_num  from i2b2demodata.observation_fact f  where f.concept_cd IN (  select concept_cd  from i2b2demodata.concept_dimension  where concept_path LIKE '\\ICD\\M00-M99\\M50-M54\\M54\\%')  AND (f.MODIFIER_CD IN (  select MODIFIER_CD  from i2b2demodata.MODIFIER_DIMENSION  where MODIFIER_PATH LIKE '\\Diagnosesicherheit\\%'))  AND (valtype_cd = 'T' AND tval_char IN ('G'))  AND (f.start_date >= '2011-01-01T00:00:00' AND f.start_date <= '2012-01-01T00:00:00')  group by f.patient_num) t  where QUERY_GLOBAL_TEMP.patient_num = t.patient_num); | |
-| update QUERY_GLOBAL_TEMP  set panel_count = 2  where QUERY_GLOBAL_TEMP.panel_count = 1  and exists (  select 1 from (  select f.patient_num  from i2b2demodata.observation_fact f  where f.provider_id IN (  select provider_id  from i2b2demodata.provider_dimension  where provider_path LIKE '\\PROVIDER\\ARZT\\10\\%')  AND (f.start_date >= '2011-01-01T00:00:00' AND f.start_date <= '2012-01-01T00:00:00')  group by  f.patient_num) t  where QUERY_GLOBAL_TEMP.patient_num = t.patient_num); | |
-| update QUERY_GLOBAL_TEMP  set panel_count = -1  where QUERY_GLOBAL_TEMP.panel_count = 2  and exists (  select 1  from (  select f.patient_num  from i2b2demodata.observation_fact f  where f.concept_cd IN (  select concept_cd  from i2b2demodata.concept_dimension  where concept_path LIKE '\\ICD\\F00-F99\\F30-F39\\%')  AND (f.MODIFIER_CD IN (  select MODIFIER_CD  from i2b2demodata.MODIFIER_DIMENSION  where MODIFIER_PATH LIKE '\\Diagnosesicherheit\\%'))  AND (valtype_cd = 'T' AND tval_char IN ('G'))  AND (f.start_date >= '2011-01-01T00:00:00' AND f.start_date <= '2012-01-01T00:00:00')  group by f.patient_num) t  where QUERY_GLOBAL_TEMP.patient_num = t.patient_num); | |
-| insert into DX (patient_num)  select * from (  select distinct patient_num  from QUERY_GLOBAL_TEMP  where panel_count = 2) q; | |
-| select count(distinct patient_num) as patient_num_count from DX; | |
+| 1 |  |  |
+| 2 |  |  |
+| 3 |  |  |
+| 4 |  |  |
+| 5 |  |  |
+| 6 |  |  |
+| 7 |  |  |
+| 8 |  |  |
+| 9 |  |  |
+| 10 |  |  |

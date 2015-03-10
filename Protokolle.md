@@ -15,6 +15,7 @@
 | 20.11.14 |[[3. Sprint Meeting|20.11.14 Sprint]] |
 | 24.11.14 |[[Telko|24.11.14 Telko]] |
 | 01.12.14 |[[Telko|01.12.14 Telko]] |
+| 01.12.14 |[[Telko|01.12.14 Telko]] |
 | 04.12.14 |[[4. Sprint Meeting|04.12.14 Sprint]] |
 | 09.12.14 |[[Telko|09.12.14 Telko]] |
 | 11.12.14 |[[Telko|11.12.14 Telko]] |
@@ -33,3 +34,4 @@
 | 12.02.15 |[[Telko|12.02.15 Telko]] |
 | 17.02.15 |[[Telko|17.02.15 Telko]] |
 | 19.02.15 |[[Notenbesprechung|19.02.15 Notenbesprechung]] |
+| 10.03.15 |[[Telko|10.03.15 Telko]] |

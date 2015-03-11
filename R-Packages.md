@@ -4,6 +4,8 @@
 
 - [[Matrix]]
 
+- [[RJDBC]]
+
 - [[RPostgreSQL]]
 
 - [[ROCR]]

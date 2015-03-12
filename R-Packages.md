@@ -1,5 +1,7 @@
 - [[doMC]]
 
+- [[e1071]]
+
 - [[glmnet]]
 
 - [[Matrix]]

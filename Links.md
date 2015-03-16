@@ -3,3 +3,4 @@
 - [Waffle.io](http://bp2014n2.github.io/board)
 - [i2b2 Webclient](http://bp2014n2.github.io/i2b2)
 - [i2b2 Admin](http://bp2014n2.github.io/i2b2/admin)
+- [Slack] (https://bp2014n2.slack.com)

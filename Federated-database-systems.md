@@ -66,6 +66,10 @@ configure in `i2b2/edu.harvard.i2b2.cc/etc/jboss/crc-ds.xml` the following:
 The system has been approved, when using two PostgreSQL databases. Next step would be testing, if the systems works with two different database systems. 
 Skipped testing with Oracle DB because of the complexity setting up Oracle DB. Due to limited time other aspects are more relevant.
 
+## Using HPCC-JDBC driver with i2b2
+
+As described above, set the HPCC-JDBC Driver in crc-ds.xml. Additionally add the jar file to the folder "/edu.harvard.i2b2.server-common/lib/jdbc"
+
 ## Additional information
 
 - [Dissertation as book about federated databases (German)](http://www.amazon.de/F%C3%B6derierte-Datenbanksysteme-Datenintegration-Stefan-Conrad/dp/3540631763/ref=sr_1_1?ie=UTF8&qid=1421934731&sr=8-1&keywords=f%C3%B6derierte+datenbanksysteme)

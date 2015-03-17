@@ -21,7 +21,7 @@ public HPCCDriver(){
 }
 ```
 #### AcceptsURL
-
+- [[URLs in JDBC]]
 ```java
 private boolean acceptsURL(String url){
     Pattern ipAddressRegex = Pattern.compile("\\bjdbc:hpcc://\\d{1,3}\\.\\d{1,3}\\.\\d{1,3}\\.\\d{1,3}\\b");

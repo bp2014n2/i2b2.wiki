@@ -1,5 +1,5 @@
 ## General
-This is the central class of the driver and extends the java.sql.Driver class. If you want to connect your application with a database you need to create a new instance of this class which is dynamically done. You can connect your driver in 3 ways. Another interesting fact is that "DriverManager.getDriver(String url)" calls "acceptsURL(String url)". Therefore there are two methods - "isValidURL(String url)" (private) which is called when trying to connect and the already mentioned "acceptsURL(String url)".
+This is the central class of the driver and extends the java.sql.Driver class. If you want to connect your application with a database you need to create a new instance of this class which is dynamically done. You can connect your driver in 3 ways. "DriverManager.getDriver(String url)" trys to find a driver which accepts the given URL and stops searching when finding one (it seems obvious but getDriver automatically calls the acceptsURL method).
 
 ## Code Review
 #### Dynamic creation of a driver
@@ -20,18 +20,12 @@ public HPCCDriver(){
     this.driverProperties = new HPCCDriverProperties();
 }
 ```
-#### AcceptsURL vs. isValidURL
-As already mentioned acceptsURL is called by the DriverManager when trying to access the existing driver. You need to use a getter (getDriver) to do so. Therefore there is an identifier "jdbc:hpcc" to identify the driver in the pool of drivers.
+#### AcceptsURL
 
-IsValidURL is just a RegEx to proof that the assigned URL is a valid URI. It is used in the section among.
 ```java
-public boolean acceptsURL(String url) throws SQLException {
-    return ((url != null) && (url.equals("jdbc:hpcc")));
-}
-
-private boolean isValidURL(String url){
-    Pattern ipAddressRegex = Pattern.compile("\\bhttps?://\\d{1,3}\\.\\d{1,3}\\.\\d{1,3}\\.\\d{1,3}\\b");
-    Pattern urlNameRegex = Pattern.compile("\\bhttps?://[-a-zA-Z0-9+&@#/%?=~_|!:,.;]*[-a-zA-Z0-9+&@#/%=~_|]\\b");
+private boolean acceptsURL(String url){
+    Pattern ipAddressRegex = Pattern.compile("\\bjdbc:hpcc://\\d{1,3}\\.\\d{1,3}\\.\\d{1,3}\\.\\d{1,3}\\b");
+    Pattern urlNameRegex = Pattern.compile("\\bjdbc:hpcc://[-a-zA-Z0-9+&@#/%?=~_|!:,.;]*[-a-zA-Z0-9+&@#/%=~_|]\\b");
     return ((url != null) && ((ipAddressRegex.matcher(url).matches()) || (urlNameRegex.matcher(url).matches())));
 }
 ```
@@ -56,10 +50,7 @@ public Connection connect(String url){
 
 /* Third way */
 public Connection connect(String url, Properties properties){
-    if(isValidURL(url)){
-    	if(url.contains("jdbc:hpcc;")){
-    		url = url.replaceFirst("jdbc:hpcc;", "");
-    	}
+    if(acceptsURL(url)){
     	for(String property : driverProperties.getAllPropertiesUsingServerAddress()){
     		driverProperties.setProperty(property, url);
     	}
@@ -76,7 +67,7 @@ public Connection connect(String url, Properties properties){
 	    			case "WsECLWatchAddress":
 	    			case "WsECLAddress":
 	    			case "WsECLDirectAddress":
-	    				if(!isValidURL(propertyValue)){
+	    				if(!acceptsURL(propertyValue)){
 	    					traceOutLine(propertyValue +" is not a valid URL for "+propertyKey, defaultValue);
 	    					continue;
 	    				}

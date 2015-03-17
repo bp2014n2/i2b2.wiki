@@ -144,7 +144,7 @@ Available additional inputs
 
 - date
 - text
-- dropdown
-- hidden
-- concept
-- patient_set
+- dropdown: a dropdown list
+- hidden: hidden field
+- concept: a concept path
+- patient_set: returns an ID of a patient set of a previous query

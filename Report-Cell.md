@@ -137,3 +137,14 @@ Noteworthy columns:
 ### report.concept.names
 
 Comma separated list of dropped concept names
+
+## Config
+
+Available additional inputs
+
+- date
+- text
+- dropdown
+- hidden
+- concept
+- patient_set

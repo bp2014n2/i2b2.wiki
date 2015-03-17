@@ -30,8 +30,8 @@ private static HashMap<String, String[]> defaultProperties = new HashMap<String,
 	}
 };
 ```
-#### Constructor & Initialization
-There is no magic over here. The Properties constructor is called and afterwards the created instance of HPCCDriverProperties is prefilled with the default values (initiliazeProperties).
+#### Constructor & Initialization & Reset
+There is no magic over here. The Properties constructor is called and afterwards the created instance of HPCCDriverProperties is prefilled with the default values (initiliazeProperties). If you reset the driver properties it is just a reset to the default values which is in fact just another initialization.
 ```java
 public HPCCDriverProperties(){
 	super();
@@ -42,6 +42,10 @@ public void initializeProperties() {
 	for(String key : defaultProperties.keySet()){
 		this.setProperty(key, defaultProperties.get(key)[DEFAULT_VALUE]);
 	}
+}
+
+public void reset() {
+	this.initializeProperties();
 }
 ```
 #### Validating the input & get value from key

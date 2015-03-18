@@ -33,5 +33,6 @@
 | 10.02.15 |[[Telko|10.02.15 Telko]] |
 | 12.02.15 |[[Telko|12.02.15 Telko]] |
 | 17.02.15 |[[Telko|17.02.15 Telko]] |
-| 19.02.15 |[[Notenbesprechung|19.02.15 Notenbesprechung]] |
 | 10.03.15 |[[Telko|10.03.15 Telko]] |
+
+<!--| 19.02.15 |[[Notenbesprechung|19.02.15 Notenbesprechung]] | -->

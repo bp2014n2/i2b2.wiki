@@ -6,9 +6,9 @@
 - Load csv files into HPCC
 - Convert the sql files for data loading into ecl files
 - Load complete data into HPCC
-- __[[Create Indices|Indices with HPCC]] ([[Measurements|Measurements on HPCC]])__
+- [[Create Indices|Indices with HPCC]] ([[Measurements|Measurements on HPCC]])
 - automatically [[generate ecl code out of object trees|Converting object tree to ECL]]
-- integrate jdbc driver into i2b2
+- __[[integrate jdbc driver into i2b2|Integrating a custom JDBC Driver in i2b2]]__
 
 ##ECL for loading CSV Tables into HPCC
 

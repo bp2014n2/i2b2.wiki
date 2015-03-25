@@ -8,6 +8,7 @@
 - Load complete data into HPCC
 - __[[Create Indices|Indices with HPCC]] ([[Measurements|Measurements on HPCC]])__
 - automatically [[generate ecl code out of object trees|Converting object tree to ECL]]
+- integrate jdbc driver into i2b2
 
 ##ECL for loading CSV Tables into HPCC
 

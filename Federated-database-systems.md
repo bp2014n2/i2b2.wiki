@@ -69,6 +69,7 @@ Skipped testing with Oracle DB because of the complexity setting up Oracle DB. D
 ## Using HPCC-JDBC driver with i2b2
 
 As described above, set the HPCC-JDBC Driver in crc-ds.xml. Additionally add the jar file to the folder "/edu.harvard.i2b2.server-common/lib/jdbc"
+Add HPCC-JDBC Driver in build.xml of server-common cell. (target copy_jdbc_jar)
 
 ## Additional information
 

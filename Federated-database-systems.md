@@ -19,14 +19,7 @@ necessary to solve these problems:
 
 There are different ways to implement a federated database system, which I would describe if it becomes necessary. Before implementing the federated system research was needed in order to find an appropriate way, which can be looked up [[here | Prior research about ways-to implement federated database system]].
 
-## Using HPCC-JDBC driver with i2b2
 
-1. Set the HPCC-JDBC Driver in `i2b2/edu.harvard.i2b2.cc/etc/jboss/crc-ds.xml` as follows:
-    - for data source "QueryToolDemoDS" the connection url has to be the IP-address of the remote database
-    - the remote database has to be accessible for external accesses
-
-2. Additionally add the jar file to the folder "/edu.harvard.i2b2.server-common/lib/jdbc"
-3. Add HPCC-JDBC Driver in build.xml of server-common cell. (target copy_jdbc_jar)
 
 ## Additional information
 

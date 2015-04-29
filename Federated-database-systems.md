@@ -19,7 +19,9 @@ necessary to solve these problems:
 
 There are different ways to implement a federated database system, which I would describe if it becomes necessary. Before implementing the federated system research was needed in order to find an appropriate way, which can be looked up [[here | Prior research about ways-to implement federated database system]].
 
+## Performance Measurements 
 
+All the federation of the database system is useless if it has no impact on the performance of the i2b2 queries. Therefor the federated system is evaluated in comparison to a pure PostgreSQL and a pure HPCC system. In the beginning the measurements are based on these [[queries | Test-Queries]] in order to allow comparison to the prior PostgreSQL measurements.
 
 ## Additional information
 

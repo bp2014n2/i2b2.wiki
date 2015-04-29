@@ -8,7 +8,7 @@
 
 The High Performance Computing Cluster ([HPCC](http://hpccsystems.com/)) is a No-SQL database system developed by Lexis Nexis. Within this project we are going to use HPCC together with [[i2b2 | https://www.i2b2.org/]]. Queries that are sent to HPCC are written in ECL, a declarative and data centric programming language. Since i2b2 only supports queries written in SQL a translation is needed.
 
-That translation is done by the [[JDBC driver |https://github.com/bp2014n2/hpcc-jdbc]] for HPCC, which is a fork of the [[original repository |https://github.com/hpcc-systems/hpcc-jdbc]]. Therefor a powerful parsing suite is added, which is based on the [[JSqlParser | https://github.com/JSQLParser/JSqlParser]]. The framework converts a given SQL to an easily traversable object tree. ([[more|Converting SQL Queries to object tree]]) The parser traverses the object tree and generates the appropriate ECL code. ([[more|Converting object tree to ECL]])
+That translation is done by the [[JDBC driver |https://github.com/bp2014n2/hpcc-jdbc]] for HPCC, which is a fork of the [[original repository |https://github.com/hpcc-systems/hpcc-jdbc]]. Therefor a powerful parsing suite is added, which is based on the [[JSqlParser | https://github.com/JSQLParser/JSqlParser]]. The framework converts a given SQL to an easily traversable object tree. ([[more|Converting SQL Queries to object tree]]) Afterwards the parser traverses the object tree and generates the appropriate ECL code. ([[more|Converting object tree to ECL]])
 
 ## Additional Section
 

@@ -1,11 +1,10 @@
 ## Basics
 
-In order to translate SQL to ECL we take advantage of an intermediate step, an object tree. By that we are able on one hand to work simultaneously on that problem, but on the other hand we can also use an abstraction to reduce the complexity of generating ECL code.
+In order to translate SQL to ECL we take advantage of an intermediate step, an object tree. By that we are able to use an abstraction to reduce the complexity of generating ECL code.
 
-This converting is performed by the JSqlParser. Until the current state of developing every query could be represented with that object tree.
+This converting is performed by the [[JSqlParser | https://github.com/JSQLParser/JSqlParser]]. Until the current state of developing every query could be represented with that object tree.
 
-The next step will be implementing the generation of the ECL code based upon the object tree.
-[[Converting object tree to ECL]]
+The next step will be implementing the generation of the ECL code based upon the object tree. ([[more | Converting object tree to ECL]])
 
 ## Used Sample SQL Statement Types
 

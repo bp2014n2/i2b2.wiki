@@ -10,6 +10,7 @@
 - [[Data loading | Daten laden]]
 
 ### Documentation
+- [[Architecture]]
 - [[AWS Server]]
 - [[Jenkins]]
 - [[Database]]

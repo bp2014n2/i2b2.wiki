@@ -16,7 +16,7 @@ That translation is done by the [[JDBC driver |https://github.com/bp2014n2/hpcc-
 
 ## Setting up i2b2 with HPCC-JDBC driver 
 
-1. Set the HPCC-JDBC Driver in `i2b2/edu.harvard.i2b2.cc/etc/jboss/crc-ds.xml` as follows:
+1. Set the HPCC-JDBC Driver in `i2b2/edu.harvard.i2b2.crc/etc/jboss/crc-ds.xml` as follows:
     - for data source "QueryToolDemoDS" the connection url has to be the IP-address of the remote database
     - the remote database has to be accessible for external accesses
 

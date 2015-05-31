@@ -6,6 +6,8 @@ i2b2 is a software originally developed at Harvard University for analyzing medi
 
 ![i2b2_stack](https://cloud.githubusercontent.com/assets/2177801/7408761/699bbedc-ef20-11e4-8c6e-3e5fcb32934e.png)
 
+![communication](https://cloud.githubusercontent.com/assets/2177801/7903878/e6e18f48-07e9-11e5-9606-8e2d141943be.png)
+
 The System consists of three independent main components. The Web-Frontend, The Core-Application-Backend and finally the data-sources.
 
 The Frontend is written in HTML & JavaScript and thus accessible via any Web-Browser. It gives the user intuitive options to aggregate his data. Any request is send to the Core-Application via a secure PHP-Proxy to protect the actual application.

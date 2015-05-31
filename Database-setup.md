@@ -84,6 +84,7 @@ psql -d i2b2 -c "ALTER TABLE i2b2demodata.avk_fdb_t_leistungskosten OWNER TO i2b
 Now, we can load our ontologies and other necessary data, except the actual data
 
 ~~~bash
+psql -d i2b2 -c "TRUNCATE i2b2demodata.encounter_mapping;"
 psql -d i2b2 -c "TRUNCATE i2b2demodata.observation_fact;"
 psql -d i2b2 -c "TRUNCATE i2b2demodata.patient_dimension;"
 psql -d i2b2 -c "TRUNCATE i2b2demodata.patient_mapping;"

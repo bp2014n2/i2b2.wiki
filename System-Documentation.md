@@ -25,3 +25,7 @@ The data associated with i2b2 is distributed via two Database-Management-Systems
 ### GIRIX
 
 ![girix](https://cloud.githubusercontent.com/assets/2177801/7516403/56025bb0-f4cf-11e4-86b9-111e24074461.png)
+
+## Networking
+
+![network](https://cloud.githubusercontent.com/assets/2177801/8280622/4a5db492-18df-11e5-9303-dc353fa55898.png)
